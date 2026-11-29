@@ -1,5 +1,5 @@
 {
-  "count": 438,
+  "count": 439,
   "events": [
     {
       "date": "2026-08-01",
@@ -3943,6 +3943,18 @@
       "time_start": "18:30",
       "time_end": "19:00",
       "id": "9892"
+    },
+    {
+      "date": "2026-11-29",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "SHOWROOM配信(森本茉莉・石塚瑶季)",
+      "member_uids": [
+        "23",
+        "25"
+      ],
+      "time_start": "20:00",
+      "id": "12435"
     },
     {
       "date": "2026-11-29",

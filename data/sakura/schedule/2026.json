@@ -1,5 +1,5 @@
 {
-  "count": 437,
+  "count": 444,
   "events": [
     {
       "date": "2026-08-01",
@@ -3832,6 +3832,28 @@
     {
       "date": "2026-12-05",
       "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ系「サクサクヒムヒム 特別編」",
+      "member_uids": [
+        "50"
+      ],
+      "time_start": "13:30",
+      "id": "12436"
+    },
+    {
+      "date": "2026-12-05",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「いくらかわかる金？」",
+      "member_uids": [
+        "62"
+      ],
+      "time_start": "20:54",
+      "id": "12437"
+    },
+    {
+      "date": "2026-12-05",
+      "category_key": "media",
       "category_name": "ラジオ",
       "title": "TBSラジオ「TALK ABOUT」",
       "member_uids": [],
@@ -4183,6 +4205,17 @@
       "date": "2026-12-18",
       "category_key": "media",
       "category_name": "雑誌",
+      "title": "「blt graph.」vol.117",
+      "member_uids": [
+        "61",
+        "73"
+      ],
+      "id": "12438"
+    },
+    {
+      "date": "2026-12-18",
+      "category_key": "media",
+      "category_name": "雑誌",
       "title": "「FRIDAY」",
       "member_uids": [],
       "id": "8817"
@@ -4283,6 +4316,16 @@
     {
       "date": "2026-12-22",
       "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「VOCE」2月号",
+      "member_uids": [
+        "46"
+      ],
+      "id": "12441"
+    },
+    {
+      "date": "2026-12-22",
+      "category_key": "media",
       "category_name": "ファンクラブ",
       "title": "櫻坂46ファンクラブ「さくみみ」",
       "member_uids": [],
@@ -4297,6 +4340,16 @@
         "70"
       ],
       "id": "10463"
+    },
+    {
+      "date": "2026-12-23",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「ViVi」2月号",
+      "member_uids": [
+        "51"
+      ],
+      "id": "12440"
     },
     {
       "date": "2026-12-24",
@@ -4323,6 +4376,15 @@
       ],
       "time_start": "25:56",
       "id": "10371"
+    },
+    {
+      "date": "2026-12-25",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日系「ミュージックステーション SUPERLIVE 2026」",
+      "member_uids": [],
+      "time_start": "16:30",
+      "id": "12439"
     },
     {
       "date": "2026-12-25",
@@ -4433,6 +4495,18 @@
       "title": "16th Single『愛MUST BE』 CD購入者スペシャル応募抽選企画『オンラインミート&グリート』",
       "member_uids": [],
       "id": "12209"
+    },
+    {
+      "date": "2026-12-28",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「Top Yell NEO 2026～2027」",
+      "member_uids": [
+        "56",
+        "61",
+        "71"
+      ],
+      "id": "12442"
     },
     {
       "date": "2026-12-29",

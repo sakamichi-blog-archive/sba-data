@@ -1,5 +1,5 @@
 {
-  "count": 930,
+  "count": 925,
   "events": [
     {
       "date": "2026-08-01",
@@ -4842,18 +4842,6 @@
       "date": "2026-10-06",
       "category_key": "radio",
       "category_name": "ラジオ",
-      "title": "FM FUJI「フニャフニャ伝説」愛宕心響",
-      "member_uids": [
-        "63101"
-      ],
-      "time_start": "21:00",
-      "time_end": "23:00",
-      "id": "107330"
-    },
-    {
-      "date": "2026-10-06",
-      "category_key": "radio",
-      "category_name": "ラジオ",
       "title": "BAYFM「乃木坂46 柴田柚菜のDreaming time」柴田柚菜",
       "member_uids": [
         "48013"
@@ -5517,18 +5505,6 @@
       "date": "2026-10-13",
       "category_key": "radio",
       "category_name": "ラジオ",
-      "title": "FM FUJI「フニャフニャ伝説」愛宕心響",
-      "member_uids": [
-        "63101"
-      ],
-      "time_start": "21:00",
-      "time_end": "23:00",
-      "id": "107330"
-    },
-    {
-      "date": "2026-10-13",
-      "category_key": "radio",
-      "category_name": "ラジオ",
       "title": "BAYFM「乃木坂46 柴田柚菜のDreaming time」柴田柚菜",
       "member_uids": [
         "48013"
@@ -6041,18 +6017,6 @@
       ],
       "time_start": "19:00",
       "id": "107610"
-    },
-    {
-      "date": "2026-10-20",
-      "category_key": "radio",
-      "category_name": "ラジオ",
-      "title": "FM FUJI「フニャフニャ伝説」愛宕心響",
-      "member_uids": [
-        "63101"
-      ],
-      "time_start": "21:00",
-      "time_end": "23:00",
-      "id": "107330"
     },
     {
       "date": "2026-10-20",
@@ -6643,18 +6607,6 @@
       ],
       "time_start": "18:00",
       "id": "107649"
-    },
-    {
-      "date": "2026-10-27",
-      "category_key": "radio",
-      "category_name": "ラジオ",
-      "title": "FM FUJI「フニャフニャ伝説」愛宕心響",
-      "member_uids": [
-        "63101"
-      ],
-      "time_start": "21:00",
-      "time_end": "23:00",
-      "id": "107330"
     },
     {
       "date": "2026-10-27",
@@ -7339,18 +7291,6 @@
       "date": "2026-11-03",
       "category_key": "radio",
       "category_name": "ラジオ",
-      "title": "FM FUJI「フニャフニャ伝説」愛宕心響",
-      "member_uids": [
-        "63101"
-      ],
-      "time_start": "21:00",
-      "time_end": "23:00",
-      "id": "107330"
-    },
-    {
-      "date": "2026-11-03",
-      "category_key": "radio",
-      "category_name": "ラジオ",
       "title": "BAYFM「乃木坂46 柴田柚菜のDreaming time」柴田柚菜",
       "member_uids": [
         "48013"
@@ -7925,18 +7865,6 @@
       "date": "2026-11-10",
       "category_key": "radio",
       "category_name": "ラジオ",
-      "title": "FM FUJI「フニャフニャ伝説」愛宕心響",
-      "member_uids": [
-        "63101"
-      ],
-      "time_start": "21:00",
-      "time_end": "23:00",
-      "id": "107330"
-    },
-    {
-      "date": "2026-11-10",
-      "category_key": "radio",
-      "category_name": "ラジオ",
       "title": "BAYFM「乃木坂46 柴田柚菜のDreaming time」柴田柚菜",
       "member_uids": [
         "48013"
@@ -8437,18 +8365,6 @@
       "date": "2026-11-17",
       "category_key": "radio",
       "category_name": "ラジオ",
-      "title": "FM FUJI「フニャフニャ伝説」愛宕心響",
-      "member_uids": [
-        "63101"
-      ],
-      "time_start": "21:00",
-      "time_end": "23:00",
-      "id": "107330"
-    },
-    {
-      "date": "2026-11-17",
-      "category_key": "radio",
-      "category_name": "ラジオ",
       "title": "BAYFM「乃木坂46 柴田柚菜のDreaming time」柴田柚菜",
       "member_uids": [
         "48013"
@@ -8916,18 +8832,6 @@
       "date": "2026-11-24",
       "category_key": "radio",
       "category_name": "ラジオ",
-      "title": "FM FUJI「フニャフニャ伝説」愛宕心響",
-      "member_uids": [
-        "63101"
-      ],
-      "time_start": "21:00",
-      "time_end": "23:00",
-      "id": "107330"
-    },
-    {
-      "date": "2026-11-24",
-      "category_key": "radio",
-      "category_name": "ラジオ",
       "title": "BAYFM「乃木坂46 柴田柚菜のDreaming time」柴田柚菜",
       "member_uids": [
         "48013"
@@ -9337,6 +9241,7 @@
         "55387"
       ],
       "time_start": "23:00",
+      "time_end": "23:48",
       "id": "107782"
     },
     {
@@ -9377,6 +9282,17 @@
       ],
       "time_start": "18:15",
       "id": "107781"
+    },
+    {
+      "date": "2026-11-30",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "YouTube「週刊乃木坂ニュース」菅原咲月",
+      "member_uids": [
+        "55391"
+      ],
+      "time_start": "19:00",
+      "id": "107786"
     },
     {
       "date": "2026-11-30",
@@ -9473,13 +9389,13 @@
       "date": "2026-12-01",
       "category_key": "radio",
       "category_name": "ラジオ",
-      "title": "FM FUJI「フニャフニャ伝説」愛宕心響",
+      "title": "FM FUJI「フニャフニャ伝説」弓木奈於",
       "member_uids": [
-        "63101"
+        "55387"
       ],
       "time_start": "21:00",
       "time_end": "23:00",
-      "id": "107330"
+      "id": "107790"
     },
     {
       "date": "2026-12-01",
@@ -9773,6 +9689,18 @@
       "date": "2026-12-04",
       "category_key": "tv",
       "category_name": "テレビ",
+      "title": "日本テレビ「夜バゲット」長嶋凛桜",
+      "member_uids": [
+        "63108"
+      ],
+      "time_start": "25:59",
+      "time_end": "26:44",
+      "id": "107788"
+    },
+    {
+      "date": "2026-12-04",
+      "category_key": "tv",
+      "category_name": "テレビ",
       "title": "テレビ東京系「東京パソコンクラブ」弓木奈於、大越ひなの",
       "member_uids": [
         "55387",
@@ -9842,11 +9770,14 @@
       "date": "2026-12-06",
       "category_key": "radio",
       "category_name": "ラジオ",
-      "title": "文化放送「乃木坂46の「の」」",
-      "member_uids": [],
+      "title": "文化放送「乃木坂46の「の」」大越ひなの、菅原咲月",
+      "member_uids": [
+        "55391",
+        "63102"
+      ],
       "time_start": "18:00",
       "time_end": "18:30",
-      "id": "107515"
+      "id": "107785"
     },
     {
       "date": "2026-12-06",
@@ -9864,11 +9795,11 @@
       "date": "2026-12-06",
       "category_key": "radio",
       "category_name": "ラジオ",
-      "title": "NHK AM「らじらー！サンデー」",
+      "title": "NHK AM「らじらー！サンデー」川﨑桜、岩本蓮加、伊藤理々杏",
       "member_uids": [],
       "time_start": "20:05",
       "time_end": "22:55",
-      "id": "106124"
+      "id": "107787"
     },
     {
       "date": "2026-12-06",
@@ -10306,6 +10237,22 @@
       "time_start": "24:00",
       "time_end": "24:30",
       "id": "105027"
+    },
+    {
+      "date": "2026-12-15",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「EX大衆」大越ひなの、池田瑛紗、一ノ瀬美空、岩本蓮加、瀬戸口心月、田村真佑、林瑠奈",
+      "member_uids": [
+        "36750",
+        "48015",
+        "55385",
+        "55390",
+        "55397",
+        "63102",
+        "63107"
+      ],
+      "id": "107789"
     },
     {
       "date": "2026-12-15",

@@ -1,0 +1,195 @@
+{
+  "count": 19,
+  "events": [
+    {
+      "date": "2027-01-06",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「anan」 岩本蓮加",
+      "member_uids": [
+        "36750"
+      ],
+      "id": "107547"
+    },
+    {
+      "date": "2027-01-10",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "ミュージカル『FOUR MINUTES -4分間のピアニスト-』林瑠奈",
+      "member_uids": [
+        "55385"
+      ],
+      "id": "107495"
+    },
+    {
+      "date": "2027-01-11",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "ミュージカル『FOUR MINUTES -4分間のピアニスト-』林瑠奈",
+      "member_uids": [
+        "55385"
+      ],
+      "id": "107495"
+    },
+    {
+      "date": "2027-01-12",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "田村 真佑",
+      "member_uids": [
+        "48015"
+      ],
+      "id": "100064"
+    },
+    {
+      "date": "2027-01-14",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "川端 晃菜",
+      "member_uids": [
+        "63105"
+      ],
+      "id": "105455"
+    },
+    {
+      "date": "2027-01-18",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "「ミュージカル『JUMP』〜ヨルがオちてくるそのマエに〜」五百城 茉央",
+      "member_uids": [
+        "55396"
+      ],
+      "id": "107724"
+    },
+    {
+      "date": "2027-01-19",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "黒見 明香",
+      "member_uids": [
+        "55383"
+      ],
+      "id": "100068"
+    },
+    {
+      "date": "2027-01-20",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "「ミュージカル『JUMP』〜ヨルがオちてくるそのマエに〜」五百城 茉央",
+      "member_uids": [
+        "55396"
+      ],
+      "id": "107725"
+    },
+    {
+      "date": "2027-01-21",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "「ミュージカル『JUMP』〜ヨルがオちてくるそのマエに〜」五百城 茉央",
+      "member_uids": [
+        "55396"
+      ],
+      "id": "107725"
+    },
+    {
+      "date": "2027-01-22",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "「ミュージカル『JUMP』〜ヨルがオちてくるそのマエに〜」五百城 茉央",
+      "member_uids": [
+        "55396"
+      ],
+      "id": "107725"
+    },
+    {
+      "date": "2027-01-23",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "「ミュージカル『JUMP』〜ヨルがオちてくるそのマエに〜」五百城 茉央",
+      "member_uids": [
+        "55396"
+      ],
+      "id": "107725"
+    },
+    {
+      "date": "2027-01-24",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "「ミュージカル『JUMP』〜ヨルがオちてくるそのマエに〜」五百城 茉央",
+      "member_uids": [
+        "55396"
+      ],
+      "id": "107725"
+    },
+    {
+      "date": "2027-01-26",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "「ミュージカル『JUMP』〜ヨルがオちてくるそのマエに〜」五百城 茉央",
+      "member_uids": [
+        "55396"
+      ],
+      "id": "107726"
+    },
+    {
+      "date": "2027-01-27",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "「ミュージカル『JUMP』〜ヨルがオちてくるそのマエに〜」五百城 茉央",
+      "member_uids": [
+        "55396"
+      ],
+      "id": "107726"
+    },
+    {
+      "date": "2027-01-27",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "矢田 萌華",
+      "member_uids": [
+        "63111"
+      ],
+      "id": "105461"
+    },
+    {
+      "date": "2027-01-28",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "「ミュージカル『JUMP』〜ヨルがオちてくるそのマエに〜」五百城 茉央",
+      "member_uids": [
+        "55396"
+      ],
+      "id": "107726"
+    },
+    {
+      "date": "2027-01-29",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "「ミュージカル『JUMP』〜ヨルがオちてくるそのマエに〜」五百城 茉央",
+      "member_uids": [
+        "55396"
+      ],
+      "id": "107726"
+    },
+    {
+      "date": "2027-01-30",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "「ミュージカル『JUMP』〜ヨルがオちてくるそのマエに〜」五百城 茉央",
+      "member_uids": [
+        "55396"
+      ],
+      "id": "107726"
+    },
+    {
+      "date": "2027-01-31",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "「ミュージカル『JUMP』〜ヨルがオちてくるそのマエに〜」五百城 茉央",
+      "member_uids": [
+        "55396"
+      ],
+      "id": "107726"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "count": 925,
+  "count": 924,
   "events": [
     {
       "date": "2026-08-01",
@@ -7255,18 +7255,6 @@
     },
     {
       "date": "2026-11-02",
-      "category_key": "radio",
-      "category_name": "ラジオ",
-      "title": "文化放送「レコメン！」矢田萌華",
-      "member_uids": [
-        "63111"
-      ],
-      "time_start": "22:00",
-      "time_end": "25:00",
-      "id": "107516"
-    },
-    {
-      "date": "2026-11-02",
       "category_key": "tv",
       "category_name": "テレビ",
       "title": "日本テレビ「乃木坂スター誕生！SIX」6期生",
@@ -8771,18 +8759,6 @@
     },
     {
       "date": "2026-11-23",
-      "category_key": "radio",
-      "category_name": "ラジオ",
-      "title": "文化放送「レコメン！」長嶋凛桜",
-      "member_uids": [
-        "63108"
-      ],
-      "time_start": "22:00",
-      "time_end": "25:00",
-      "id": "107517"
-    },
-    {
-      "date": "2026-11-23",
       "category_key": "tv",
       "category_name": "テレビ",
       "title": "日本テレビ「乃木坂スター誕生！SIX」6期生",
@@ -9296,18 +9272,6 @@
     },
     {
       "date": "2026-11-30",
-      "category_key": "radio",
-      "category_name": "ラジオ",
-      "title": "文化放送「レコメン！」矢田萌華",
-      "member_uids": [
-        "63111"
-      ],
-      "time_start": "22:00",
-      "time_end": "25:00",
-      "id": "107516"
-    },
-    {
-      "date": "2026-11-30",
       "category_key": "tv",
       "category_name": "テレビ",
       "title": "日本テレビ「乃木坂スター誕生！SIX」6期生",
@@ -9387,6 +9351,17 @@
     },
     {
       "date": "2026-12-01",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "SHOWROOM「のぎおび」中西アルノ",
+      "member_uids": [
+        "55395"
+      ],
+      "time_start": "19:00",
+      "id": "107791"
+    },
+    {
+      "date": "2026-12-01",
       "category_key": "radio",
       "category_name": "ラジオ",
       "title": "FM FUJI「フニャフニャ伝説」弓木奈於",
@@ -9450,6 +9425,17 @@
         "63102"
       ],
       "id": "105453"
+    },
+    {
+      "date": "2026-12-01",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "日刊スポーツ「坂道の火曜日」川﨑桜、瀬戸口心月",
+      "member_uids": [
+        "55400",
+        "63107"
+      ],
+      "id": "107792"
     },
     {
       "date": "2026-12-02",
@@ -9815,13 +9801,14 @@
       "date": "2026-12-07",
       "category_key": "radio",
       "category_name": "ラジオ",
-      "title": "文化放送「レコメン！」長嶋凛桜",
+      "title": "文化放送「レコメン！」長嶋凛桜、瀬戸口心月",
       "member_uids": [
+        "63107",
         "63108"
       ],
       "time_start": "22:00",
       "time_end": "25:00",
-      "id": "107517"
+      "id": "107793"
     },
     {
       "date": "2026-12-07",

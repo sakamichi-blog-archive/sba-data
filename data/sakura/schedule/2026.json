@@ -1,5 +1,5 @@
 {
-  "count": 444,
+  "count": 453,
   "events": [
     {
       "date": "2026-08-01",
@@ -3635,6 +3635,15 @@
     {
       "date": "2026-11-27",
       "category_key": "media",
+      "category_name": "配信",
+      "title": "LIVE Blu-ray BOX 『SAKURAZAKA46 BACKS LIVE!! BOX 2024-2026』 リリース記念 Stationheadリスニングパーティー",
+      "member_uids": [],
+      "time_start": "21:00",
+      "id": "12449"
+    },
+    {
+      "date": "2026-11-27",
+      "category_key": "media",
       "category_name": "雑誌",
       "title": "「FRIDAY」",
       "member_uids": [],
@@ -3738,6 +3747,15 @@
       "id": "12162"
     },
     {
+      "date": "2026-11-30",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "LIVE Blu-ray BOX 『SAKURAZAKA46 BACKS LIVE!! BOX 2024-2026』 リリース記念 Stationheadリスニングパーティー",
+      "member_uids": [],
+      "time_start": "21:00",
+      "id": "12449"
+    },
+    {
       "date": "2026-12-01",
       "category_key": "birthday",
       "category_name": "誕生日",
@@ -3754,6 +3772,16 @@
       "title": "櫻坂46ファンクラブ「さくみみ」",
       "member_uids": [],
       "id": "8110"
+    },
+    {
+      "date": "2026-12-02",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「anan」No.2522",
+      "member_uids": [
+        "58"
+      ],
+      "id": "12448"
     },
     {
       "date": "2026-12-03",
@@ -3780,6 +3808,15 @@
     {
       "date": "2026-12-03",
       "category_key": "media",
+      "category_name": "配信",
+      "title": "LIVE Blu-ray BOX 『SAKURAZAKA46 BACKS LIVE!! BOX 2024-2026』 リリース記念 Stationheadリスニングパーティー",
+      "member_uids": [],
+      "time_start": "22:00",
+      "id": "12450"
+    },
+    {
+      "date": "2026-12-03",
+      "category_key": "media",
       "category_name": "テレビ",
       "title": "テレビ朝日「サクラミーツ」",
       "member_uids": [
@@ -3791,6 +3828,15 @@
       ],
       "time_start": "25:56",
       "id": "10371"
+    },
+    {
+      "date": "2026-12-04",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「櫻坂46ライブアーカイブ 5th TOUR 2025 “Addiction”-広島公演-」",
+      "member_uids": [],
+      "time_start": "12:00",
+      "id": "12447"
     },
     {
       "date": "2026-12-04",
@@ -3948,6 +3994,15 @@
     {
       "date": "2026-12-08",
       "category_key": "media",
+      "category_name": "配信",
+      "title": "LIVE Blu-ray BOX 『SAKURAZAKA46 BACKS LIVE!! BOX 2024-2026』 リリース記念 Stationheadリスニングパーティー",
+      "member_uids": [],
+      "time_start": "21:00",
+      "id": "12451"
+    },
+    {
+      "date": "2026-12-08",
+      "category_key": "media",
       "category_name": "ファンクラブ",
       "title": "櫻坂46ファンクラブ「さくみみ」",
       "member_uids": [],
@@ -3981,6 +4036,15 @@
       "member_uids": [],
       "time_start": "20:00",
       "id": "12204"
+    },
+    {
+      "date": "2026-12-10",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "LIVE Blu-ray BOX 『SAKURAZAKA46 BACKS LIVE!! BOX 2024-2026』 リリース記念 Stationheadリスニングパーティー",
+      "member_uids": [],
+      "time_start": "21:00",
+      "id": "12451"
     },
     {
       "date": "2026-12-10",
@@ -4102,6 +4166,15 @@
       "id": "12163"
     },
     {
+      "date": "2026-12-14",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "LIVE Blu-ray BOX 『SAKURAZAKA46 BACKS LIVE!! BOX 2024-2026』 リリース記念 Stationheadリスニングパーティー",
+      "member_uids": [],
+      "time_start": "21:00",
+      "id": "12451"
+    },
+    {
       "date": "2026-12-15",
       "category_key": "event",
       "category_name": "ライブ",
@@ -4174,6 +4247,15 @@
       "member_uids": [],
       "time_start": "20:00",
       "id": "12205"
+    },
+    {
+      "date": "2026-12-17",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "LIVE Blu-ray BOX 『SAKURAZAKA46 BACKS LIVE!! BOX 2024-2026』 リリース記念 Stationheadリスニングパーティー",
+      "member_uids": [],
+      "time_start": "21:00",
+      "id": "12451"
     },
     {
       "date": "2026-12-17",

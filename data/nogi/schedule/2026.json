@@ -1,5 +1,5 @@
 {
-  "count": 925,
+  "count": 931,
   "events": [
     {
       "date": "2026-08-01",
@@ -9475,6 +9475,17 @@
     },
     {
       "date": "2026-12-02",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "SHOWROOM「のぎおび」賀喜遥香",
+      "member_uids": [
+        "48008"
+      ],
+      "time_start": "17:45",
+      "id": "107799"
+    },
+    {
+      "date": "2026-12-02",
       "category_key": "tv",
       "category_name": "テレビ",
       "title": "フジテレビ系「2026FNS歌謡祭 第1夜」",
@@ -9482,16 +9493,6 @@
       "time_start": "18:30",
       "time_end": "23:18",
       "id": "107684"
-    },
-    {
-      "date": "2026-12-02",
-      "category_key": "web",
-      "category_name": "WEB",
-      "title": "SHOWROOM「猫舌SHOWROOM」",
-      "member_uids": [],
-      "time_start": "19:00",
-      "time_end": "21:00",
-      "id": "107117"
     },
     {
       "date": "2026-12-02",
@@ -9504,6 +9505,18 @@
       "time_start": "24:00",
       "time_end": "24:27",
       "id": "106548"
+    },
+    {
+      "date": "2026-12-02",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "BSテレビ東京「漫画クリスタル」岡本姫奈",
+      "member_uids": [
+        "55401"
+      ],
+      "time_start": "24:30",
+      "time_end": "24:59",
+      "id": "107802"
     },
     {
       "date": "2026-12-02",
@@ -9925,6 +9938,18 @@
     },
     {
       "date": "2026-12-09",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "BSテレビ東京「漫画クリスタル」岡本姫奈",
+      "member_uids": [
+        "55401"
+      ],
+      "time_start": "24:30",
+      "time_end": "24:59",
+      "id": "107802"
+    },
+    {
+      "date": "2026-12-09",
       "category_key": "radio",
       "category_name": "ラジオ",
       "title": "ニッポン放送「乃木坂46のオールナイトニッポン」井上和",
@@ -9945,6 +9970,27 @@
         "63102"
       ],
       "id": "107701"
+    },
+    {
+      "date": "2026-12-09",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「Fine」池田瑛紗、鈴木佑捺",
+      "member_uids": [
+        "55397",
+        "63106"
+      ],
+      "id": "107801"
+    },
+    {
+      "date": "2026-12-09",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「週刊少年マガジン」一ノ瀬美空",
+      "member_uids": [
+        "55390"
+      ],
+      "id": "107800"
     },
     {
       "date": "2026-12-09",
@@ -10288,6 +10334,18 @@
       "time_start": "24:00",
       "time_end": "24:27",
       "id": "106548"
+    },
+    {
+      "date": "2026-12-16",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "BSテレビ東京「漫画クリスタル」岡本姫奈",
+      "member_uids": [
+        "55401"
+      ],
+      "time_start": "24:30",
+      "time_end": "24:59",
+      "id": "107802"
     },
     {
       "date": "2026-12-16",
@@ -10856,6 +10914,18 @@
         "55385"
       ],
       "id": "107494"
+    },
+    {
+      "date": "2026-12-27",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "フジテレビ「仮想サスペンス劇場」一ノ瀬美空",
+      "member_uids": [
+        "55390"
+      ],
+      "time_start": "16:00",
+      "time_end": "17:25",
+      "id": "107803"
     },
     {
       "date": "2026-12-27",

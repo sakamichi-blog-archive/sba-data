@@ -1,5 +1,5 @@
 {
-  "count": 440,
+  "count": 441,
   "events": [
     {
       "date": "2026-08-01",
@@ -4024,6 +4024,17 @@
       ],
       "time_start": "18:00",
       "id": "11510"
+    },
+    {
+      "date": "2026-12-02",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「AI大作戦」",
+      "member_uids": [
+        "31"
+      ],
+      "time_start": "24:15",
+      "id": "12382"
     },
     {
       "date": "2026-12-03",

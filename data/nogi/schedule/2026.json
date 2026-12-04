@@ -1,5 +1,5 @@
 {
-  "count": 931,
+  "count": 939,
   "events": [
     {
       "date": "2026-08-01",
@@ -9578,6 +9578,30 @@
     },
     {
       "date": "2026-12-02",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "「ダ・ヴィンチWeb」五百城茉央、金川紗耶、川﨑桜",
+      "member_uids": [
+        "48010",
+        "55396",
+        "55400"
+      ],
+      "id": "107805"
+    },
+    {
+      "date": "2026-12-02",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "「モデルプレス」五百城茉央、金川紗耶、川﨑桜",
+      "member_uids": [
+        "48010",
+        "55396",
+        "55400"
+      ],
+      "id": "107806"
+    },
+    {
+      "date": "2026-12-02",
       "category_key": "book",
       "category_name": "書籍",
       "title": "「週刊テレビガイド」五百城茉央、金川紗耶、川﨑桜",
@@ -9645,6 +9669,17 @@
       "time_start": "17:45",
       "time_end": "22:00",
       "id": "107518"
+    },
+    {
+      "date": "2026-12-04",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "SHOWROOM「のぎおび」筒井あやめ",
+      "member_uids": [
+        "48017"
+      ],
+      "time_start": "18:30",
+      "id": "107807"
     },
     {
       "date": "2026-12-04",
@@ -9743,6 +9778,17 @@
       "id": "107703"
     },
     {
+      "date": "2026-12-04",
+      "category_key": "mobile",
+      "category_name": "モバイル・アプリ",
+      "title": "のぎ動画「あやめにオススメ #11 巨大生物をオススメ！」筒井あやめ、鈴木佑捺",
+      "member_uids": [
+        "48017",
+        "63106"
+      ],
+      "id": "107809"
+    },
+    {
       "date": "2026-12-05",
       "category_key": "radio",
       "category_name": "ラジオ",
@@ -9765,6 +9811,18 @@
       "time_start": "11:30",
       "time_end": "12:00",
       "id": "107022"
+    },
+    {
+      "date": "2026-12-05",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "ニコニコ生放送「生のアイドルが好き」田村真佑、金川紗耶",
+      "member_uids": [
+        "48010",
+        "48015"
+      ],
+      "time_start": "21:00",
+      "id": "107808"
     },
     {
       "date": "2026-12-06",
@@ -9952,13 +10010,15 @@
       "date": "2026-12-09",
       "category_key": "radio",
       "category_name": "ラジオ",
-      "title": "ニッポン放送「乃木坂46のオールナイトニッポン」井上和",
+      "title": "ニッポン放送「乃木坂46のオールナイトニッポン」井上和、川﨑桜、瀬戸口心月",
       "member_uids": [
-        "55389"
+        "55389",
+        "55400",
+        "63107"
       ],
       "time_start": "25:00",
       "time_end": "27:00",
-      "id": "107773"
+      "id": "107811"
     },
     {
       "date": "2026-12-09",
@@ -10006,13 +10066,15 @@
       "date": "2026-12-10",
       "category_key": "radio",
       "category_name": "ラジオ",
-      "title": "TOKYO FM「SCHOOL OF LOCK!（ARTIST LOCKS!「乃木坂LOCKS!」）」賀喜遥香",
+      "title": "TOKYO FM「SCHOOL OF LOCK!」賀喜遥香、川﨑桜、瀬戸口心月",
       "member_uids": [
-        "48008"
+        "48008",
+        "55400",
+        "63107"
       ],
       "time_start": "22:00",
       "time_end": "23:55",
-      "id": "106859"
+      "id": "107813"
     },
     {
       "date": "2026-12-10",
@@ -10243,6 +10305,18 @@
     },
     {
       "date": "2026-12-14",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「TV LIFE」五百城茉央、金川紗耶、川﨑桜",
+      "member_uids": [
+        "48010",
+        "55396",
+        "55400"
+      ],
+      "id": "107804"
+    },
+    {
+      "date": "2026-12-14",
       "category_key": "musical",
       "category_name": "舞台/ミュージカル",
       "title": "ミュージカル『FOUR MINUTES -4分間のピアニスト-』林瑠奈",
@@ -10369,7 +10443,7 @@
       ],
       "time_start": "22:00",
       "time_end": "23:55",
-      "id": "106859"
+      "id": "107812"
     },
     {
       "date": "2026-12-17",
@@ -10641,6 +10715,18 @@
       "date": "2026-12-22",
       "category_key": "tv",
       "category_name": "テレビ",
+      "title": "ABCテレビ「千鳥ナイト「大悟's BET」」弓木奈於",
+      "member_uids": [
+        "55387"
+      ],
+      "time_start": "23:17",
+      "time_end": "24:17",
+      "id": "107810"
+    },
+    {
+      "date": "2026-12-22",
+      "category_key": "tv",
+      "category_name": "テレビ",
       "title": "TOKYO MX「小峠英二のなんて美だ！」池田瑛紗",
       "member_uids": [
         "55397"
@@ -10690,6 +10776,18 @@
       "time_start": "19:00",
       "time_end": "21:00",
       "id": "107117"
+    },
+    {
+      "date": "2026-12-23",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "ABCテレビ「千鳥ナイト「大悟's BET」」弓木奈於",
+      "member_uids": [
+        "55387"
+      ],
+      "time_start": "23:17",
+      "time_end": "24:17",
+      "id": "107810"
     },
     {
       "date": "2026-12-23",
@@ -10768,7 +10866,7 @@
       ],
       "time_start": "22:00",
       "time_end": "23:55",
-      "id": "106859"
+      "id": "107812"
     },
     {
       "date": "2026-12-24",
@@ -11101,7 +11199,7 @@
       ],
       "time_start": "22:00",
       "time_end": "23:55",
-      "id": "106859"
+      "id": "107812"
     }
   ]
 }

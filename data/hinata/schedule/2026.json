@@ -1,5 +1,5 @@
 {
-  "count": 441,
+  "count": 446,
   "events": [
     {
       "date": "2026-08-01",
@@ -4064,6 +4064,30 @@
     {
       "date": "2026-12-04",
       "category_key": "media",
+      "category_name": "配信",
+      "title": "ABEMA「カンニング竹山のイチバン研究所」",
+      "member_uids": [
+        "31",
+        "34"
+      ],
+      "time_start": "21:00",
+      "id": "12453"
+    },
+    {
+      "date": "2026-12-04",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "ABEMA「しくじり先生 俺みたいになるな!!」",
+      "member_uids": [
+        "31",
+        "34"
+      ],
+      "time_start": "21:30",
+      "id": "12452"
+    },
+    {
+      "date": "2026-12-04",
+      "category_key": "media",
       "category_name": "ラジオ",
       "title": "J-WAVE「LOGISTEED RADIONOMICS」",
       "member_uids": [
@@ -4111,6 +4135,29 @@
       ],
       "time_start": "08:30",
       "id": "10118"
+    },
+    {
+      "date": "2026-12-05",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「王様のブランチ」",
+      "member_uids": [
+        "22"
+      ],
+      "time_start": "09:30",
+      "time_end": "14:00",
+      "id": "12454"
+    },
+    {
+      "date": "2026-12-06",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「世界中のカメラが捉えた衝撃的瞬間TOP40」",
+      "member_uids": [
+        "12"
+      ],
+      "time_start": "18:30",
+      "id": "12455"
     },
     {
       "date": "2026-12-06",
@@ -4188,6 +4235,17 @@
       "member_uids": [],
       "time_start": "18:30",
       "id": "12342"
+    },
+    {
+      "date": "2026-12-09",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「AI大作戦」",
+      "member_uids": [
+        "31"
+      ],
+      "time_start": "24:15",
+      "id": "12456"
     },
     {
       "date": "2026-12-10",

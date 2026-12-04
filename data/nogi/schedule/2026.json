@@ -1,5 +1,5 @@
 {
-  "count": 939,
+  "count": 943,
   "events": [
     {
       "date": "2026-08-01",
@@ -9974,6 +9974,18 @@
     },
     {
       "date": "2026-12-09",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "CBCテレビ「生放送！デララバ！愛知岐阜三重の日本一を徹底調査２時間ＳＰ」岡本姫奈",
+      "member_uids": [
+        "55401"
+      ],
+      "time_start": "19:00",
+      "time_end": "21:00",
+      "id": "107815"
+    },
+    {
+      "date": "2026-12-09",
       "category_key": "web",
       "category_name": "WEB",
       "title": "SHOWROOM「猫舌SHOWROOM」",
@@ -10097,6 +10109,18 @@
         "55392"
       ],
       "id": "107702"
+    },
+    {
+      "date": "2026-12-11",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "NHK FM（千葉放送局）「花ラジちば」柴田柚菜",
+      "member_uids": [
+        "48013"
+      ],
+      "time_start": "11:00",
+      "time_end": "12:00",
+      "id": "107814"
     },
     {
       "date": "2026-12-11",
@@ -11005,6 +11029,16 @@
     },
     {
       "date": "2026-12-26",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "「リアル脱出ゲーム『終わらないクリスマスからの脱出』」伊藤理々杏",
+      "member_uids": [
+        "36749"
+      ],
+      "id": "107816"
+    },
+    {
+      "date": "2026-12-26",
       "category_key": "musical",
       "category_name": "舞台/ミュージカル",
       "title": "ミュージカル『FOUR MINUTES -4分間のピアニスト-』林瑠奈",
@@ -11054,6 +11088,16 @@
       "time_start": "24:15",
       "time_end": "24:45",
       "id": "107783"
+    },
+    {
+      "date": "2026-12-27",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "「リアル脱出ゲーム『終わらないクリスマスからの脱出』」伊藤理々杏",
+      "member_uids": [
+        "36749"
+      ],
+      "id": "107816"
     },
     {
       "date": "2026-12-27",

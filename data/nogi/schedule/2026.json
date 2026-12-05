@@ -1,5 +1,5 @@
 {
-  "count": 943,
+  "count": 944,
   "events": [
     {
       "date": "2026-08-01",
@@ -9811,6 +9811,16 @@
       "time_start": "11:30",
       "time_end": "12:00",
       "id": "107022"
+    },
+    {
+      "date": "2026-12-05",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "フジテレビ系「MUSIC FAIR」",
+      "member_uids": [],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "107817"
     },
     {
       "date": "2026-12-05",

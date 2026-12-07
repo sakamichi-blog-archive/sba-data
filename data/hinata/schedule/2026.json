@@ -1,5 +1,5 @@
 {
-  "count": 446,
+  "count": 447,
   "events": [
     {
       "date": "2026-08-01",
@@ -4226,6 +4226,17 @@
         "37"
       ],
       "id": "10215"
+    },
+    {
+      "date": "2026-12-08",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "SHOWROOM配信(大田美月)",
+      "member_uids": [
+        "37"
+      ],
+      "time_start": "21:00",
+      "id": "12478"
     },
     {
       "date": "2026-12-09",

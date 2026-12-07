@@ -9893,6 +9893,17 @@
     },
     {
       "date": "2026-12-07",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "SHOWROOM「のぎおび」瀬戸口心月",
+      "member_uids": [
+        "63107"
+      ],
+      "time_start": "19:00",
+      "id": "107822"
+    },
+    {
+      "date": "2026-12-07",
       "category_key": "radio",
       "category_name": "ラジオ",
       "title": "文化放送「レコメン！」長嶋凛桜、瀬戸口心月",
@@ -10288,11 +10299,14 @@
       "date": "2026-12-13",
       "category_key": "radio",
       "category_name": "ラジオ",
-      "title": "文化放送「乃木坂46の「の」」",
-      "member_uids": [],
+      "title": "文化放送「乃木坂46の「の」」伊藤理々杏、大越ひなの",
+      "member_uids": [
+        "36749",
+        "63102"
+      ],
       "time_start": "18:00",
       "time_end": "18:30",
-      "id": "107515"
+      "id": "107823"
     },
     {
       "date": "2026-12-13",
@@ -10305,16 +10319,6 @@
       "time_start": "20:00",
       "time_end": "20:45",
       "id": "107645"
-    },
-    {
-      "date": "2026-12-13",
-      "category_key": "radio",
-      "category_name": "ラジオ",
-      "title": "NHK AM「らじらー！サンデー」",
-      "member_uids": [],
-      "time_start": "20:05",
-      "time_end": "22:55",
-      "id": "106124"
     },
     {
       "date": "2026-12-13",

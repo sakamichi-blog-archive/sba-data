@@ -1,5 +1,5 @@
 {
-  "count": 949,
+  "count": 950,
   "events": [
     {
       "date": "2026-08-01",
@@ -9960,6 +9960,17 @@
     },
     {
       "date": "2026-12-08",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "SHOWROOM「のぎおび」矢田萌華",
+      "member_uids": [
+        "63111"
+      ],
+      "time_start": "18:45",
+      "id": "107826"
+    },
+    {
+      "date": "2026-12-08",
       "category_key": "radio",
       "category_name": "ラジオ",
       "title": "FM FUJI「フニャフニャ伝説」愛宕心響",
@@ -10710,11 +10721,15 @@
       "date": "2026-12-20",
       "category_key": "radio",
       "category_name": "ラジオ",
-      "title": "NHK AM「らじらー！サンデー」",
-      "member_uids": [],
+      "title": "NHK AM「らじらー！サンデー」川﨑桜、中西アルノ、池田瑛紗",
+      "member_uids": [
+        "55395",
+        "55397",
+        "55400"
+      ],
       "time_start": "20:05",
       "time_end": "22:55",
-      "id": "106124"
+      "id": "107827"
     },
     {
       "date": "2026-12-20",

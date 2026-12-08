@@ -1,5 +1,5 @@
 {
-  "count": 453,
+  "count": 455,
   "events": [
     {
       "date": "2026-08-01",
@@ -4075,6 +4075,15 @@
     {
       "date": "2026-12-11",
       "category_key": "media",
+      "category_name": "テレビ",
+      "title": "NHK総合「MUSIC EXPO 2026 in TAIPEI ARENA」",
+      "member_uids": [],
+      "time_start": "22:30",
+      "id": "12471"
+    },
+    {
+      "date": "2026-12-11",
+      "category_key": "media",
       "category_name": "雑誌",
       "title": "「ar」1月号",
       "member_uids": [
@@ -4164,6 +4173,17 @@
       "title": "16th Single『愛MUST BE』発売記念 オンラインミート＆グリート（個別トーク会）",
       "member_uids": [],
       "id": "12163"
+    },
+    {
+      "date": "2026-12-14",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS系「CDTVライブ！ライブ！クリスマス LOVE SONG Fes.」",
+      "member_uids": [
+        "51"
+      ],
+      "time_start": "18:30",
+      "id": "12472"
     },
     {
       "date": "2026-12-14",

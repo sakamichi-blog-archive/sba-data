@@ -1,5 +1,5 @@
 {
-  "count": 954,
+  "count": 955,
   "events": [
     {
       "date": "2026-08-01",
@@ -10063,16 +10063,6 @@
     },
     {
       "date": "2026-12-09",
-      "category_key": "web",
-      "category_name": "WEB",
-      "title": "SHOWROOM「猫舌SHOWROOM」",
-      "member_uids": [],
-      "time_start": "19:00",
-      "time_end": "21:00",
-      "id": "107117"
-    },
-    {
-      "date": "2026-12-09",
       "category_key": "radio",
       "category_name": "ラジオ",
       "title": "BAYFM「乃木坂46 小川彩のbaby baby maybe」小川彩",
@@ -10161,6 +10151,18 @@
         "55385"
       ],
       "id": "107491"
+    },
+    {
+      "date": "2026-12-10",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "「RUNWAY+ by GirlsAward」金川紗耶、弓木奈於",
+      "member_uids": [
+        "48010",
+        "55387"
+      ],
+      "time_start": "18:00",
+      "id": "107835"
     },
     {
       "date": "2026-12-10",
@@ -10351,6 +10353,21 @@
       "time_start": "23:00",
       "time_end": "23:30",
       "id": "107818"
+    },
+    {
+      "date": "2026-12-12",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "TBSチャンネル1「乃木坂お試し中」伊藤理々杏、金川紗耶、岡本姫奈、長嶋凛桜",
+      "member_uids": [
+        "36749",
+        "48010",
+        "55401",
+        "63108"
+      ],
+      "time_start": "23:00",
+      "time_end": "24:00",
+      "id": "107833"
     },
     {
       "date": "2026-12-12",

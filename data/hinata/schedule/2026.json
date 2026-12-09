@@ -1,5 +1,5 @@
 {
-  "count": 447,
+  "count": 450,
   "events": [
     {
       "date": "2026-08-01",
@@ -4366,6 +4366,17 @@
     {
       "date": "2026-12-13",
       "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ新広島「日向坂46竹内希来里の地元できらる」",
+      "member_uids": [
+        "30"
+      ],
+      "time_start": "25:25",
+      "id": "12484"
+    },
+    {
+      "date": "2026-12-13",
+      "category_key": "media",
       "category_name": "配信",
       "title": "Lemino「まだまだ！日向坂で会いましょう」",
       "member_uids": [],
@@ -4500,6 +4511,17 @@
     {
       "date": "2026-12-20",
       "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ新広島「日向坂46竹内希来里の地元できらる」",
+      "member_uids": [
+        "30"
+      ],
+      "time_start": "25:25",
+      "id": "12485"
+    },
+    {
+      "date": "2026-12-20",
+      "category_key": "media",
       "category_name": "配信",
       "title": "Lemino「まだまだ！日向坂で会いましょう」",
       "member_uids": [],
@@ -4534,6 +4556,16 @@
       "member_uids": [],
       "time_start": "18:30",
       "id": "12342"
+    },
+    {
+      "date": "2026-12-22",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「VOCE」",
+      "member_uids": [
+        "12"
+      ],
+      "id": "12486"
     },
     {
       "date": "2026-12-23",

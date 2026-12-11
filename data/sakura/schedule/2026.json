@@ -1,5 +1,5 @@
 {
-  "count": 455,
+  "count": 457,
   "events": [
     {
       "date": "2026-08-01",
@@ -4227,6 +4227,17 @@
     },
     {
       "date": "2026-12-16",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "MRT宮崎放送「わけもん！！」",
+      "member_uids": [
+        "48"
+      ],
+      "time_start": "19:00",
+      "id": "12492"
+    },
+    {
+      "date": "2026-12-16",
       "category_key": "event",
       "category_name": "ライブ",
       "title": "「16th Single BACKS LIVE!!」",
@@ -4498,6 +4509,16 @@
       ],
       "time_start": "22:00",
       "id": "12402"
+    },
+    {
+      "date": "2026-12-25",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「B.L.T.」2月号",
+      "member_uids": [
+        "77"
+      ],
+      "id": "12493"
     },
     {
       "date": "2026-12-25",

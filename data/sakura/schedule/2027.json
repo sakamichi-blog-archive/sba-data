@@ -1,5 +1,5 @@
 {
-  "count": 62,
+  "count": 65,
   "events": [
     {
       "date": "2027-01-01",
@@ -25,6 +25,15 @@
       "member_uids": [],
       "time_start": "22:00",
       "id": "10472"
+    },
+    {
+      "date": "2027-01-02",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "NHK BS「MUSIC EXPO 2026 in TAIPEI ARENA SPECIAL EDITION」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "id": "12487"
     },
     {
       "date": "2027-01-02",
@@ -85,6 +94,16 @@
       "member_uids": [],
       "time_start": "25:20",
       "id": "8793"
+    },
+    {
+      "date": "2027-01-04",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「日経エンタテインメント！」",
+      "member_uids": [
+        "54"
+      ],
+      "id": "12488"
     },
     {
       "date": "2027-01-05",
@@ -374,6 +393,16 @@
       "title": "「FRIDAY」",
       "member_uids": [],
       "id": "8817"
+    },
+    {
+      "date": "2027-01-22",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「VOCE」3月号",
+      "member_uids": [
+        "46"
+      ],
+      "id": "12489"
     },
     {
       "date": "2027-01-22",

@@ -1,5 +1,5 @@
 {
-  "count": 957,
+  "count": 962,
   "events": [
     {
       "date": "2026-08-01",
@@ -10239,6 +10239,18 @@
     },
     {
       "date": "2026-12-11",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "SHOWROOM「のぎおび」森平麗心",
+      "member_uids": [
+        "63110"
+      ],
+      "time_start": "17:15",
+      "time_end": "17:45",
+      "id": "107843"
+    },
+    {
+      "date": "2026-12-11",
       "category_key": "radio",
       "category_name": "ラジオ",
       "title": "FM FUJI「～DJ KOO PRESENTS～ BEAT GOES ON」鈴木佑捺",
@@ -10300,6 +10312,23 @@
     },
     {
       "date": "2026-12-11",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「東京パソコンクラブ」弓木奈於、大越ひなの、五百城茉央、田村真佑、林瑠奈　※ナレーション：鈴木佑捺",
+      "member_uids": [
+        "48015",
+        "55385",
+        "55387",
+        "55396",
+        "63102",
+        "63106"
+      ],
+      "time_start": "26:00",
+      "time_end": "26:30",
+      "id": "107838"
+    },
+    {
+      "date": "2026-12-11",
       "category_key": "book",
       "category_name": "書籍",
       "title": "「ar」一ノ瀬美空",
@@ -10307,6 +10336,16 @@
         "55390"
       ],
       "id": "107744"
+    },
+    {
+      "date": "2026-12-11",
+      "category_key": "mobile",
+      "category_name": "モバイル・アプリ",
+      "title": "のぎ動画「ひとりでできるもん セカンド #8」長嶋凛桜",
+      "member_uids": [
+        "63108"
+      ],
+      "id": "107842"
     },
     {
       "date": "2026-12-11",
@@ -10366,6 +10405,16 @@
       "time_start": "23:00",
       "time_end": "24:00",
       "id": "107833"
+    },
+    {
+      "date": "2026-12-12",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "YouTube「ジャンプチャンネル『俺だけ気づいちゃった大賞』」田村真佑",
+      "member_uids": [
+        "48015"
+      ],
+      "id": "107841"
     },
     {
       "date": "2026-12-12",
@@ -10603,13 +10652,15 @@
       "date": "2026-12-17",
       "category_key": "radio",
       "category_name": "ラジオ",
-      "title": "TOKYO FM「SCHOOL OF LOCK!（ARTIST LOCKS!「乃木坂LOCKS!」）」賀喜遥香",
+      "title": "TOKYO FM「SCHOOL OF LOCK!（ARTIST LOCKS!「乃木坂LOCKS!」）」賀喜遥香、川﨑桜、瀬戸口心月",
       "member_uids": [
-        "48008"
+        "48008",
+        "55400",
+        "63107"
       ],
       "time_start": "22:00",
       "time_end": "23:55",
-      "id": "107812"
+      "id": "107844"
     },
     {
       "date": "2026-12-17",
@@ -10735,6 +10786,17 @@
       "title": "「43rdSGアンダーライブ」",
       "member_uids": [],
       "id": "107665"
+    },
+    {
+      "date": "2026-12-18",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "YouTube「『エヴァンゲリオン』インフォメーション 2026-2027 YouTube」池田瑛紗、賀喜遥香",
+      "member_uids": [
+        "48008",
+        "55397"
+      ],
+      "id": "107845"
     },
     {
       "date": "2026-12-18",

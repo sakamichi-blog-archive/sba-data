@@ -1,5 +1,5 @@
 {
-  "count": 964,
+  "count": 968,
   "events": [
     {
       "date": "2026-08-01",
@@ -10499,6 +10499,18 @@
       "date": "2026-12-14",
       "category_key": "web",
       "category_name": "WEB",
+      "title": "SHOWROOM「のぎおび」弓木奈於",
+      "member_uids": [
+        "55387"
+      ],
+      "time_start": "18:15",
+      "time_end": "18:45",
+      "id": "107851"
+    },
+    {
+      "date": "2026-12-14",
+      "category_key": "web",
+      "category_name": "WEB",
       "title": "YouTube「「乃木坂46分TV」6期生全国ツアー2026 FINAL! 前々夜祭！」6期生",
       "member_uids": [
         "63101",
@@ -10515,6 +10527,17 @@
       ],
       "time_start": "19:00",
       "id": "107848"
+    },
+    {
+      "date": "2026-12-14",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "YouTube「週刊乃木坂ニュース」菅原咲月",
+      "member_uids": [
+        "55391"
+      ],
+      "time_start": "20:00",
+      "id": "107852"
     },
     {
       "date": "2026-12-14",
@@ -10562,6 +10585,14 @@
         "55400"
       ],
       "id": "107804"
+    },
+    {
+      "date": "2026-12-14",
+      "category_key": "mobile",
+      "category_name": "モバイル・アプリ",
+      "title": "のぎ動画「34thSG アンダーライブ」",
+      "member_uids": [],
+      "id": "107854"
     },
     {
       "date": "2026-12-14",
@@ -10966,6 +10997,16 @@
       "time_start": "25:29",
       "time_end": "25:59",
       "id": "107519"
+    },
+    {
+      "date": "2026-12-21",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「日経マネ-2月号」五百城茉央",
+      "member_uids": [
+        "55396"
+      ],
+      "id": "107834"
     },
     {
       "date": "2026-12-22",

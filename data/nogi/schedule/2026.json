@@ -1,5 +1,5 @@
 {
-  "count": 968,
+  "count": 975,
   "events": [
     {
       "date": "2026-08-01",
@@ -10606,6 +10606,18 @@
     },
     {
       "date": "2026-12-15",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "SHOWROOM「のぎおび」遠藤さくら",
+      "member_uids": [
+        "48006"
+      ],
+      "time_start": "16:30",
+      "time_end": "17:00",
+      "id": "107855"
+    },
+    {
+      "date": "2026-12-15",
       "category_key": "radio",
       "category_name": "ラジオ",
       "title": "FM FUJI「フニャフニャ伝説」愛宕心響",
@@ -10667,6 +10679,17 @@
       "id": "107492"
     },
     {
+      "date": "2026-12-15",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "日刊スポーツ「坂道の火曜日」伊藤理々杏、岩本蓮加",
+      "member_uids": [
+        "36749",
+        "36750"
+      ],
+      "id": "107856"
+    },
+    {
       "date": "2026-12-16",
       "category_key": "web",
       "category_name": "WEB",
@@ -10711,6 +10734,14 @@
       "time_start": "25:00",
       "time_end": "27:00",
       "id": "107773"
+    },
+    {
+      "date": "2026-12-16",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "「6期生全国ツアー2026 FINAL!」",
+      "member_uids": [],
+      "id": "107857"
     },
     {
       "date": "2026-12-17",
@@ -10826,6 +10857,18 @@
       "time_start": "21:00",
       "time_end": "23:00",
       "id": "107331"
+    },
+    {
+      "date": "2026-12-18",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "日本テレビ「夜バゲット」増田三莉音",
+      "member_uids": [
+        "63109"
+      ],
+      "time_start": "25:59",
+      "time_end": "26:44",
+      "id": "107862"
     },
     {
       "date": "2026-12-18",
@@ -11233,6 +11276,26 @@
     },
     {
       "date": "2026-12-25",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "MTV 「MTV VMAJ 2026」",
+      "member_uids": [],
+      "time_start": "12:30",
+      "time_end": "16:00",
+      "id": "107860"
+    },
+    {
+      "date": "2026-12-25",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "MTV 「MTV VMAJ 2026 -Behind The Scenes- Vol.1」",
+      "member_uids": [],
+      "time_start": "16:00",
+      "time_end": "16:30",
+      "id": "107861"
+    },
+    {
+      "date": "2026-12-25",
       "category_key": "radio",
       "category_name": "ラジオ",
       "title": "FM FUJI「～DJ KOO PRESENTS～ BEAT GOES ON」鈴木佑捺",
@@ -11279,6 +11342,16 @@
       "time_start": "21:00",
       "time_end": "23:00",
       "id": "107331"
+    },
+    {
+      "date": "2026-12-25",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ朝日 （関東地区のみ） 「GIFT Girls Idol Festival Tokyo ダイジェスト」",
+      "member_uids": [],
+      "time_start": "24:40",
+      "time_end": "26:00",
+      "id": "107859"
     },
     {
       "date": "2026-12-25",

@@ -1,5 +1,5 @@
 {
-  "count": 457,
+  "count": 461,
   "events": [
     {
       "date": "2026-08-01",
@@ -4195,6 +4195,21 @@
       "id": "12451"
     },
     {
+      "date": "2026-12-14",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「TV station」12/19号",
+      "member_uids": [
+        "55",
+        "62",
+        "63",
+        "64",
+        "73",
+        "78"
+      ],
+      "id": "12503"
+    },
+    {
       "date": "2026-12-15",
       "category_key": "event",
       "category_name": "ライブ",
@@ -4216,6 +4231,18 @@
         "78"
       ],
       "id": "12269"
+    },
+    {
+      "date": "2026-12-15",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「EX大衆」1・2月合併号",
+      "member_uids": [
+        "61",
+        "64",
+        "66"
+      ],
+      "id": "12500"
     },
     {
       "date": "2026-12-15",
@@ -4427,6 +4454,15 @@
       "id": "12208"
     },
     {
+      "date": "2026-12-21",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS系「CDTV ライブ! ライブ! クリスマス年間ランキングFes.」",
+      "member_uids": [],
+      "time_start": "18:00",
+      "id": "12504"
+    },
+    {
       "date": "2026-12-22",
       "category_key": "media",
       "category_name": "雑誌",
@@ -4463,6 +4499,16 @@
         "51"
       ],
       "id": "12440"
+    },
+    {
+      "date": "2026-12-23",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊少年マガジン」4・5合併号",
+      "member_uids": [
+        "51"
+      ],
+      "id": "12502"
     },
     {
       "date": "2026-12-24",

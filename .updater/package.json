@@ -13,11 +13,11 @@
   },
   "dependencies": {
     "@sakamichi-blog-archive/utils": "^0.11.0",
-    "ics": "^3.12.3"
+    "ics": "^3.13.0"
   },
   "devDependencies": {
     "@types/node": "^26",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^7.0.2",
     "vitest": "^5.1.2"
   },

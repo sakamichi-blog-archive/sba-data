@@ -1,5 +1,5 @@
 {
-  "count": 450,
+  "count": 451,
   "events": [
     {
       "date": "2026-08-01",
@@ -4412,6 +4412,17 @@
         "12"
       ],
       "id": "12369"
+    },
+    {
+      "date": "2026-12-17",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「秘密のコナンSHOW極」",
+      "member_uids": [
+        "14"
+      ],
+      "time_start": "20:54",
+      "id": "12508"
     },
     {
       "date": "2026-12-17",

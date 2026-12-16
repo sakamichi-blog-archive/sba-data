@@ -1,5 +1,5 @@
 {
-  "count": 975,
+  "count": 976,
   "events": [
     {
       "date": "2026-08-01",
@@ -9974,18 +9974,6 @@
       "date": "2026-12-08",
       "category_key": "radio",
       "category_name": "ラジオ",
-      "title": "FM FUJI「フニャフニャ伝説」愛宕心響",
-      "member_uids": [
-        "63101"
-      ],
-      "time_start": "21:00",
-      "time_end": "23:00",
-      "id": "107330"
-    },
-    {
-      "date": "2026-12-08",
-      "category_key": "radio",
-      "category_name": "ラジオ",
       "title": "BAYFM「乃木坂46 柴田柚菜のDreaming time」柴田柚菜",
       "member_uids": [
         "48013"
@@ -10620,13 +10608,13 @@
       "date": "2026-12-15",
       "category_key": "radio",
       "category_name": "ラジオ",
-      "title": "FM FUJI「フニャフニャ伝説」愛宕心響",
+      "title": "FM FUJI「フニャフニャ伝説」金川紗耶",
       "member_uids": [
-        "63101"
+        "48010"
       ],
       "time_start": "21:00",
       "time_end": "23:00",
-      "id": "107330"
+      "id": "107863"
     },
     {
       "date": "2026-12-15",
@@ -10670,6 +10658,17 @@
     },
     {
       "date": "2026-12-15",
+      "category_key": "mobile",
+      "category_name": "モバイル・アプリ",
+      "title": "のぎ動画「乃木坂ぶらり#23　永遠の絆ぶらり」伊藤理々杏、岡本姫奈",
+      "member_uids": [
+        "36749",
+        "55401"
+      ],
+      "id": "107865"
+    },
+    {
+      "date": "2026-12-15",
       "category_key": "musical",
       "category_name": "舞台/ミュージカル",
       "title": "ミュージカル『FOUR MINUTES -4分間のピアニスト-』林瑠奈",
@@ -10693,11 +10692,13 @@
       "date": "2026-12-16",
       "category_key": "web",
       "category_name": "WEB",
-      "title": "SHOWROOM「猫舌SHOWROOM」",
-      "member_uids": [],
-      "time_start": "19:00",
-      "time_end": "21:00",
-      "id": "107117"
+      "title": "SHOWROOM「のぎおび」一ノ瀬美空",
+      "member_uids": [
+        "55390"
+      ],
+      "time_start": "17:30",
+      "time_end": "18:00",
+      "id": "107864"
     },
     {
       "date": "2026-12-16",
@@ -11050,6 +11051,18 @@
         "55396"
       ],
       "id": "107834"
+    },
+    {
+      "date": "2026-12-22",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "日本テレビ系「踊る！さんま御殿!!」五百城茉央",
+      "member_uids": [
+        "55396"
+      ],
+      "time_start": "19:00",
+      "time_end": "22:54",
+      "id": "107866"
     },
     {
       "date": "2026-12-22",

@@ -1,5 +1,5 @@
 {
-  "count": 451,
+  "count": 452,
   "events": [
     {
       "date": "2026-08-01",
@@ -4448,6 +4448,17 @@
       ],
       "time_start": "11:30",
       "id": "11521"
+    },
+    {
+      "date": "2026-12-18",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "ABEMA「カンニング竹山のイチバン研究所」",
+      "member_uids": [
+        "31"
+      ],
+      "time_start": "21:00",
+      "id": "12509"
     },
     {
       "date": "2026-12-18",

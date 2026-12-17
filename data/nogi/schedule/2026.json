@@ -1,5 +1,5 @@
 {
-  "count": 979,
+  "count": 980,
   "events": [
     {
       "date": "2026-08-01",
@@ -10829,6 +10829,18 @@
         "55401"
       ],
       "id": "100888"
+    },
+    {
+      "date": "2026-12-18",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "SHOWROOM「のぎおび」川﨑桜",
+      "member_uids": [
+        "55400"
+      ],
+      "time_start": "16:30",
+      "time_end": "17:00",
+      "id": "107873"
     },
     {
       "date": "2026-12-18",

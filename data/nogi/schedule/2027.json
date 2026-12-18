@@ -1,5 +1,5 @@
 {
-  "count": 25,
+  "count": 26,
   "events": [
     {
       "date": "2027-01-04",
@@ -90,6 +90,16 @@
         "63105"
       ],
       "id": "105455"
+    },
+    {
+      "date": "2027-01-15",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「20±SWEET 2027 JANUARY」 冨里奈央",
+      "member_uids": [
+        "55393"
+      ],
+      "id": "107875"
     },
     {
       "date": "2027-01-16",

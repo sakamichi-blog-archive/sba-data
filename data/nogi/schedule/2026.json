@@ -11404,13 +11404,14 @@
       "date": "2026-12-25",
       "category_key": "radio",
       "category_name": "ラジオ",
-      "title": "FM FUJI「沈黙の金曜日」弓木奈於",
+      "title": "FM FUJI「沈黙の金曜日」弓木奈於、菅原咲月",
       "member_uids": [
-        "55387"
+        "55387",
+        "55391"
       ],
       "time_start": "21:00",
       "time_end": "23:00",
-      "id": "107331"
+      "id": "107876"
     },
     {
       "date": "2026-12-25",

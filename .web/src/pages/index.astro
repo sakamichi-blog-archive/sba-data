@@ -1,6 +1,5 @@
 ---
 import "../styles/index.scss"
-
 import Layout from "../layouts/Layout.astro"
 import { getGroupYears } from "../lib/years"
 
@@ -10,22 +9,20 @@ const groupYears = getGroupYears()
 <Layout title="Blog Contributions">
   <div class="index">
     <ul class="index__groups">
-      {
-        groupYears.map(({ englishShort, key, years }) => (
-          <li class="index__groups__group">
-            <h2>{englishShort}</h2>
-            <ul class="index__groups__group__years">
-              {years.map(year => (
-                <li class="index__groups__group__years__year">
-                  <a href={`/${key}/${year}`} title={`${englishShort} ${year}`}>
-                    {year}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </li>
-        ))
-      }
+      {groupYears.map(({ englishShort, key, years }) => (
+        <li class="index__groups__group">
+          <h2>{englishShort}</h2>
+          <ul class="index__groups__group__years">
+            {years.map(year => (
+              <li class="index__groups__group__years__year">
+                <a href={`/${key}/${year}`} title={`${englishShort} ${year}`}>
+                  {year}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </li>
+      ))}
     </ul>
   </div>
 </Layout>

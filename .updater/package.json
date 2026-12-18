@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "@sakamichi-blog-archive/utils": "^0.11.0",
-    "ics": "^3.13.0"
+    "ics": "^3.13.2"
   },
   "devDependencies": {
     "@types/node": "^26",

@@ -1,5 +1,5 @@
 {
-  "count": 982,
+  "count": 985,
   "events": [
     {
       "date": "2026-08-01",
@@ -11354,6 +11354,18 @@
     },
     {
       "date": "2026-12-25",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "ニッポン放送「第52回 ラジオ・チャリティ・ミュージックソン」井上和",
+      "member_uids": [
+        "36753",
+        "55389"
+      ],
+      "time_start": "09:00",
+      "id": "107880"
+    },
+    {
+      "date": "2026-12-25",
       "category_key": "tv",
       "category_name": "テレビ",
       "title": "MTV 「MTV VMAJ 2026」",
@@ -11434,6 +11446,20 @@
     },
     {
       "date": "2026-12-25",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "TBSラジオ「JUNK バナナマンのバナナムーンGOLD」賀喜遥香、田村真佑、弓木奈於",
+      "member_uids": [
+        "48008",
+        "48015",
+        "55387"
+      ],
+      "time_start": "25:00",
+      "time_end": "27:00",
+      "id": "107878"
+    },
+    {
+      "date": "2026-12-25",
       "category_key": "book",
       "category_name": "書籍",
       "title": "「B.L.T.」奥田いろは、菅原咲月",
@@ -11452,6 +11478,19 @@
         "55385"
       ],
       "id": "107494"
+    },
+    {
+      "date": "2026-12-26",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "フジテレビ系「めざましどようび」川﨑桜",
+      "member_uids": [
+        "253",
+        "55400"
+      ],
+      "time_start": "06:00",
+      "time_end": "08:30",
+      "id": "107879"
     },
     {
       "date": "2026-12-26",

@@ -1,5 +1,5 @@
 {
-  "count": 985,
+  "count": 990,
   "events": [
     {
       "date": "2026-08-01",
@@ -11031,6 +11031,14 @@
     },
     {
       "date": "2026-12-20",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "「6期生全国ツアー2026 FINAL! リピート配信」",
+      "member_uids": [],
+      "id": "107882"
+    },
+    {
+      "date": "2026-12-20",
       "category_key": "musical",
       "category_name": "舞台/ミュージカル",
       "title": "ミュージカル『FOUR MINUTES -4分間のピアニスト-』林瑠奈",
@@ -11386,6 +11394,16 @@
     },
     {
       "date": "2026-12-25",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ朝日系「ミュージックステーション　SUPER　LIVE　2026」",
+      "member_uids": [],
+      "time_start": "16:30",
+      "time_end": "23:10",
+      "id": "107885"
+    },
+    {
+      "date": "2026-12-25",
       "category_key": "radio",
       "category_name": "ラジオ",
       "title": "FM FUJI「～DJ KOO PRESENTS～ BEAT GOES ON」鈴木佑捺",
@@ -11460,6 +11478,14 @@
     },
     {
       "date": "2026-12-25",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "「43rdSGアンダーライブ リピート配信」",
+      "member_uids": [],
+      "id": "107883"
+    },
+    {
+      "date": "2026-12-25",
       "category_key": "book",
       "category_name": "書籍",
       "title": "「B.L.T.」奥田いろは、菅原咲月",
@@ -11515,6 +11541,14 @@
       "time_start": "23:30",
       "time_end": "25:00",
       "id": "107778"
+    },
+    {
+      "date": "2026-12-26",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "「43rdSGアンダーライブ リピート配信」",
+      "member_uids": [],
+      "id": "107883"
     },
     {
       "date": "2026-12-26",
@@ -11597,6 +11631,14 @@
         "36749"
       ],
       "id": "107816"
+    },
+    {
+      "date": "2026-12-27",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "「大感謝祭2026 リピート配信」",
+      "member_uids": [],
+      "id": "107884"
     },
     {
       "date": "2026-12-27",

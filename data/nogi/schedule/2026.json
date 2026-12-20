@@ -1,5 +1,5 @@
 {
-  "count": 990,
+  "count": 991,
   "events": [
     {
       "date": "2026-08-01",
@@ -11478,6 +11478,18 @@
     },
     {
       "date": "2026-12-25",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "日本テレビ「夜バゲット」森平麗心",
+      "member_uids": [
+        "63110"
+      ],
+      "time_start": "25:59",
+      "time_end": "26:44",
+      "id": "107887"
+    },
+    {
+      "date": "2026-12-25",
       "category_key": "live",
       "category_name": "ライブ/イベント",
       "title": "「43rdSGアンダーライブ リピート配信」",
@@ -11596,11 +11608,14 @@
       "date": "2026-12-27",
       "category_key": "radio",
       "category_name": "ラジオ",
-      "title": "文化放送「乃木坂46の「の」」",
-      "member_uids": [],
+      "title": "文化放送「乃木坂46の「の」」大越ひなの、一ノ瀬美空",
+      "member_uids": [
+        "55390",
+        "63102"
+      ],
       "time_start": "18:00",
       "time_end": "18:30",
-      "id": "107515"
+      "id": "107886"
     },
     {
       "date": "2026-12-27",

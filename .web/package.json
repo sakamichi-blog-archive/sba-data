@@ -9,7 +9,7 @@
     "preview": "wrangler dev",
     "deploy": "wrangler deploy",
     "test": "vitest run",
-    "typecheck": "astro check"
+    "typecheck": "tsc --noEmit --runExternalCode"
   },
   "dependencies": {
     "@astrojs/react": "^7.1.10",
@@ -20,11 +20,11 @@
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.12",
+    "@astrojs/ts-content-mapper": "^0.2.1",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "sass": "^1.109.0",
-    "typescript": "^6.0.3",
+    "typescript": "^7.1.2",
     "vitest": "^5.1.2",
     "wrangler": "^4.173.1"
   },

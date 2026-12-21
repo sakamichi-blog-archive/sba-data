@@ -1,5 +1,5 @@
 {
-  "count": 981,
+  "count": 992,
   "events": [
     {
       "date": "2026-08-01",
@@ -10917,22 +10917,6 @@
     },
     {
       "date": "2026-12-18",
-      "category_key": "tv",
-      "category_name": "テレビ",
-      "title": "テレビ東京系「東京パソコンクラブ」弓木奈於、大越ひなの、五百城茉央、田村真佑　※ナレーション：鈴木佑捺",
-      "member_uids": [
-        "48015",
-        "55387",
-        "55396",
-        "63102",
-        "63106"
-      ],
-      "time_start": "26:00",
-      "time_end": "26:30",
-      "id": "107828"
-    },
-    {
-      "date": "2026-12-18",
       "category_key": "live",
       "category_name": "ライブ/イベント",
       "title": "「43rdSGアンダーライブ」",
@@ -10971,6 +10955,31 @@
       "time_start": "11:30",
       "time_end": "12:00",
       "id": "107022"
+    },
+    {
+      "date": "2026-12-19",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「東京パソコンクラブ」弓木奈於、大越ひなの、五百城茉央、田村真佑、林瑠奈　※ナレーション：鈴木佑捺",
+      "member_uids": [
+        "48015",
+        "55385",
+        "55387",
+        "55396",
+        "63102",
+        "63106"
+      ],
+      "time_start": "26:00",
+      "time_end": "26:30",
+      "id": "107837"
+    },
+    {
+      "date": "2026-12-19",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "「大感謝祭2026」",
+      "member_uids": [],
+      "id": "107877"
     },
     {
       "date": "2026-12-19",
@@ -11022,6 +11031,14 @@
     },
     {
       "date": "2026-12-20",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "「6期生全国ツアー2026 FINAL! リピート配信」",
+      "member_uids": [],
+      "id": "107882"
+    },
+    {
+      "date": "2026-12-20",
       "category_key": "musical",
       "category_name": "舞台/ミュージカル",
       "title": "ミュージカル『FOUR MINUTES -4分間のピアニスト-』林瑠奈",
@@ -11029,6 +11046,18 @@
         "55385"
       ],
       "id": "107493"
+    },
+    {
+      "date": "2026-12-21",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "SHOWROOM「のぎおび」愛宕心響",
+      "member_uids": [
+        "63101"
+      ],
+      "time_start": "17:15",
+      "time_end": "17:45",
+      "id": "107888"
     },
     {
       "date": "2026-12-21",
@@ -11345,6 +11374,18 @@
     },
     {
       "date": "2026-12-25",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "ニッポン放送「第52回 ラジオ・チャリティ・ミュージックソン」井上和",
+      "member_uids": [
+        "36753",
+        "55389"
+      ],
+      "time_start": "09:00",
+      "id": "107880"
+    },
+    {
+      "date": "2026-12-25",
       "category_key": "tv",
       "category_name": "テレビ",
       "title": "MTV 「MTV VMAJ 2026」",
@@ -11362,6 +11403,16 @@
       "time_start": "16:00",
       "time_end": "16:30",
       "id": "107861"
+    },
+    {
+      "date": "2026-12-25",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ朝日系「ミュージックステーション　SUPER　LIVE　2026」",
+      "member_uids": [],
+      "time_start": "16:30",
+      "time_end": "23:10",
+      "id": "107885"
     },
     {
       "date": "2026-12-25",
@@ -11404,13 +11455,14 @@
       "date": "2026-12-25",
       "category_key": "radio",
       "category_name": "ラジオ",
-      "title": "FM FUJI「沈黙の金曜日」弓木奈於",
+      "title": "FM FUJI「沈黙の金曜日」弓木奈於、菅原咲月",
       "member_uids": [
-        "55387"
+        "55387",
+        "55391"
       ],
       "time_start": "21:00",
       "time_end": "23:00",
-      "id": "107331"
+      "id": "107876"
     },
     {
       "date": "2026-12-25",
@@ -11421,6 +11473,40 @@
       "time_start": "24:40",
       "time_end": "26:00",
       "id": "107859"
+    },
+    {
+      "date": "2026-12-25",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "TBSラジオ「JUNK バナナマンのバナナムーンGOLD」賀喜遥香、田村真佑、弓木奈於",
+      "member_uids": [
+        "48008",
+        "48015",
+        "55387"
+      ],
+      "time_start": "25:00",
+      "time_end": "27:00",
+      "id": "107878"
+    },
+    {
+      "date": "2026-12-25",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "日本テレビ「夜バゲット」森平麗心",
+      "member_uids": [
+        "63110"
+      ],
+      "time_start": "25:59",
+      "time_end": "26:44",
+      "id": "107887"
+    },
+    {
+      "date": "2026-12-25",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "「43rdSGアンダーライブ リピート配信」",
+      "member_uids": [],
+      "id": "107883"
     },
     {
       "date": "2026-12-25",
@@ -11445,6 +11531,19 @@
     },
     {
       "date": "2026-12-26",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "フジテレビ系「めざましどようび」川﨑桜",
+      "member_uids": [
+        "253",
+        "55400"
+      ],
+      "time_start": "06:00",
+      "time_end": "08:30",
+      "id": "107879"
+    },
+    {
+      "date": "2026-12-26",
       "category_key": "radio",
       "category_name": "ラジオ",
       "title": "TOKAI RADIO「乃木坂46　岡本姫奈のおかひな時間」岡本姫奈",
@@ -11466,6 +11565,14 @@
       "time_start": "23:30",
       "time_end": "25:00",
       "id": "107778"
+    },
+    {
+      "date": "2026-12-26",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "「43rdSGアンダーライブ リピート配信」",
+      "member_uids": [],
+      "id": "107883"
     },
     {
       "date": "2026-12-26",
@@ -11513,11 +11620,14 @@
       "date": "2026-12-27",
       "category_key": "radio",
       "category_name": "ラジオ",
-      "title": "文化放送「乃木坂46の「の」」",
-      "member_uids": [],
+      "title": "文化放送「乃木坂46の「の」」大越ひなの、一ノ瀬美空",
+      "member_uids": [
+        "55390",
+        "63102"
+      ],
       "time_start": "18:00",
       "time_end": "18:30",
-      "id": "107515"
+      "id": "107886"
     },
     {
       "date": "2026-12-27",
@@ -11548,6 +11658,14 @@
         "36749"
       ],
       "id": "107816"
+    },
+    {
+      "date": "2026-12-27",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "「大感謝祭2026 リピート配信」",
+      "member_uids": [],
+      "id": "107884"
     },
     {
       "date": "2026-12-27",

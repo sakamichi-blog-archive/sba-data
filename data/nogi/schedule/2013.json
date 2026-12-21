@@ -1,0 +1,6603 @@
+{
+  "count": 692,
+  "events": [
+    {
+      "date": "2013-01-02",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "日刊スポーツ東北６県版「いこまびより」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "29065"
+    },
+    {
+      "date": "2013-01-03",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "松尾 美佑",
+      "member_uids": [
+        "55386"
+      ],
+      "id": "100071"
+    },
+    {
+      "date": "2013-01-05",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "29067"
+    },
+    {
+      "date": "2013-01-05",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "全国握手会＠幕張メッセ",
+      "member_uids": [],
+      "id": "29066"
+    },
+    {
+      "date": "2013-01-06",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "29069"
+    },
+    {
+      "date": "2013-01-06",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "4th個別握手会 千葉県・幕張メッセ",
+      "member_uids": [],
+      "id": "29068"
+    },
+    {
+      "date": "2013-01-06",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "梅澤 美波",
+      "member_uids": [
+        "36751"
+      ],
+      "id": "100047"
+    },
+    {
+      "date": "2013-01-12",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "田村 真佑",
+      "member_uids": [
+        "48015"
+      ],
+      "id": "100064"
+    },
+    {
+      "date": "2013-01-13",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "29070"
+    },
+    {
+      "date": "2013-01-14",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "15:55～16:45 「2013 HBCジャンプカップ」",
+      "member_uids": [],
+      "id": "29072"
+    },
+    {
+      "date": "2013-01-14",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "4th個別握手会 神奈川県・パシフィコ横浜",
+      "member_uids": [],
+      "id": "29071"
+    },
+    {
+      "date": "2013-01-19",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "黒見 明香",
+      "member_uids": [
+        "55383"
+      ],
+      "id": "100068"
+    },
+    {
+      "date": "2013-01-20",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "29073"
+    },
+    {
+      "date": "2013-01-22",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "新内 眞衣",
+      "member_uids": [
+        "17068"
+      ],
+      "id": "100033"
+    },
+    {
+      "date": "2013-01-22",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "生田 絵梨花",
+      "member_uids": [
+        "253"
+      ],
+      "id": "100000"
+    },
+    {
+      "date": "2013-01-27",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "29074"
+    },
+    {
+      "date": "2013-01-31",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "樋口 日奈",
+      "member_uids": [
+        "277"
+      ],
+      "id": "100022"
+    },
+    {
+      "date": "2013-02-01",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「mini」生駒里奈、白石麻衣",
+      "member_uids": [
+        "254",
+        "268"
+      ],
+      "id": "29029"
+    },
+    {
+      "date": "2013-02-02",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "29030"
+    },
+    {
+      "date": "2013-02-02",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "岩本 蓮加",
+      "member_uids": [
+        "36750"
+      ],
+      "id": "100046"
+    },
+    {
+      "date": "2013-02-03",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "29031"
+    },
+    {
+      "date": "2013-02-03",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "弓木 奈於",
+      "member_uids": [
+        "55387"
+      ],
+      "id": "100072"
+    },
+    {
+      "date": "2013-02-06",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「日刊スポーツ東北６県版」[連載]生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "29032"
+    },
+    {
+      "date": "2013-02-06",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "星野 みなみ",
+      "member_uids": [
+        "279"
+      ],
+      "id": "100024"
+    },
+    {
+      "date": "2013-02-08",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "高山 一実",
+      "member_uids": [
+        "269"
+      ],
+      "id": "100015"
+    },
+    {
+      "date": "2013-02-09",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "24:00～25:00 M-ON!「GiRLPOP TV」",
+      "member_uids": [],
+      "id": "29034"
+    },
+    {
+      "date": "2013-02-09",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "29033"
+    },
+    {
+      "date": "2013-02-10",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "29035"
+    },
+    {
+      "date": "2013-02-11",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "21:00～21:54 フジテレビ系『ビブリア古書堂の事件手帖』第５話 生田絵梨花",
+      "member_uids": [
+        "253"
+      ],
+      "id": "29036"
+    },
+    {
+      "date": "2013-02-13",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「日刊スポーツ東北６県版」[連載]生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "29038"
+    },
+    {
+      "date": "2013-02-13",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:35～26:05 テレビ東京「美しい人に怒られたい」衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "29037"
+    },
+    {
+      "date": "2013-02-14",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「東京スポーツ」[連載]",
+      "member_uids": [],
+      "id": "29040"
+    },
+    {
+      "date": "2013-02-14",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「週刊ヤングジャンプ」西野七瀬",
+      "member_uids": [
+        "273"
+      ],
+      "id": "29039"
+    },
+    {
+      "date": "2013-02-15",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「B.L.T.PLUS」西野七瀬",
+      "member_uids": [
+        "273"
+      ],
+      "id": "29041"
+    },
+    {
+      "date": "2013-02-15",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「EX大衆」秋元真夏",
+      "member_uids": [
+        "7639"
+      ],
+      "id": "29042"
+    },
+    {
+      "date": "2013-02-16",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "29044"
+    },
+    {
+      "date": "2013-02-16",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "4th個別握手会　神奈川県・パシフィコ横浜",
+      "member_uids": [],
+      "id": "29043"
+    },
+    {
+      "date": "2013-02-17",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "29046"
+    },
+    {
+      "date": "2013-02-17",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "4th個別握手会　京都府・京都パルスプラザ",
+      "member_uids": [],
+      "id": "29045"
+    },
+    {
+      "date": "2013-02-19",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「スポニチ」",
+      "member_uids": [],
+      "id": "29047"
+    },
+    {
+      "date": "2013-02-20",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「mina」[連載]",
+      "member_uids": [],
+      "id": "29048"
+    },
+    {
+      "date": "2013-02-20",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「日刊スポーツ東北６県版」[連載]生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "29049"
+    },
+    {
+      "date": "2013-02-22",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "デビュー1周年記念ライブ",
+      "member_uids": [],
+      "id": "29050"
+    },
+    {
+      "date": "2013-02-23",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「Ray」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "29052"
+    },
+    {
+      "date": "2013-02-23",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「Soup.」橋本奈々未",
+      "member_uids": [],
+      "id": "29053"
+    },
+    {
+      "date": "2013-02-23",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "29051"
+    },
+    {
+      "date": "2013-02-24",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "29060"
+    },
+    {
+      "date": "2013-02-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「GetNavi」西野七瀬",
+      "member_uids": [
+        "273"
+      ],
+      "id": "29058"
+    },
+    {
+      "date": "2013-02-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「Samurai ELO」高山一実",
+      "member_uids": [
+        "269"
+      ],
+      "id": "29059"
+    },
+    {
+      "date": "2013-02-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「smart」[連載]",
+      "member_uids": [],
+      "id": "29055"
+    },
+    {
+      "date": "2013-02-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「アップトゥボーイ」伊藤万理華",
+      "member_uids": [
+        "257"
+      ],
+      "id": "29057"
+    },
+    {
+      "date": "2013-02-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「月刊B.L.T.」[連載]白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "29056"
+    },
+    {
+      "date": "2013-02-24",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "平成24年度ものづくり立国「10,000人の夢王国」",
+      "member_uids": [],
+      "id": "29054"
+    },
+    {
+      "date": "2013-02-25",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「月刊シティ情報おおいた」[連載]",
+      "member_uids": [],
+      "id": "29061"
+    },
+    {
+      "date": "2013-02-27",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「日刊スポーツ東北６県版」[連載]生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "29062"
+    },
+    {
+      "date": "2013-02-28",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「BUBKA」井上小百合",
+      "member_uids": [
+        "258"
+      ],
+      "id": "29063"
+    },
+    {
+      "date": "2013-02-28",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「月刊エンタメ」生駒里奈、白石麻衣、橋本奈々未、西野七瀬",
+      "member_uids": [
+        "254",
+        "268",
+        "273"
+      ],
+      "id": "29064"
+    },
+    {
+      "date": "2013-03-01",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「POPTEEN」井上小百合、白石麻衣、永島聖羅、松村沙友理、若月佑美",
+      "member_uids": [
+        "258",
+        "268",
+        "280",
+        "283"
+      ],
+      "id": "28917"
+    },
+    {
+      "date": "2013-03-01",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "「大分市一日消防署長」衛藤美彩、畠中清羅",
+      "member_uids": [
+        "260"
+      ],
+      "id": "28918"
+    },
+    {
+      "date": "2013-03-01",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "劇団コラソン第22回公演『ユルネバ2013～You'll never walk alone』宮澤成良",
+      "member_uids": [],
+      "id": "28919"
+    },
+    {
+      "date": "2013-03-02",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "「大分市一日消防署長」衛藤美彩、畠中清羅",
+      "member_uids": [
+        "260"
+      ],
+      "id": "28921"
+    },
+    {
+      "date": "2013-03-02",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「東京スポーツ」[連載]",
+      "member_uids": [],
+      "id": "28920"
+    },
+    {
+      "date": "2013-03-02",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "15:00～17:51 bayfm「KEIYOGINKO POWER COUNTDOWN JAPAN HOT 30」安藤美雲、齋藤飛鳥、斉藤優里",
+      "member_uids": [
+        "264",
+        "266"
+      ],
+      "id": "28923"
+    },
+    {
+      "date": "2013-03-02",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～20:45 FM FUJI「劇団サンバカーニバル」斉藤優里、永島聖羅、深川麻衣",
+      "member_uids": [
+        "266"
+      ],
+      "id": "28922"
+    },
+    {
+      "date": "2013-03-03",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28925"
+    },
+    {
+      "date": "2013-03-03",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "劇団コラソン第22回公演『ユルネバ2013～You'll never walk alone』宮澤成良",
+      "member_uids": [],
+      "id": "28924"
+    },
+    {
+      "date": "2013-03-03",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "柴田 柚菜",
+      "member_uids": [
+        "48013"
+      ],
+      "id": "100062"
+    },
+    {
+      "date": "2013-03-04",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "『１３日の金曜日』＆『シャキイズム』PV公開！！",
+      "member_uids": [],
+      "id": "28926"
+    },
+    {
+      "date": "2013-03-05",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "鈴木 絢音",
+      "member_uids": [
+        "17378"
+      ],
+      "id": "100037"
+    },
+    {
+      "date": "2013-03-06",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「ダ・ヴィンチ」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "28927"
+    },
+    {
+      "date": "2013-03-07",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「AneCan」白石麻衣、松村沙友理",
+      "member_uids": [
+        "268",
+        "280"
+      ],
+      "id": "28928"
+    },
+    {
+      "date": "2013-03-07",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "22:00～22:54 日本テレビ「ダウンタウンDX」生駒里奈、高山一実、松村沙友理",
+      "member_uids": [
+        "254",
+        "269",
+        "280"
+      ],
+      "id": "28929"
+    },
+    {
+      "date": "2013-03-09",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "MUSIC ON! TV「GiRLPOP TV」",
+      "member_uids": [],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "28930"
+    },
+    {
+      "date": "2013-03-10",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28932"
+    },
+    {
+      "date": "2013-03-10",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「FINEBOYS」松村沙友理",
+      "member_uids": [
+        "280"
+      ],
+      "id": "28931"
+    },
+    {
+      "date": "2013-03-11",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「週刊プレイボーイ」松村沙友理、白石麻衣、桜井玲香、生駒里奈",
+      "member_uids": [
+        "254",
+        "267",
+        "268",
+        "280"
+      ],
+      "id": "28933"
+    },
+    {
+      "date": "2013-03-12",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "23:00～23:30 文化放送「レコメン！」秋元真夏、衛藤美彩、深川麻衣",
+      "member_uids": [
+        "7639",
+        "260"
+      ],
+      "id": "28934"
+    },
+    {
+      "date": "2013-03-13",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「TVガイドPERSON」",
+      "member_uids": [],
+      "id": "28937"
+    },
+    {
+      "date": "2013-03-13",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「グラビアザテレビジョン」",
+      "member_uids": [],
+      "id": "28935"
+    },
+    {
+      "date": "2013-03-13",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「週刊TVガイド」",
+      "member_uids": [],
+      "id": "28936"
+    },
+    {
+      "date": "2013-03-13",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "22:25～22:45 NACK5「おに魂」秋元真夏、斉藤優里、深川麻衣",
+      "member_uids": [
+        "7639",
+        "266"
+      ],
+      "id": "28938"
+    },
+    {
+      "date": "2013-03-13",
+      "category_key": "release",
+      "category_name": "CD/音楽配信/映像商品",
+      "title": "乃木坂46 ５thシングル「君の名は希望」発売",
+      "member_uids": [],
+      "id": "28939"
+    },
+    {
+      "date": "2013-03-14",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「CD&DLでーた」",
+      "member_uids": [],
+      "id": "28940"
+    },
+    {
+      "date": "2013-03-14",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「チャンピオン」生駒里奈、生田絵梨花",
+      "member_uids": [
+        "253",
+        "254"
+      ],
+      "id": "28941"
+    },
+    {
+      "date": "2013-03-14",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「朝日新聞夕刊」",
+      "member_uids": [],
+      "id": "28942"
+    },
+    {
+      "date": "2013-03-15",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「AKB新聞」",
+      "member_uids": [],
+      "id": "28943"
+    },
+    {
+      "date": "2013-03-15",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「B.L.T.PLUS」深川麻衣",
+      "member_uids": [],
+      "id": "28945"
+    },
+    {
+      "date": "2013-03-15",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「EX大衆」",
+      "member_uids": [],
+      "id": "28944"
+    },
+    {
+      "date": "2013-03-15",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "アメーバスタジオ　乃木坂46「君の名は希望」リリース記念特番",
+      "member_uids": [],
+      "id": "28946"
+    },
+    {
+      "date": "2013-03-16",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「KERA」",
+      "member_uids": [],
+      "id": "28949"
+    },
+    {
+      "date": "2013-03-16",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「東京スポーツ」[連載]",
+      "member_uids": [],
+      "id": "28950"
+    },
+    {
+      "date": "2013-03-16",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "17:15～17:30 大分市テレビ広報番組「フレッシュおおいた」衛藤美彩、畠中清羅",
+      "member_uids": [
+        "260"
+      ],
+      "id": "28951"
+    },
+    {
+      "date": "2013-03-16",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:35～ うまズキツ！特別出演　白石麻衣、秋元真夏、安藤美雲、衛藤美彩、斉藤優里、高山一実、松村沙友理、橋本奈々未、深川麻衣、宮澤成良",
+      "member_uids": [
+        "7639",
+        "260",
+        "266",
+        "268",
+        "269",
+        "280"
+      ],
+      "id": "28948"
+    },
+    {
+      "date": "2013-03-16",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "5thシングル『君の名は希望』個別握手会@千葉県・幕張メッセ",
+      "member_uids": [],
+      "id": "28947"
+    },
+    {
+      "date": "2013-03-17",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28952"
+    },
+    {
+      "date": "2013-03-19",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「FLASH」",
+      "member_uids": [],
+      "id": "28953"
+    },
+    {
+      "date": "2013-03-20",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「mina」[連載]",
+      "member_uids": [],
+      "id": "28955"
+    },
+    {
+      "date": "2013-03-20",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "5thシングル『君の名は希望』発売記念　全国握手会 千葉会場/幕張メッセ",
+      "member_uids": [],
+      "id": "28954"
+    },
+    {
+      "date": "2013-03-23",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「Ray」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28956"
+    },
+    {
+      "date": "2013-03-23",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "佐藤 楓",
+      "member_uids": [
+        "36755"
+      ],
+      "id": "100051"
+    },
+    {
+      "date": "2013-03-24",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28962"
+    },
+    {
+      "date": "2013-03-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「GetNavi」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28957"
+    },
+    {
+      "date": "2013-03-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「Samurai ELO」 選抜16",
+      "member_uids": [],
+      "id": "28960"
+    },
+    {
+      "date": "2013-03-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「smart」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "28961"
+    },
+    {
+      "date": "2013-03-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「アップトゥボーイ」桜井玲香",
+      "member_uids": [
+        "267"
+      ],
+      "id": "28958"
+    },
+    {
+      "date": "2013-03-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「月刊Ｂ.Ｌ.Ｔ.」[連載]白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28959"
+    },
+    {
+      "date": "2013-03-25",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京「ピラメキーノ」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "time_start": "18:30",
+      "time_end": "19:00",
+      "id": "28963"
+    },
+    {
+      "date": "2013-03-25",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「月刊シティ情報おおいた」[連載]",
+      "member_uids": [],
+      "id": "28964"
+    },
+    {
+      "date": "2013-03-27",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「週刊少年マガジン」生駒里奈、松村沙友理、橋本奈々未、白石麻衣",
+      "member_uids": [
+        "254",
+        "268",
+        "280"
+      ],
+      "id": "28967"
+    },
+    {
+      "date": "2013-03-27",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "10:25～11:25 日本テレビ「PON!」秋元真夏、生田絵梨花、生駒里奈、桜井玲香、橋本奈々未、星野みなみ、松村沙友理",
+      "member_uids": [
+        "7639",
+        "253",
+        "254",
+        "267",
+        "279",
+        "280"
+      ],
+      "id": "28966"
+    },
+    {
+      "date": "2013-03-27",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "日本テレビのイベント「春のPON!祭り」",
+      "member_uids": [],
+      "id": "28965"
+    },
+    {
+      "date": "2013-03-28",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "ＺＩＰ！春フェス",
+      "member_uids": [],
+      "id": "28968"
+    },
+    {
+      "date": "2013-03-29",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "18:00～18:20 FMヨコハマ「tre-sen」伊藤万理華、能條愛未、若月佑美",
+      "member_uids": [
+        "257",
+        "274",
+        "283"
+      ],
+      "id": "28969"
+    },
+    {
+      "date": "2013-03-30",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「20±トゥエンティ」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28973"
+    },
+    {
+      "date": "2013-03-30",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「東京スポーツ」[連載]",
+      "member_uids": [],
+      "id": "28972"
+    },
+    {
+      "date": "2013-03-30",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "24:45～25:15 テレビ朝日系「激論!どっちマニア!!」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "28971"
+    },
+    {
+      "date": "2013-03-30",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "KANAZAWA　GIRLS　FESTIVAL2013",
+      "member_uids": [],
+      "id": "28970"
+    },
+    {
+      "date": "2013-03-31",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28976"
+    },
+    {
+      "date": "2013-03-31",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "19:00～21:54 フジテレビ「爆笑！大日本アカン警察 3時間スペシャル」生駒里奈、生田絵梨花、高山一実",
+      "member_uids": [
+        "253",
+        "254",
+        "269"
+      ],
+      "id": "28975"
+    },
+    {
+      "date": "2013-03-31",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "5thシングル『君の名は希望』個別握手会@東京都・東京ビックサイト",
+      "member_uids": [],
+      "id": "28974"
+    },
+    {
+      "date": "2013-04-02",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "19:25～19:50 ＮＨＫ「すイエんサー」秋元真夏、生駒里奈、白石麻衣",
+      "member_uids": [
+        "7639",
+        "254",
+        "268"
+      ],
+      "id": "28896"
+    },
+    {
+      "date": "2013-04-03",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "26:29～26:59 日本テレビ「浜ちゃんが!」生駒里奈、高山一実",
+      "member_uids": [
+        "254",
+        "269"
+      ],
+      "id": "28897"
+    },
+    {
+      "date": "2013-04-06",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "「NSTアオーレ１周年誕生祭」",
+      "member_uids": [],
+      "id": "28898"
+    },
+    {
+      "date": "2013-04-07",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28900"
+    },
+    {
+      "date": "2013-04-07",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28901"
+    },
+    {
+      "date": "2013-04-07",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "５thシングル「君の名は希望」購入者対象 全国握手会 名古屋会場",
+      "member_uids": [],
+      "id": "28899"
+    },
+    {
+      "date": "2013-04-09",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～26:05 フジテレビ「今は役に立たないけどいつか知っててよかったと思うやりかた大図鑑」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "28902"
+    },
+    {
+      "date": "2013-04-11",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "19:00～ 「ぐるぐるナインティナイン2時間スペシャル」白石麻衣、松村沙友理、高山一実、能條愛未、市來玲奈",
+      "member_uids": [
+        "268",
+        "269",
+        "274",
+        "280"
+      ],
+      "id": "28903"
+    },
+    {
+      "date": "2013-04-12",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "22:00～22:40 ラジオ　文化放送「スパカン！」松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "28904"
+    },
+    {
+      "date": "2013-04-14",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28906"
+    },
+    {
+      "date": "2013-04-14",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "5thシングル『君の名は希望』個別握手会@愛知県・ポートメッセ名古屋",
+      "member_uids": [],
+      "id": "28905"
+    },
+    {
+      "date": "2013-04-18",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "ニコニコ生放送「生のアイドルが好き」松村沙友理、中田花奈",
+      "member_uids": [
+        "270",
+        "280"
+      ],
+      "id": "28907"
+    },
+    {
+      "date": "2013-04-20",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "5thシングル『君の名は希望』発売記念　全国握手会 京都会場/京都パルスプラザ",
+      "member_uids": [],
+      "id": "28908"
+    },
+    {
+      "date": "2013-04-21",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28910"
+    },
+    {
+      "date": "2013-04-21",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "5thシングル『君の名は希望』個別握手会@京都府・京都パルスプラザ",
+      "member_uids": [],
+      "id": "28909"
+    },
+    {
+      "date": "2013-04-23",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "和田 まあや",
+      "member_uids": [
+        "284"
+      ],
+      "id": "100029"
+    },
+    {
+      "date": "2013-04-27",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "ニッポン放送『ラジオパーク ｉｎ 日比谷 ２０１３ ～緑と、家族と、音楽と～』",
+      "member_uids": [],
+      "id": "28911"
+    },
+    {
+      "date": "2013-04-28",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28912"
+    },
+    {
+      "date": "2013-04-29",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "5thシングル『君の名は希望』個別握手会@神奈川県・パシフィコ横浜",
+      "member_uids": [],
+      "id": "28913"
+    },
+    {
+      "date": "2013-04-30",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "18:55～19:25 NHK「Ｒの法則」乃木坂46",
+      "member_uids": [],
+      "id": "28914"
+    },
+    {
+      "date": "2013-05-02",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "5月3日16人のプリンシパルdeuxでの2期生お披露目に関して",
+      "member_uids": [],
+      "id": "28895"
+    },
+    {
+      "date": "2013-05-03",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "16人のプリンシパル東京公演",
+      "member_uids": [],
+      "id": "28877"
+    },
+    {
+      "date": "2013-05-04",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "16人のプリンシパル東京公演",
+      "member_uids": [],
+      "id": "28878"
+    },
+    {
+      "date": "2013-05-05",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28880"
+    },
+    {
+      "date": "2013-05-05",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "16人のプリンシパル東京公演",
+      "member_uids": [],
+      "id": "28879"
+    },
+    {
+      "date": "2013-05-05",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "与田 祐希",
+      "member_uids": [
+        "36760"
+      ],
+      "id": "100056"
+    },
+    {
+      "date": "2013-05-06",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "16人のプリンシパル東京公演",
+      "member_uids": [],
+      "id": "28881"
+    },
+    {
+      "date": "2013-05-07",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "16人のプリンシパル東京公演",
+      "member_uids": [],
+      "id": "28882"
+    },
+    {
+      "date": "2013-05-08",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "16人のプリンシパル東京公演",
+      "member_uids": [],
+      "id": "28883"
+    },
+    {
+      "date": "2013-05-09",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "16人のプリンシパル東京公演",
+      "member_uids": [],
+      "id": "28884"
+    },
+    {
+      "date": "2013-05-10",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "16人のプリンシパル東京公演",
+      "member_uids": [],
+      "id": "28885"
+    },
+    {
+      "date": "2013-05-11",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "16人のプリンシパル東京公演",
+      "member_uids": [],
+      "id": "28886"
+    },
+    {
+      "date": "2013-05-12",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28888"
+    },
+    {
+      "date": "2013-05-12",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "16人のプリンシパル東京公演",
+      "member_uids": [],
+      "id": "28887"
+    },
+    {
+      "date": "2013-05-19",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28889"
+    },
+    {
+      "date": "2013-05-21",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "山崎 怜奈",
+      "member_uids": [
+        "17381"
+      ],
+      "id": "100040"
+    },
+    {
+      "date": "2013-05-26",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28890"
+    },
+    {
+      "date": "2013-05-27",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "ニコニコ生放送「生のアイドルが好き」松村沙友理、中田花奈",
+      "member_uids": [
+        "270",
+        "280"
+      ],
+      "id": "28891"
+    },
+    {
+      "date": "2013-05-30",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "5:50～8:00 日本テレビ系「ZIP!」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "28892"
+    },
+    {
+      "date": "2013-05-31",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "16人のプリンシパル大阪公演",
+      "member_uids": [],
+      "id": "28894"
+    },
+    {
+      "date": "2013-05-31",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "18:10～18:42 NHK総合「マサカメTV」桜井玲香",
+      "member_uids": [
+        "267"
+      ],
+      "id": "28893"
+    },
+    {
+      "date": "2013-06-01",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "16人のプリンシパル大阪公演",
+      "member_uids": [],
+      "id": "28794"
+    },
+    {
+      "date": "2013-06-01",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "24:50～25:20 日本テレビ系「BAD BOYS J」",
+      "member_uids": [],
+      "id": "28796"
+    },
+    {
+      "date": "2013-06-01",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28795"
+    },
+    {
+      "date": "2013-06-01",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "28797"
+    },
+    {
+      "date": "2013-06-02",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28799"
+    },
+    {
+      "date": "2013-06-02",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "16人のプリンシパル大阪公演",
+      "member_uids": [],
+      "id": "28798"
+    },
+    {
+      "date": "2013-06-02",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28800"
+    },
+    {
+      "date": "2013-06-03",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「Gフラッシュ」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28802"
+    },
+    {
+      "date": "2013-06-03",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 秋元真夏",
+      "member_uids": [
+        "7639"
+      ],
+      "id": "28803"
+    },
+    {
+      "date": "2013-06-03",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "19:25～19:50 NHKEテレ「すイエんサー」西野七瀬、松村沙友理、堀未央奈",
+      "member_uids": [
+        "14470",
+        "273",
+        "280"
+      ],
+      "id": "28801"
+    },
+    {
+      "date": "2013-06-03",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "28804"
+    },
+    {
+      "date": "2013-06-04",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "24:45～25:10 フジテレビ系「バチバチエレキテる」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28805"
+    },
+    {
+      "date": "2013-06-05",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "MUSIC ON! TV「GiRLPOP TV」",
+      "member_uids": [],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "28808"
+    },
+    {
+      "date": "2013-06-05",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 安藤美雲",
+      "member_uids": [],
+      "id": "28807"
+    },
+    {
+      "date": "2013-06-05",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「東京スポーツ」[連載]（※九州地区のみ木曜朝刊）高山一実",
+      "member_uids": [
+        "269"
+      ],
+      "id": "28806"
+    },
+    {
+      "date": "2013-06-06",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「日刊スポーツ東北６県版」[連載]生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "28809"
+    },
+    {
+      "date": "2013-06-07",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 生田絵梨花",
+      "member_uids": [
+        "253"
+      ],
+      "id": "28810"
+    },
+    {
+      "date": "2013-06-08",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "24:50～25:20 日本テレビ系「BAD BOYS J」",
+      "member_uids": [],
+      "id": "28812"
+    },
+    {
+      "date": "2013-06-08",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28811"
+    },
+    {
+      "date": "2013-06-08",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "28813"
+    },
+    {
+      "date": "2013-06-08",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "筒井 あやめ",
+      "member_uids": [
+        "48017"
+      ],
+      "id": "100065"
+    },
+    {
+      "date": "2013-06-09",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28814"
+    },
+    {
+      "date": "2013-06-09",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28815"
+    },
+    {
+      "date": "2013-06-10",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "28816"
+    },
+    {
+      "date": "2013-06-10",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "28817"
+    },
+    {
+      "date": "2013-06-11",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "24:45～25:10 フジテレビ系「バチバチエレキテる」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28818"
+    },
+    {
+      "date": "2013-06-12",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "MUSIC ON! TV「GiRLPOP TV」",
+      "member_uids": [],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "28822"
+    },
+    {
+      "date": "2013-06-12",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 市來玲奈",
+      "member_uids": [],
+      "id": "28821"
+    },
+    {
+      "date": "2013-06-12",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「東京スポーツ」[連載]（※九州地区のみ木曜朝刊）高山一実",
+      "member_uids": [
+        "269"
+      ],
+      "id": "28819"
+    },
+    {
+      "date": "2013-06-12",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "19:00～19:50 bay fm「K-WEST ENTAME GENERATION」永島聖羅、深川麻衣、宮澤成良",
+      "member_uids": [],
+      "id": "28820"
+    },
+    {
+      "date": "2013-06-13",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「日刊スポーツ東北６県版」[連載]生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "28823"
+    },
+    {
+      "date": "2013-06-13",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "28824"
+    },
+    {
+      "date": "2013-06-14",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 伊藤寧々",
+      "member_uids": [],
+      "id": "28825"
+    },
+    {
+      "date": "2013-06-15",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「EX大衆」",
+      "member_uids": [],
+      "id": "28826"
+    },
+    {
+      "date": "2013-06-15",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "24:50～25:20 日本テレビ系「BAD BOYS J」",
+      "member_uids": [],
+      "id": "28828"
+    },
+    {
+      "date": "2013-06-15",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28827"
+    },
+    {
+      "date": "2013-06-15",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "28829"
+    },
+    {
+      "date": "2013-06-16",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28831"
+    },
+    {
+      "date": "2013-06-16",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「KERA」生駒里奈、生田絵梨花",
+      "member_uids": [
+        "253",
+        "254"
+      ],
+      "id": "28830"
+    },
+    {
+      "date": "2013-06-16",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28832"
+    },
+    {
+      "date": "2013-06-17",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 伊藤万理華",
+      "member_uids": [
+        "257"
+      ],
+      "id": "28833"
+    },
+    {
+      "date": "2013-06-17",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "28834"
+    },
+    {
+      "date": "2013-06-18",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "24:45～25:10 フジテレビ系「バチバチエレキテる」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28836"
+    },
+    {
+      "date": "2013-06-18",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "ニコニコ生放送「生のアイドルが好き」松村沙友理、中田花奈",
+      "member_uids": [
+        "270",
+        "280"
+      ],
+      "id": "28835"
+    },
+    {
+      "date": "2013-06-19",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "MUSIC ON! TV「GiRLPOP TV」",
+      "member_uids": [],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "28840"
+    },
+    {
+      "date": "2013-06-19",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 井上小百合",
+      "member_uids": [
+        "258"
+      ],
+      "id": "28839"
+    },
+    {
+      "date": "2013-06-19",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「少年マガジン」生駒里奈、白石麻衣、橋本奈々未、松村沙友理",
+      "member_uids": [
+        "254",
+        "268",
+        "280"
+      ],
+      "id": "28837"
+    },
+    {
+      "date": "2013-06-19",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「東京スポーツ」[連載]（※九州地区のみ木曜朝刊）高山一実",
+      "member_uids": [
+        "269"
+      ],
+      "id": "28838"
+    },
+    {
+      "date": "2013-06-20",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「mina」橋本奈々未",
+      "member_uids": [],
+      "id": "28841"
+    },
+    {
+      "date": "2013-06-20",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「日刊スポーツ東北６県版」[連載]生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "28842"
+    },
+    {
+      "date": "2013-06-21",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「AKB新聞」",
+      "member_uids": [],
+      "id": "28843"
+    },
+    {
+      "date": "2013-06-21",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「GiRLPOP」八福神",
+      "member_uids": [],
+      "id": "28844"
+    },
+    {
+      "date": "2013-06-21",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "28845"
+    },
+    {
+      "date": "2013-06-22",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "24:50～25:20 日本テレビ系「BAD BOYS J」",
+      "member_uids": [],
+      "id": "28847"
+    },
+    {
+      "date": "2013-06-22",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28846"
+    },
+    {
+      "date": "2013-06-22",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "28848"
+    },
+    {
+      "date": "2013-06-23",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28851"
+    },
+    {
+      "date": "2013-06-23",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「CanCam」西野七瀬、橋本奈々未",
+      "member_uids": [
+        "273"
+      ],
+      "id": "28850"
+    },
+    {
+      "date": "2013-06-23",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「Ray」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28849"
+    },
+    {
+      "date": "2013-06-23",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28852"
+    },
+    {
+      "date": "2013-06-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「Samurai ELO」白石麻衣、松村沙友理、橋本奈々未",
+      "member_uids": [
+        "268",
+        "280"
+      ],
+      "id": "28856"
+    },
+    {
+      "date": "2013-06-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「smart」伊藤寧々、川村真洋",
+      "member_uids": [
+        "263"
+      ],
+      "id": "28855"
+    },
+    {
+      "date": "2013-06-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「UTB」橋本奈々未",
+      "member_uids": [],
+      "id": "28853"
+    },
+    {
+      "date": "2013-06-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「サッカーゲームキング」西野七瀬",
+      "member_uids": [
+        "273"
+      ],
+      "id": "28857"
+    },
+    {
+      "date": "2013-06-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 柏幸奈",
+      "member_uids": [],
+      "id": "28860"
+    },
+    {
+      "date": "2013-06-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「月刊Ｂ.Ｌ.Ｔ.」八福神",
+      "member_uids": [],
+      "id": "28854"
+    },
+    {
+      "date": "2013-06-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「週刊プレイボーイ」八福神",
+      "member_uids": [],
+      "id": "28858"
+    },
+    {
+      "date": "2013-06-24",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "28861"
+    },
+    {
+      "date": "2013-06-24",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "PEARL BOWL XXXⅥ",
+      "member_uids": [],
+      "id": "28859"
+    },
+    {
+      "date": "2013-06-25",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「月刊シティ情報おおいた」[連載]",
+      "member_uids": [],
+      "id": "28862"
+    },
+    {
+      "date": "2013-06-25",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "24:45～25:10 フジテレビ系「バチバチエレキテる」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28863"
+    },
+    {
+      "date": "2013-06-26",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "MUSIC ON! TV「GiRLPOP TV」",
+      "member_uids": [],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "28866"
+    },
+    {
+      "date": "2013-06-26",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 川後陽菜",
+      "member_uids": [
+        "262"
+      ],
+      "id": "28865"
+    },
+    {
+      "date": "2013-06-26",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「東京スポーツ」[連載]（※九州地区のみ木曜朝刊）高山一実",
+      "member_uids": [
+        "269"
+      ],
+      "id": "28864"
+    },
+    {
+      "date": "2013-06-27",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「日刊スポーツ東北６県版」[連載]生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "28867"
+    },
+    {
+      "date": "2013-06-28",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「e-MOOK うさぎのモフィ」生駒里奈、生田絵梨花",
+      "member_uids": [
+        "253",
+        "254"
+      ],
+      "id": "28868"
+    },
+    {
+      "date": "2013-06-28",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 川村真洋",
+      "member_uids": [
+        "263"
+      ],
+      "id": "28870"
+    },
+    {
+      "date": "2013-06-28",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "21:30～24:00 文化放送「スパカン！」生田絵梨花、川後陽菜、中元日芽香",
+      "member_uids": [
+        "253",
+        "262",
+        "271"
+      ],
+      "id": "28869"
+    },
+    {
+      "date": "2013-06-29",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「ブブカ」若月佑美",
+      "member_uids": [
+        "283"
+      ],
+      "id": "28871"
+    },
+    {
+      "date": "2013-06-29",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "14:00～27:00 TBS系「音楽の日」",
+      "member_uids": [],
+      "id": "28872"
+    },
+    {
+      "date": "2013-06-29",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28873"
+    },
+    {
+      "date": "2013-06-29",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "28874"
+    },
+    {
+      "date": "2013-06-30",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28875"
+    },
+    {
+      "date": "2013-06-30",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28876"
+    },
+    {
+      "date": "2013-07-01",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「20±SWEET 2013 SUMMER」橋本奈々未",
+      "member_uids": [],
+      "id": "28683"
+    },
+    {
+      "date": "2013-07-01",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「MODE Creamy Mami 魔法の天使クリィミーマミ 30th Anniversary」齋藤飛鳥、衛藤美彩",
+      "member_uids": [
+        "260",
+        "264"
+      ],
+      "id": "28682"
+    },
+    {
+      "date": "2013-07-01",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「ビックコミックスピリッツ」松村沙友理",
+      "member_uids": [
+        "280"
+      ],
+      "id": "28681"
+    },
+    {
+      "date": "2013-07-01",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 齋藤飛鳥",
+      "member_uids": [
+        "264"
+      ],
+      "id": "28686"
+    },
+    {
+      "date": "2013-07-01",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里、高山一実、深川麻衣",
+      "member_uids": [
+        "266",
+        "269"
+      ],
+      "id": "28684"
+    },
+    {
+      "date": "2013-07-01",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "5:25～8:00 フジテレビ「めざましテレビ」月曜コーナー「すっPPIN」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28685"
+    },
+    {
+      "date": "2013-07-02",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "24:45～25:10 フジテレビ系「バチバチエレキテる」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28687"
+    },
+    {
+      "date": "2013-07-02",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:34～26:34 日本テレビ系『乃木坂46×HKT48 冠番組バトル!「NOGIBINGO!」",
+      "member_uids": [],
+      "id": "28688"
+    },
+    {
+      "date": "2013-07-03",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "MUSIC ON! TV「GiRLPOP TV」",
+      "member_uids": [],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "28690"
+    },
+    {
+      "date": "2013-07-03",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 斎藤ちはる",
+      "member_uids": [
+        "265"
+      ],
+      "id": "28693"
+    },
+    {
+      "date": "2013-07-03",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「東京スポーツ」[連載]高山一実",
+      "member_uids": [
+        "269"
+      ],
+      "id": "28689"
+    },
+    {
+      "date": "2013-07-03",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "23:00～23:30 ラジオ　文化放送「レコメン！」井上小百合、永島聖羅、深川麻衣",
+      "member_uids": [
+        "258"
+      ],
+      "id": "28691"
+    },
+    {
+      "date": "2013-07-03",
+      "category_key": "release",
+      "category_name": "CD/音楽配信/映像商品",
+      "title": "６thシングル「ガールズルール」発売",
+      "member_uids": [],
+      "id": "28692"
+    },
+    {
+      "date": "2013-07-04",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「日刊スポーツ東北６県版」[連載]生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "28695"
+    },
+    {
+      "date": "2013-07-04",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "18:00～ アメーバスタジオ　秋元真夏、生駒里奈、深川麻衣",
+      "member_uids": [
+        "7639",
+        "254"
+      ],
+      "id": "28694"
+    },
+    {
+      "date": "2013-07-05",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「ヤングガンガン」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28698"
+    },
+    {
+      "date": "2013-07-05",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "28699"
+    },
+    {
+      "date": "2013-07-05",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:23～26:23 日本テレビ系「ミュージックドラゴン」",
+      "member_uids": [],
+      "id": "28697"
+    },
+    {
+      "date": "2013-07-05",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "27:10～28:10 【再放送】フジテレビ「今は役に立たないけどいつか知っててよかったと思うやりかた大図鑑」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "28696"
+    },
+    {
+      "date": "2013-07-06",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "17:20～22:54 日本テレビ系「開局60年特別番組 THE MUSIC DAY 音楽のちから 第3部」",
+      "member_uids": [],
+      "id": "28700"
+    },
+    {
+      "date": "2013-07-06",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28702"
+    },
+    {
+      "date": "2013-07-06",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "28701"
+    },
+    {
+      "date": "2013-07-07",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28705"
+    },
+    {
+      "date": "2013-07-07",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "『ガールズルール』発売記念　全国握手会 名古屋会場/ポートメッセなごや",
+      "member_uids": [],
+      "id": "28704"
+    },
+    {
+      "date": "2013-07-07",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "19:58～20:54 フジテレビ系「爆笑!大日本アカン警察」斉藤優里、高山一実",
+      "member_uids": [
+        "266",
+        "269"
+      ],
+      "id": "28703"
+    },
+    {
+      "date": "2013-07-07",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28706"
+    },
+    {
+      "date": "2013-07-08",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 桜井玲香",
+      "member_uids": [
+        "267"
+      ],
+      "id": "28709"
+    },
+    {
+      "date": "2013-07-08",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "28708"
+    },
+    {
+      "date": "2013-07-08",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "21:00～21:54 フジテレビ系「SUMMER NUDE」橋本奈々未",
+      "member_uids": [],
+      "id": "28707"
+    },
+    {
+      "date": "2013-07-09",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "「東北楽天ゴールデンイーグルス vs 北海道日本ハムファイターズ」戦 始球式",
+      "member_uids": [],
+      "id": "28710"
+    },
+    {
+      "date": "2013-07-09",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "24:45～25:10 フジテレビ系「バチバチエレキテる」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28711"
+    },
+    {
+      "date": "2013-07-09",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:29～26:29 日本テレビ系『乃木坂46×HKT48 冠番組バトル!「NOGIBINGO!」",
+      "member_uids": [],
+      "id": "28712"
+    },
+    {
+      "date": "2013-07-10",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "MUSIC ON! TV「GiRLPOP TV」",
+      "member_uids": [],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "28714"
+    },
+    {
+      "date": "2013-07-10",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28715"
+    },
+    {
+      "date": "2013-07-10",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「東京スポーツ」[連載]高山一実",
+      "member_uids": [
+        "269"
+      ],
+      "id": "28713"
+    },
+    {
+      "date": "2013-07-11",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「日刊スポーツ東北６県版」[連載]生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "28716"
+    },
+    {
+      "date": "2013-07-12",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 高山一実",
+      "member_uids": [
+        "269"
+      ],
+      "id": "28721"
+    },
+    {
+      "date": "2013-07-12",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "13:00～15:55 ABSラジオ「ごくじょうラジオ」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "28718"
+    },
+    {
+      "date": "2013-07-12",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "13:30～15:55 JFN「FRIDAY GOES ON！〜あっ、それいただき！」秋元真夏、高山一実、若月佑美",
+      "member_uids": [
+        "7639",
+        "269",
+        "283"
+      ],
+      "id": "28720"
+    },
+    {
+      "date": "2013-07-12",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "15:50～16:50 ABSテレビ「エビス堂☆金」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "28719"
+    },
+    {
+      "date": "2013-07-12",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "18:15～19:00 ABSテレビ「ABS news every.」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "28717"
+    },
+    {
+      "date": "2013-07-13",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28724"
+    },
+    {
+      "date": "2013-07-13",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "28723"
+    },
+    {
+      "date": "2013-07-13",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "ＡＢＳラジオ公開生放送「ミュージック・サプリ」",
+      "member_uids": [],
+      "id": "28722"
+    },
+    {
+      "date": "2013-07-14",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28727"
+    },
+    {
+      "date": "2013-07-14",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "\"海フェスタおが\"開催記念 OGA歌謡祭",
+      "member_uids": [],
+      "id": "28726"
+    },
+    {
+      "date": "2013-07-14",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "12:00～12:55 秋田テレビ「海フェスタさっ!\"け\"スペシャル」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "28725"
+    },
+    {
+      "date": "2013-07-14",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28728"
+    },
+    {
+      "date": "2013-07-14",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "久保 史緒里",
+      "member_uids": [
+        "36753"
+      ],
+      "id": "100049"
+    },
+    {
+      "date": "2013-07-15",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「EX大衆」",
+      "member_uids": [],
+      "id": "28729"
+    },
+    {
+      "date": "2013-07-15",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 中田花奈",
+      "member_uids": [
+        "270"
+      ],
+      "id": "28732"
+    },
+    {
+      "date": "2013-07-15",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "28730"
+    },
+    {
+      "date": "2013-07-15",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "21:00～21:54 フジテレビ系「SUMMER NUDE」橋本奈々未",
+      "member_uids": [],
+      "id": "28731"
+    },
+    {
+      "date": "2013-07-16",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "24:45～25:10 フジテレビ系「バチバチエレキテる」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28733"
+    },
+    {
+      "date": "2013-07-16",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:29～26:29 日本テレビ系『乃木坂46×HKT48 冠番組バトル!「NOGIBINGO!」",
+      "member_uids": [],
+      "id": "28734"
+    },
+    {
+      "date": "2013-07-17",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "MUSIC ON! TV「GiRLPOP TV」",
+      "member_uids": [],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "28738"
+    },
+    {
+      "date": "2013-07-17",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "SPACE SHOWER TV「スペシャエリア」桜井玲香",
+      "member_uids": [
+        "267"
+      ],
+      "time_start": "19:00",
+      "time_end": "21:00",
+      "id": "28735"
+    },
+    {
+      "date": "2013-07-17",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「ラルム」白石麻衣、高山一実",
+      "member_uids": [
+        "268",
+        "269"
+      ],
+      "id": "28736"
+    },
+    {
+      "date": "2013-07-17",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 中元日芽香",
+      "member_uids": [
+        "271"
+      ],
+      "id": "28739"
+    },
+    {
+      "date": "2013-07-17",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「東京スポーツ」[連載]高山一実",
+      "member_uids": [
+        "269"
+      ],
+      "id": "28737"
+    },
+    {
+      "date": "2013-07-17",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "北野 日奈子",
+      "member_uids": [
+        "16454"
+      ],
+      "id": "100032"
+    },
+    {
+      "date": "2013-07-18",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「日刊スポーツ東北６県版」[連載]生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "28740"
+    },
+    {
+      "date": "2013-07-19",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「AKB新聞」",
+      "member_uids": [],
+      "id": "28741"
+    },
+    {
+      "date": "2013-07-19",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 永島聖羅",
+      "member_uids": [],
+      "id": "28742"
+    },
+    {
+      "date": "2013-07-20",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「mina」伊藤寧々、桜井玲香、西野七瀬、橋本奈々未、若月佑美",
+      "member_uids": [
+        "267",
+        "273",
+        "283"
+      ],
+      "id": "28745"
+    },
+    {
+      "date": "2013-07-20",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "12:55～17:55 NACK5「HITS! THE TOWN」衞藤美彩、斉藤優里、畠中清羅",
+      "member_uids": [
+        "260",
+        "266"
+      ],
+      "id": "28743"
+    },
+    {
+      "date": "2013-07-20",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28747"
+    },
+    {
+      "date": "2013-07-20",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "28746"
+    },
+    {
+      "date": "2013-07-20",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "SUMMER CONFERENCE 2013 in パシフィコ横浜",
+      "member_uids": [],
+      "id": "28744"
+    },
+    {
+      "date": "2013-07-21",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28749"
+    },
+    {
+      "date": "2013-07-21",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "『ガールズルール』発売記念　全国握手会 京都会場/京都パルスプラザ",
+      "member_uids": [],
+      "id": "28748"
+    },
+    {
+      "date": "2013-07-21",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "22:00～22:30 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28750"
+    },
+    {
+      "date": "2013-07-22",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 西野七瀬",
+      "member_uids": [
+        "273"
+      ],
+      "id": "28753"
+    },
+    {
+      "date": "2013-07-22",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "28751"
+    },
+    {
+      "date": "2013-07-22",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "21:00～21:54 フジテレビ系「SUMMER NUDE」橋本奈々未",
+      "member_uids": [],
+      "id": "28752"
+    },
+    {
+      "date": "2013-07-23",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「CanCam」西野七瀬、橋本奈々未",
+      "member_uids": [
+        "273"
+      ],
+      "id": "28756"
+    },
+    {
+      "date": "2013-07-23",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「Ray」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28755"
+    },
+    {
+      "date": "2013-07-23",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "24:45～25:10 フジテレビ系「バチバチエレキテる」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28757"
+    },
+    {
+      "date": "2013-07-23",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:29～26:29 日本テレビ系『乃木坂46×HKT48 冠番組バトル!「NOGIBINGO!」",
+      "member_uids": [],
+      "id": "28758"
+    },
+    {
+      "date": "2013-07-23",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "ニコニコ生放送「生のアイドルが好き」松村沙友理、中田花奈",
+      "member_uids": [
+        "270",
+        "280"
+      ],
+      "id": "28754"
+    },
+    {
+      "date": "2013-07-24",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "MUSIC ON! TV「GiRLPOP TV」",
+      "member_uids": [],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "28765"
+    },
+    {
+      "date": "2013-07-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「GetNavi」桜井玲香",
+      "member_uids": [
+        "267"
+      ],
+      "id": "28760"
+    },
+    {
+      "date": "2013-07-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「Samurai ELO」",
+      "member_uids": [],
+      "id": "28763"
+    },
+    {
+      "date": "2013-07-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「smart」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "28762"
+    },
+    {
+      "date": "2013-07-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「アップトゥボーイ」深川麻衣",
+      "member_uids": [],
+      "id": "28759"
+    },
+    {
+      "date": "2013-07-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 能條愛未",
+      "member_uids": [
+        "274"
+      ],
+      "id": "28766"
+    },
+    {
+      "date": "2013-07-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「月刊Ｂ.Ｌ.Ｔ.」[連載]",
+      "member_uids": [],
+      "id": "28761"
+    },
+    {
+      "date": "2013-07-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「東京スポーツ」[連載]高山一実",
+      "member_uids": [
+        "269"
+      ],
+      "id": "28764"
+    },
+    {
+      "date": "2013-07-25",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「日刊スポーツ東北６県版」[連載]生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "28768"
+    },
+    {
+      "date": "2013-07-25",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「月刊シティ情報おおいた」[連載]",
+      "member_uids": [],
+      "id": "28767"
+    },
+    {
+      "date": "2013-07-26",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 橋本奈々未",
+      "member_uids": [],
+      "id": "28770"
+    },
+    {
+      "date": "2013-07-26",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "お台場合衆国2013 めざましライブ",
+      "member_uids": [],
+      "id": "28769"
+    },
+    {
+      "date": "2013-07-26",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "山下 美月",
+      "member_uids": [
+        "36758"
+      ],
+      "id": "100054"
+    },
+    {
+      "date": "2013-07-27",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28773"
+    },
+    {
+      "date": "2013-07-27",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "28772"
+    },
+    {
+      "date": "2013-07-27",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "6thｼﾝｸﾞﾙ『ｶﾞｰﾙｽﾞﾙｰﾙ』個別握手会＠ﾊﾟｼﾌｨｺ横浜",
+      "member_uids": [],
+      "id": "28771"
+    },
+    {
+      "date": "2013-07-28",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28774"
+    },
+    {
+      "date": "2013-07-28",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～20:30 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28775"
+    },
+    {
+      "date": "2013-07-29",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「ブブカ」",
+      "member_uids": [],
+      "id": "28776"
+    },
+    {
+      "date": "2013-07-29",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 畠中清羅",
+      "member_uids": [],
+      "id": "28779"
+    },
+    {
+      "date": "2013-07-29",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "28777"
+    },
+    {
+      "date": "2013-07-29",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "21:00～21:54 フジテレビ系「SUMMER NUDE」橋本奈々未",
+      "member_uids": [],
+      "id": "28778"
+    },
+    {
+      "date": "2013-07-30",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "24:45～25:10 フジテレビ系「バチバチエレキテる」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28780"
+    },
+    {
+      "date": "2013-07-30",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:29～26:29 日本テレビ系『乃木坂46×HKT48 冠番組バトル!「NOGIBINGO!」",
+      "member_uids": [],
+      "id": "28781"
+    },
+    {
+      "date": "2013-07-31",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "MUSIC ON! TV「GiRLPOP TV」",
+      "member_uids": [],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "28784"
+    },
+    {
+      "date": "2013-07-31",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "文化放送「Listen？×乃木坂４６の「の」」松村沙友理",
+      "member_uids": [
+        "280"
+      ],
+      "time_start": "25:00",
+      "time_end": "27:00",
+      "id": "28782"
+    },
+    {
+      "date": "2013-07-31",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 樋口日奈",
+      "member_uids": [
+        "277"
+      ],
+      "id": "28785"
+    },
+    {
+      "date": "2013-07-31",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「東京スポーツ」[連載]高山一実",
+      "member_uids": [
+        "269"
+      ],
+      "id": "28783"
+    },
+    {
+      "date": "2013-07-31",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "19:00～ フジテレビ系「FNSうたの夏まつり」",
+      "member_uids": [],
+      "id": "28786"
+    },
+    {
+      "date": "2013-08-01",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "清宮 レイ",
+      "member_uids": [
+        "48014"
+      ],
+      "id": "100063"
+    },
+    {
+      "date": "2013-08-02",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "「バチバチエレキテるお台場合衆国でバリバリ勢イ出テるLIVE」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28601"
+    },
+    {
+      "date": "2013-08-02",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 深川麻衣",
+      "member_uids": [],
+      "id": "28603"
+    },
+    {
+      "date": "2013-08-02",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "22:00～ NHK-FM「AKB48の私たちの物語」生駒里奈、白石麻衣、桜井玲香、西野七瀬、若月佑美",
+      "member_uids": [
+        "254",
+        "267",
+        "268",
+        "273",
+        "283"
+      ],
+      "id": "28602"
+    },
+    {
+      "date": "2013-08-03",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "\"2013山中湖きらら祭り\"出演！文化放送レギュラー番組「乃木坂46の『の』」公開収録",
+      "member_uids": [],
+      "id": "28604"
+    },
+    {
+      "date": "2013-08-03",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28606"
+    },
+    {
+      "date": "2013-08-03",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "28605"
+    },
+    {
+      "date": "2013-08-04",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28609"
+    },
+    {
+      "date": "2013-08-04",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "『ガールズルール』発売記念　全国握手会＠千葉会場/幕張メッセ",
+      "member_uids": [],
+      "id": "28607"
+    },
+    {
+      "date": "2013-08-04",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "17:00～17:25 ABS秋田放送「ZIP!SUNDAY拡大版 乃木坂46秋田初ライブSPECIAL」",
+      "member_uids": [],
+      "id": "28608"
+    },
+    {
+      "date": "2013-08-04",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28610"
+    },
+    {
+      "date": "2013-08-05",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 星野みなみ",
+      "member_uids": [
+        "279"
+      ],
+      "id": "28613"
+    },
+    {
+      "date": "2013-08-05",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "28612"
+    },
+    {
+      "date": "2013-08-05",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "21:00～21:54 フジテレビ系「SUMMER NUDE」橋本奈々未",
+      "member_uids": [],
+      "id": "28611"
+    },
+    {
+      "date": "2013-08-06",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "24:45～25:10 フジテレビ系「バチバチエレキテる」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28614"
+    },
+    {
+      "date": "2013-08-06",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:29～26:29 日本テレビ系『乃木坂46×HKT48 冠番組バトル!「NOGIBINGO!」",
+      "member_uids": [],
+      "id": "28615"
+    },
+    {
+      "date": "2013-08-07",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 松村沙友理",
+      "member_uids": [
+        "280"
+      ],
+      "id": "28616"
+    },
+    {
+      "date": "2013-08-08",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "北川 悠理",
+      "member_uids": [
+        "48012"
+      ],
+      "id": "100061"
+    },
+    {
+      "date": "2013-08-08",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "賀喜 遥香",
+      "member_uids": [
+        "48008"
+      ],
+      "id": "100058"
+    },
+    {
+      "date": "2013-08-09",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 宮澤成良",
+      "member_uids": [],
+      "id": "28618"
+    },
+    {
+      "date": "2013-08-09",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「朝日新聞 夕刊」橋本奈々未",
+      "member_uids": [],
+      "id": "28617"
+    },
+    {
+      "date": "2013-08-09",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "佐藤 璃果",
+      "member_uids": [
+        "55384"
+      ],
+      "id": "100069"
+    },
+    {
+      "date": "2013-08-10",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28620"
+    },
+    {
+      "date": "2013-08-10",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "28619"
+    },
+    {
+      "date": "2013-08-10",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "齋藤 飛鳥",
+      "member_uids": [
+        "264"
+      ],
+      "id": "100010"
+    },
+    {
+      "date": "2013-08-11",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28623"
+    },
+    {
+      "date": "2013-08-11",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "19:58～20:54 フジテレビ系「爆笑!大日本アカン警察」高山一実、西野七瀬",
+      "member_uids": [
+        "269",
+        "273"
+      ],
+      "id": "28622"
+    },
+    {
+      "date": "2013-08-11",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28624"
+    },
+    {
+      "date": "2013-08-11",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "6thｼﾝｸﾞﾙ『ｶﾞｰﾙｽﾞﾙｰﾙ』個別握手会＠ﾊﾟｼﾌｨｺ横浜",
+      "member_uids": [],
+      "id": "28621"
+    },
+    {
+      "date": "2013-08-12",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「EX大衆」",
+      "member_uids": [],
+      "id": "28625"
+    },
+    {
+      "date": "2013-08-12",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 大和里菜",
+      "member_uids": [],
+      "id": "28628"
+    },
+    {
+      "date": "2013-08-12",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "28627"
+    },
+    {
+      "date": "2013-08-12",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "21:00～21:54 フジテレビ系「SUMMER NUDE」橋本奈々未",
+      "member_uids": [],
+      "id": "28626"
+    },
+    {
+      "date": "2013-08-13",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "24:45～25:10 フジテレビ系「バチバチエレキテる」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28629"
+    },
+    {
+      "date": "2013-08-13",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:29～26:29 日本テレビ系『乃木坂46×HKT48 冠番組バトル!「NOGIBINGO!」",
+      "member_uids": [],
+      "id": "28630"
+    },
+    {
+      "date": "2013-08-14",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 若月佑美",
+      "member_uids": [
+        "283"
+      ],
+      "id": "28631"
+    },
+    {
+      "date": "2013-08-14",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "矢久保 美緒",
+      "member_uids": [
+        "48019"
+      ],
+      "id": "100067"
+    },
+    {
+      "date": "2013-08-16",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「KERA」",
+      "member_uids": [],
+      "id": "28632"
+    },
+    {
+      "date": "2013-08-16",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「ヤングガンガン」",
+      "member_uids": [],
+      "id": "28633"
+    },
+    {
+      "date": "2013-08-16",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 和田まあや",
+      "member_uids": [
+        "284"
+      ],
+      "id": "28635"
+    },
+    {
+      "date": "2013-08-16",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "10:25～11:25 日本テレビ系「PON!」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "28634"
+    },
+    {
+      "date": "2013-08-17",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28637"
+    },
+    {
+      "date": "2013-08-17",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "28636"
+    },
+    {
+      "date": "2013-08-18",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28639"
+    },
+    {
+      "date": "2013-08-18",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "19:58～20:54 フジテレビ系「爆笑!大日本アカン警察」斉藤優里、高山一実、西野七瀬",
+      "member_uids": [
+        "266",
+        "269",
+        "273"
+      ],
+      "id": "28638"
+    },
+    {
+      "date": "2013-08-18",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28640"
+    },
+    {
+      "date": "2013-08-19",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "日本テレビ系「TORE!復活SP」生駒里奈、松村沙友理",
+      "member_uids": [
+        "254",
+        "280"
+      ],
+      "time_start": "19:00",
+      "time_end": "20:54",
+      "id": "28644"
+    },
+    {
+      "date": "2013-08-19",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「AKB新聞」",
+      "member_uids": [],
+      "id": "28641"
+    },
+    {
+      "date": "2013-08-19",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 秋元真夏",
+      "member_uids": [
+        "7639"
+      ],
+      "id": "28642"
+    },
+    {
+      "date": "2013-08-19",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "28646"
+    },
+    {
+      "date": "2013-08-19",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "21:00～21:54 フジテレビ系「SUMMER NUDE」橋本奈々未",
+      "member_uids": [],
+      "id": "28645"
+    },
+    {
+      "date": "2013-08-19",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "全国ツアー 札幌　Zepp Sapporo",
+      "member_uids": [],
+      "id": "28643"
+    },
+    {
+      "date": "2013-08-20",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「mina」伊藤寧々、桜井玲香、西野七瀬、橋本奈々未、若月佑美",
+      "member_uids": [
+        "267",
+        "273",
+        "283"
+      ],
+      "id": "28647"
+    },
+    {
+      "date": "2013-08-20",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "24:45～25:10 フジテレビ系「バチバチエレキテる」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28649"
+    },
+    {
+      "date": "2013-08-20",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:29～26:29 日本テレビ系『乃木坂46×HKT48 冠番組バトル!「NOGIBINGO!」",
+      "member_uids": [],
+      "id": "28650"
+    },
+    {
+      "date": "2013-08-20",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "ニコニコ生放送「生のアイドルが好き」松村沙友理、中田花奈",
+      "member_uids": [
+        "270",
+        "280"
+      ],
+      "id": "28648"
+    },
+    {
+      "date": "2013-08-20",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "秋元 真夏",
+      "member_uids": [
+        "7639"
+      ],
+      "id": "100030"
+    },
+    {
+      "date": "2013-08-21",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 生田絵梨花",
+      "member_uids": [
+        "253"
+      ],
+      "id": "28651"
+    },
+    {
+      "date": "2013-08-23",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「Ray」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28652"
+    },
+    {
+      "date": "2013-08-23",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「ゼクシィ」生田絵梨花、生駒里奈、白石麻衣、西野七瀬、松村沙友理、橋本奈々未",
+      "member_uids": [
+        "253",
+        "254",
+        "268",
+        "273",
+        "280"
+      ],
+      "id": "28653"
+    },
+    {
+      "date": "2013-08-23",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "28655"
+    },
+    {
+      "date": "2013-08-23",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "全国ツアー 福岡　Zepp Fukuoka",
+      "member_uids": [],
+      "id": "28654"
+    },
+    {
+      "date": "2013-08-23",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "向井 葉月",
+      "member_uids": [
+        "36757"
+      ],
+      "id": "100053"
+    },
+    {
+      "date": "2013-08-24",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "「IDOL BRIDGE FES 2013」衛藤美彩、畠中清羅",
+      "member_uids": [
+        "260"
+      ],
+      "id": "28660"
+    },
+    {
+      "date": "2013-08-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「Samurai ELO」西野七瀬、橋本奈々未",
+      "member_uids": [
+        "273"
+      ],
+      "id": "28658"
+    },
+    {
+      "date": "2013-08-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「アップトゥボーイ」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "28656"
+    },
+    {
+      "date": "2013-08-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「月刊Ｂ.Ｌ.Ｔ.」[連載]",
+      "member_uids": [],
+      "id": "28657"
+    },
+    {
+      "date": "2013-08-24",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "19:30～20:00 ＮＨＫ総合テレビ「伝えてピカッチ」能條愛未",
+      "member_uids": [
+        "274"
+      ],
+      "id": "28659"
+    },
+    {
+      "date": "2013-08-24",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28662"
+    },
+    {
+      "date": "2013-08-24",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "28661"
+    },
+    {
+      "date": "2013-08-24",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "早川 聖来",
+      "member_uids": [
+        "48018"
+      ],
+      "id": "100066"
+    },
+    {
+      "date": "2013-08-25",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28664"
+    },
+    {
+      "date": "2013-08-25",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「月刊シティ情報おおいた」[連載]",
+      "member_uids": [],
+      "id": "28663"
+    },
+    {
+      "date": "2013-08-25",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28665"
+    },
+    {
+      "date": "2013-08-26",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 市來玲奈",
+      "member_uids": [],
+      "id": "28666"
+    },
+    {
+      "date": "2013-08-26",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "28668"
+    },
+    {
+      "date": "2013-08-26",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "21:00～21:54 フジテレビ系「SUMMER NUDE」橋本奈々未",
+      "member_uids": [],
+      "id": "28667"
+    },
+    {
+      "date": "2013-08-27",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "24:45～25:10 フジテレビ系「バチバチエレキテる」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28670"
+    },
+    {
+      "date": "2013-08-27",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:29～26:29 日本テレビ系『乃木坂46×HKT48 冠番組バトル!「NOGIBINGO!」",
+      "member_uids": [],
+      "id": "28671"
+    },
+    {
+      "date": "2013-08-27",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "全国ツアー 大阪　Zepp Namba",
+      "member_uids": [],
+      "id": "28669"
+    },
+    {
+      "date": "2013-08-27",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "松村 沙友理",
+      "member_uids": [
+        "280"
+      ],
+      "id": "100025"
+    },
+    {
+      "date": "2013-08-28",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 伊藤寧々",
+      "member_uids": [],
+      "id": "28673"
+    },
+    {
+      "date": "2013-08-28",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "全国ツアー 名古屋Zepp Nagoya",
+      "member_uids": [],
+      "id": "28672"
+    },
+    {
+      "date": "2013-08-29",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「ブブカ」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "28674"
+    },
+    {
+      "date": "2013-08-30",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 伊藤万理華",
+      "member_uids": [
+        "257"
+      ],
+      "id": "28676"
+    },
+    {
+      "date": "2013-08-30",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "全国ツアー 東京　Zepp Tokyo",
+      "member_uids": [],
+      "id": "28675"
+    },
+    {
+      "date": "2013-08-31",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "13:56～ 関西テレビ「さんまのまんま」八福神",
+      "member_uids": [],
+      "id": "28677"
+    },
+    {
+      "date": "2013-08-31",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28679"
+    },
+    {
+      "date": "2013-08-31",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "28678"
+    },
+    {
+      "date": "2013-09-01",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28546"
+    },
+    {
+      "date": "2013-09-01",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "26:00～26:30 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28547"
+    },
+    {
+      "date": "2013-09-01",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "6thｼﾝｸﾞﾙ『ｶﾞｰﾙｽﾞﾙｰﾙ』個別握手会＠京都ﾊﾟﾙｽﾌﾟﾗｻﾞ",
+      "member_uids": [],
+      "id": "28548"
+    },
+    {
+      "date": "2013-09-02",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 井上小百合",
+      "member_uids": [
+        "258"
+      ],
+      "id": "28551"
+    },
+    {
+      "date": "2013-09-02",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "28550"
+    },
+    {
+      "date": "2013-09-02",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "21:00～21:54 フジテレビ系「SUMMER NUDE」橋本奈々未",
+      "member_uids": [],
+      "id": "28549"
+    },
+    {
+      "date": "2013-09-03",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "24:45～25:10 フジテレビ系「バチバチエレキテる」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28553"
+    },
+    {
+      "date": "2013-09-03",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:29～26:29 日本テレビ系『乃木坂46×HKT48 冠番組バトル!「NOGIBINGO!」",
+      "member_uids": [],
+      "id": "28552"
+    },
+    {
+      "date": "2013-09-04",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "28554"
+    },
+    {
+      "date": "2013-09-06",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 柏幸奈",
+      "member_uids": [],
+      "id": "28555"
+    },
+    {
+      "date": "2013-09-06",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "吉田 綾乃クリスティー",
+      "member_uids": [
+        "36759"
+      ],
+      "id": "100055"
+    },
+    {
+      "date": "2013-09-07",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28557"
+    },
+    {
+      "date": "2013-09-07",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "28556"
+    },
+    {
+      "date": "2013-09-07",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "イベント「2013ＲＡＢまつり」",
+      "member_uids": [],
+      "id": "28558"
+    },
+    {
+      "date": "2013-09-08",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28559"
+    },
+    {
+      "date": "2013-09-08",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "19:58～20:54 フジテレビ系「爆笑!大日本アカン警察」高山一実、西野七瀬",
+      "member_uids": [
+        "269",
+        "273"
+      ],
+      "id": "28561"
+    },
+    {
+      "date": "2013-09-08",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28560"
+    },
+    {
+      "date": "2013-09-09",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 川後陽菜",
+      "member_uids": [
+        "262"
+      ],
+      "id": "28564"
+    },
+    {
+      "date": "2013-09-09",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "28563"
+    },
+    {
+      "date": "2013-09-09",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "21:00～21:54 フジテレビ系「SUMMER NUDE」橋本奈々未",
+      "member_uids": [],
+      "id": "28562"
+    },
+    {
+      "date": "2013-09-10",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "24:45～25:10 フジテレビ系「バチバチエレキテる」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28565"
+    },
+    {
+      "date": "2013-09-10",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:29～26:29 日本テレビ系『乃木坂46×HKT48 冠番組バトル!「NOGIBINGO!」",
+      "member_uids": [],
+      "id": "28566"
+    },
+    {
+      "date": "2013-09-11",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 川村真洋",
+      "member_uids": [
+        "263"
+      ],
+      "id": "28567"
+    },
+    {
+      "date": "2013-09-13",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 齋藤飛鳥",
+      "member_uids": [
+        "264"
+      ],
+      "id": "28568"
+    },
+    {
+      "date": "2013-09-13",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "大園 桃子",
+      "member_uids": [
+        "36752"
+      ],
+      "id": "100048"
+    },
+    {
+      "date": "2013-09-14",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:20～25:50 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28571"
+    },
+    {
+      "date": "2013-09-14",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "28570"
+    },
+    {
+      "date": "2013-09-14",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "氣志團万博2013",
+      "member_uids": [],
+      "id": "28569"
+    },
+    {
+      "date": "2013-09-15",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28572"
+    },
+    {
+      "date": "2013-09-15",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28573"
+    },
+    {
+      "date": "2013-09-16",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 斎藤ちはる",
+      "member_uids": [
+        "265"
+      ],
+      "id": "28576"
+    },
+    {
+      "date": "2013-09-16",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "28575"
+    },
+    {
+      "date": "2013-09-16",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "21:00～21:54 フジテレビ系「SUMMER NUDE」橋本奈々未",
+      "member_uids": [],
+      "id": "28574"
+    },
+    {
+      "date": "2013-09-17",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "21:00～22:48 日本テレビ系「スター☆ドラフト会議」生駒里奈、高山一実",
+      "member_uids": [
+        "254",
+        "269"
+      ],
+      "id": "28577"
+    },
+    {
+      "date": "2013-09-17",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "24:45～25:10 フジテレビ系「バチバチエレキテる」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28579"
+    },
+    {
+      "date": "2013-09-17",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "日本製紙クリネックススタジアム宮城「東北楽天ゴールデンイーグルス vs 福岡ソフトバンクホークス」戦",
+      "member_uids": [],
+      "id": "28578"
+    },
+    {
+      "date": "2013-09-18",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "28580"
+    },
+    {
+      "date": "2013-09-19",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "ニコニコ生放送「生のアイドルが好き」松村沙友理、中田花奈",
+      "member_uids": [
+        "270",
+        "280"
+      ],
+      "id": "28581"
+    },
+    {
+      "date": "2013-09-20",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 桜井玲香",
+      "member_uids": [
+        "267"
+      ],
+      "id": "28582"
+    },
+    {
+      "date": "2013-09-21",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:15～25:45 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28585"
+    },
+    {
+      "date": "2013-09-21",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "28584"
+    },
+    {
+      "date": "2013-09-21",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "6thｼﾝｸﾞﾙ『ｶﾞｰﾙｽﾞﾙｰﾙ』個別握手会＠東京ﾋﾞｯｸﾞｻｲﾄ",
+      "member_uids": [],
+      "id": "28583"
+    },
+    {
+      "date": "2013-09-22",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28586"
+    },
+    {
+      "date": "2013-09-22",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28587"
+    },
+    {
+      "date": "2013-09-23",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28589"
+    },
+    {
+      "date": "2013-09-23",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "28588"
+    },
+    {
+      "date": "2013-09-23",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "寺田 蘭世",
+      "member_uids": [
+        "17379"
+      ],
+      "id": "100038"
+    },
+    {
+      "date": "2013-09-25",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 高山一実",
+      "member_uids": [
+        "269"
+      ],
+      "id": "28590"
+    },
+    {
+      "date": "2013-09-27",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 中田花奈",
+      "member_uids": [
+        "270"
+      ],
+      "id": "28591"
+    },
+    {
+      "date": "2013-09-27",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "中村 麗乃",
+      "member_uids": [
+        "36756"
+      ],
+      "id": "100052"
+    },
+    {
+      "date": "2013-09-28",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "「GirlsAward 2013 AUTUMN / WINTER」",
+      "member_uids": [],
+      "id": "28592"
+    },
+    {
+      "date": "2013-09-28",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:20～25:50 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28594"
+    },
+    {
+      "date": "2013-09-28",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "28593"
+    },
+    {
+      "date": "2013-09-29",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28596"
+    },
+    {
+      "date": "2013-09-29",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28597"
+    },
+    {
+      "date": "2013-09-29",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "6thｼﾝｸﾞﾙ『ｶﾞｰﾙｽﾞﾙｰﾙ』個別握手会＠ﾎﾟｰﾄﾒｯｾ名古屋",
+      "member_uids": [],
+      "id": "28595"
+    },
+    {
+      "date": "2013-09-30",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 中元日芽香",
+      "member_uids": [
+        "271"
+      ],
+      "id": "28599"
+    },
+    {
+      "date": "2013-09-30",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "28598"
+    },
+    {
+      "date": "2013-10-02",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「20±SWEET【トゥエンティ・スウィート】2013AUTUMN」西野七瀬",
+      "member_uids": [
+        "273"
+      ],
+      "id": "28430"
+    },
+    {
+      "date": "2013-10-02",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 永島聖羅",
+      "member_uids": [],
+      "id": "28431"
+    },
+    {
+      "date": "2013-10-02",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "林 瑠奈",
+      "member_uids": [
+        "55385"
+      ],
+      "id": "100070"
+    },
+    {
+      "date": "2013-10-03",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「LIZLISA　MyMelody　Special　Collection」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28433"
+    },
+    {
+      "date": "2013-10-03",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "遠藤 さくら",
+      "member_uids": [
+        "48006"
+      ],
+      "id": "100057"
+    },
+    {
+      "date": "2013-10-04",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 西野七瀬",
+      "member_uids": [
+        "273"
+      ],
+      "id": "28435"
+    },
+    {
+      "date": "2013-10-04",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:29～25:44 MBS（毎日放送）「弁当少女」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "28434"
+    },
+    {
+      "date": "2013-10-05",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「Top Yell」桜井玲香、白石麻衣、西野七瀬",
+      "member_uids": [
+        "267",
+        "268",
+        "273"
+      ],
+      "id": "28436"
+    },
+    {
+      "date": "2013-10-05",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "24:50～25:20 日本テレビ系ドラマ「４９」西野七瀬",
+      "member_uids": [
+        "273"
+      ],
+      "id": "28437"
+    },
+    {
+      "date": "2013-10-05",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28439"
+    },
+    {
+      "date": "2013-10-05",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "28438"
+    },
+    {
+      "date": "2013-10-06",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28442"
+    },
+    {
+      "date": "2013-10-06",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28443"
+    },
+    {
+      "date": "2013-10-06",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "23:00～23:15 スペースシャワーＴＶ「弁当少女」松村沙友理、橋本奈々未、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "28441"
+    },
+    {
+      "date": "2013-10-06",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "真夏の全国ツアー2013 FINAL！",
+      "member_uids": [],
+      "id": "28440"
+    },
+    {
+      "date": "2013-10-07",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 能條愛未",
+      "member_uids": [
+        "274"
+      ],
+      "id": "28446"
+    },
+    {
+      "date": "2013-10-07",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「週刊プレイボーイ」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28444"
+    },
+    {
+      "date": "2013-10-07",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "8:45～9:00 スペースシャワーＴＶ（リピート）「弁当少女」松村沙友理、橋本奈々未、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "28445"
+    },
+    {
+      "date": "2013-10-08",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "伊藤 理々杏",
+      "member_uids": [
+        "36749"
+      ],
+      "id": "100045"
+    },
+    {
+      "date": "2013-10-09",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「HR」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "28447"
+    },
+    {
+      "date": "2013-10-09",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「アニカンRヤンヤン!!」",
+      "member_uids": [],
+      "id": "28448"
+    },
+    {
+      "date": "2013-10-09",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 橋本奈々未",
+      "member_uids": [],
+      "id": "28450"
+    },
+    {
+      "date": "2013-10-09",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "YouTubeチャンネル「ソニレコ！TV」高山一実、深川麻衣",
+      "member_uids": [
+        "269"
+      ],
+      "id": "28449"
+    },
+    {
+      "date": "2013-10-10",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「FINEBOYS」西野七瀬",
+      "member_uids": [
+        "273"
+      ],
+      "id": "28451"
+    },
+    {
+      "date": "2013-10-11",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 畠中清羅",
+      "member_uids": [],
+      "id": "28453"
+    },
+    {
+      "date": "2013-10-11",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:29～25:44 MBS（毎日放送）「弁当少女」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "28452"
+    },
+    {
+      "date": "2013-10-12",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「CUTiE」白石麻衣、畠中清羅",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28454"
+    },
+    {
+      "date": "2013-10-12",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "17:00～17:30 フジテレビ「さんまのまんま」",
+      "member_uids": [],
+      "id": "28458"
+    },
+    {
+      "date": "2013-10-12",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "17:00～18:00 フジテレビNEXT 『綾小路 翔の六本木バナナボーイズ　氣志團万博2013 裏側、先に見せちゃいますＳＰ』(＃24)",
+      "member_uids": [],
+      "id": "28455"
+    },
+    {
+      "date": "2013-10-12",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "19:30～20:00 ＮＨＫ総合テレビ「伝えてピカッチ」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "28456"
+    },
+    {
+      "date": "2013-10-12",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28460"
+    },
+    {
+      "date": "2013-10-12",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "28459"
+    },
+    {
+      "date": "2013-10-13",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28463"
+    },
+    {
+      "date": "2013-10-13",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28465"
+    },
+    {
+      "date": "2013-10-13",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "23:00～23:15 スペースシャワーＴＶ「弁当少女」松村沙友理、橋本奈々未、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "28462"
+    },
+    {
+      "date": "2013-10-13",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "6thｼﾝｸﾞﾙ『ｶﾞｰﾙｽﾞﾙｰﾙ』個別握手会＠幕張ﾒｯｾ",
+      "member_uids": [],
+      "id": "28461"
+    },
+    {
+      "date": "2013-10-14",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 樋口日奈",
+      "member_uids": [
+        "277"
+      ],
+      "id": "28468"
+    },
+    {
+      "date": "2013-10-14",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "21:00～22:09 フジテレビ系ドラマ「海の上の診療所」生田絵梨花、伊藤万理華、桜井玲香",
+      "member_uids": [
+        "253",
+        "257",
+        "267"
+      ],
+      "id": "28466"
+    },
+    {
+      "date": "2013-10-14",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "8:45～9:00 スペースシャワーＴＶ（リピート）「弁当少女」松村沙友理、橋本奈々未、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "28467"
+    },
+    {
+      "date": "2013-10-15",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「EX大衆」",
+      "member_uids": [],
+      "id": "28469"
+    },
+    {
+      "date": "2013-10-15",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「アクション」",
+      "member_uids": [],
+      "id": "28471"
+    },
+    {
+      "date": "2013-10-15",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「プレイボーイ」堀未央奈",
+      "member_uids": [],
+      "id": "28470"
+    },
+    {
+      "date": "2013-10-15",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "堀 未央奈",
+      "member_uids": [
+        "14470"
+      ],
+      "id": "100031"
+    },
+    {
+      "date": "2013-10-16",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 深川麻衣",
+      "member_uids": [],
+      "id": "28473"
+    },
+    {
+      "date": "2013-10-16",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "YouTubeチャンネル「ソニレコ！暇つぶしTV」高山一実、深川麻衣",
+      "member_uids": [
+        "269"
+      ],
+      "id": "28472"
+    },
+    {
+      "date": "2013-10-18",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「AKB新聞」",
+      "member_uids": [],
+      "id": "28474"
+    },
+    {
+      "date": "2013-10-18",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 星野みなみ",
+      "member_uids": [
+        "279"
+      ],
+      "id": "28476"
+    },
+    {
+      "date": "2013-10-18",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:29～25:44 MBS（毎日放送）「弁当少女」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "28475"
+    },
+    {
+      "date": "2013-10-19",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "「第32回南総里見まつり」高山一実",
+      "member_uids": [
+        "269"
+      ],
+      "id": "28480"
+    },
+    {
+      "date": "2013-10-19",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "19:00～22:00 フジテレビNEXTライブ・プレミアム「氣志團万博2013」",
+      "member_uids": [],
+      "id": "28479"
+    },
+    {
+      "date": "2013-10-19",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28478"
+    },
+    {
+      "date": "2013-10-19",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "28477"
+    },
+    {
+      "date": "2013-10-20",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28483"
+    },
+    {
+      "date": "2013-10-20",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「mina」[連載]伊藤寧々、桜井玲香、西野七瀬、橋本奈々未、若月佑美",
+      "member_uids": [
+        "267",
+        "273",
+        "283"
+      ],
+      "id": "28481"
+    },
+    {
+      "date": "2013-10-20",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "16:00～17:25 関西テレビ放送「臨時発売！さんまのまんま大全集」",
+      "member_uids": [],
+      "id": "28482"
+    },
+    {
+      "date": "2013-10-20",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28484"
+    },
+    {
+      "date": "2013-10-20",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "23:00～23:15 スペースシャワーＴＶ「弁当少女」松村沙友理、橋本奈々未、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "28485"
+    },
+    {
+      "date": "2013-10-21",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 松村沙友理",
+      "member_uids": [
+        "280"
+      ],
+      "id": "28487"
+    },
+    {
+      "date": "2013-10-21",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "8:45～9:00 スペースシャワーＴＶ（リピート）「弁当少女」松村沙友理、橋本奈々未、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "28488"
+    },
+    {
+      "date": "2013-10-21",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "めざまし LIVE ISLAND TOUR 2013 in 大阪",
+      "member_uids": [],
+      "id": "28486"
+    },
+    {
+      "date": "2013-10-22",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "ニコ生「生ドル」松村沙友理、中田花奈",
+      "member_uids": [
+        "270",
+        "280"
+      ],
+      "id": "28489"
+    },
+    {
+      "date": "2013-10-23",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「Audion」",
+      "member_uids": [],
+      "id": "28493"
+    },
+    {
+      "date": "2013-10-23",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「MYOJO」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28491"
+    },
+    {
+      "date": "2013-10-23",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「Ranzuki」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "28492"
+    },
+    {
+      "date": "2013-10-23",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「Ray」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28490"
+    },
+    {
+      "date": "2013-10-23",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 宮澤成良",
+      "member_uids": [],
+      "id": "28494"
+    },
+    {
+      "date": "2013-10-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「Samurai ELO」生田絵梨花、生駒里奈、伊藤万理華、齋藤飛鳥、斉藤優里、桜井玲香、白石麻衣、橋本奈々未",
+      "member_uids": [
+        "253",
+        "254",
+        "257",
+        "264",
+        "266",
+        "267",
+        "268"
+      ],
+      "id": "28525"
+    },
+    {
+      "date": "2013-10-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「TVfan」",
+      "member_uids": [],
+      "id": "28527"
+    },
+    {
+      "date": "2013-10-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「アップトゥボーイ」西野七瀬",
+      "member_uids": [
+        "273"
+      ],
+      "id": "28523"
+    },
+    {
+      "date": "2013-10-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「月刊Ｂ.Ｌ.Ｔ.」[連載]",
+      "member_uids": [],
+      "id": "28524"
+    },
+    {
+      "date": "2013-10-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「月刊TVnavi」",
+      "member_uids": [],
+      "id": "28526"
+    },
+    {
+      "date": "2013-10-25",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 大和里菜",
+      "member_uids": [],
+      "id": "28531"
+    },
+    {
+      "date": "2013-10-25",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「月刊シティ情報おおいた」[連載]",
+      "member_uids": [],
+      "id": "28528"
+    },
+    {
+      "date": "2013-10-25",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:29～25:44 MBS（毎日放送）「弁当少女」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "28529"
+    },
+    {
+      "date": "2013-10-25",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "VAMPS主宰「HALLOWEEN PARTY 2013」",
+      "member_uids": [],
+      "id": "28530"
+    },
+    {
+      "date": "2013-10-26",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "24:58～ 読売テレビ「ガリゲル」生駒里奈、松村沙友理",
+      "member_uids": [
+        "254",
+        "280"
+      ],
+      "id": "28532"
+    },
+    {
+      "date": "2013-10-26",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28534"
+    },
+    {
+      "date": "2013-10-26",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "28533"
+    },
+    {
+      "date": "2013-10-27",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28536"
+    },
+    {
+      "date": "2013-10-27",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28537"
+    },
+    {
+      "date": "2013-10-27",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "23:00～23:15 スペースシャワーＴＶ「弁当少女」松村沙友理、橋本奈々未、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "28535"
+    },
+    {
+      "date": "2013-10-27",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "VAMPS主宰「HALLOWEEN PARTY 2013」",
+      "member_uids": [],
+      "id": "28538"
+    },
+    {
+      "date": "2013-10-28",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 若月佑美",
+      "member_uids": [
+        "283"
+      ],
+      "id": "28540"
+    },
+    {
+      "date": "2013-10-28",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "8:45～9:00 スペースシャワーＴＶ（リピート）「弁当少女」松村沙友理、橋本奈々未、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "28539"
+    },
+    {
+      "date": "2013-10-29",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「ブブカ」",
+      "member_uids": [],
+      "id": "28541"
+    },
+    {
+      "date": "2013-10-30",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "\"BAD GIRLS J\"乃木坂46スペシャルナイト",
+      "member_uids": [],
+      "id": "28543"
+    },
+    {
+      "date": "2013-10-30",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「乃木坂と、まなぶ」乃木坂Choice 和田まあや",
+      "member_uids": [
+        "284"
+      ],
+      "id": "28545"
+    },
+    {
+      "date": "2013-10-30",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「月刊エンタメ」",
+      "member_uids": [],
+      "id": "28544"
+    },
+    {
+      "date": "2013-10-30",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:59～ 日本テレビ系「浜ちゃんが!」井上小百合、斉藤優里",
+      "member_uids": [
+        "258",
+        "266"
+      ],
+      "id": "28542"
+    },
+    {
+      "date": "2013-10-31",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "金川 紗耶",
+      "member_uids": [
+        "48010"
+      ],
+      "id": "100060"
+    },
+    {
+      "date": "2013-11-01",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "フジテレビ(関東ローカル) 「綾小路翔の六本木バナナボーイズ3度目の地上波進出SP～氣志團万博2013 一気に見せます～」",
+      "member_uids": [],
+      "id": "28408"
+    },
+    {
+      "date": "2013-11-01",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "渡辺 みり愛",
+      "member_uids": [
+        "17383"
+      ],
+      "id": "100042"
+    },
+    {
+      "date": "2013-11-02",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "24:58～ 読売テレビ「ガリゲル」生駒里奈、松村沙友理",
+      "member_uids": [
+        "254",
+        "280"
+      ],
+      "id": "28409"
+    },
+    {
+      "date": "2013-11-03",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28413"
+    },
+    {
+      "date": "2013-11-03",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "「ロックの学園2013」",
+      "member_uids": [],
+      "id": "28410"
+    },
+    {
+      "date": "2013-11-03",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "ヴィッセル神戸VS．京都サンガF.C.「楽天グループデー」イベント 川村真洋、斉藤優里、能條愛未",
+      "member_uids": [
+        "263",
+        "266",
+        "274"
+      ],
+      "id": "28412"
+    },
+    {
+      "date": "2013-11-09",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "「CYCLE MODE international 2013」川村真洋、斉藤優里",
+      "member_uids": [
+        "263",
+        "266"
+      ],
+      "id": "28414"
+    },
+    {
+      "date": "2013-11-10",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28415"
+    },
+    {
+      "date": "2013-11-10",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "阪口 珠美",
+      "member_uids": [
+        "36754"
+      ],
+      "id": "100050"
+    },
+    {
+      "date": "2013-11-13",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "スペースシャワーTV「スペシャエリア」桜井玲香",
+      "member_uids": [
+        "267"
+      ],
+      "time_start": "19:00",
+      "time_end": "21:00",
+      "id": "28417"
+    },
+    {
+      "date": "2013-11-13",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "21:00～21:54 日本テレビ系「ザ！世界仰天ニュース」橋本奈々未",
+      "member_uids": [],
+      "id": "28416"
+    },
+    {
+      "date": "2013-11-14",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "21:00～22:54 日本テレビ系「ダウンタウンDX」生駒里奈、白石麻衣",
+      "member_uids": [
+        "254",
+        "268"
+      ],
+      "id": "28418"
+    },
+    {
+      "date": "2013-11-16",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "フジテレビ系「MUSIC FAIR」",
+      "member_uids": [],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "28419"
+    },
+    {
+      "date": "2013-11-17",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28420"
+    },
+    {
+      "date": "2013-11-18",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "26:12～26:42 TBS系「有吉AKB共和国」秋元真夏、生駒里奈、桜井玲香、高山一実、若月佑美",
+      "member_uids": [
+        "7639",
+        "254",
+        "267",
+        "269",
+        "283"
+      ],
+      "id": "28421"
+    },
+    {
+      "date": "2013-11-20",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "掛橋 沙耶香",
+      "member_uids": [
+        "48009"
+      ],
+      "id": "100059"
+    },
+    {
+      "date": "2013-11-23",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "フジテレビ系「MUSIC FAIR」",
+      "member_uids": [],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "28423"
+    },
+    {
+      "date": "2013-11-23",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "朝日新聞 乃木坂とまなぶ 特別企画",
+      "member_uids": [],
+      "id": "28422"
+    },
+    {
+      "date": "2013-11-24",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28424"
+    },
+    {
+      "date": "2013-11-25",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "26:12～26:42 TBS系「有吉AKB共和国」秋元真夏、生駒里奈、桜井玲香、高山一実、若月佑美",
+      "member_uids": [
+        "7639",
+        "254",
+        "267",
+        "269",
+        "283"
+      ],
+      "id": "28425"
+    },
+    {
+      "date": "2013-11-27",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "19:00～ 日本テレビ系音楽の祭典「ベストアーテイスト2013」",
+      "member_uids": [],
+      "id": "28426"
+    },
+    {
+      "date": "2013-11-27",
+      "category_key": "release",
+      "category_name": "CD/音楽配信/映像商品",
+      "title": "７thシングル「バレッタ」発売日",
+      "member_uids": [],
+      "id": "28427"
+    },
+    {
+      "date": "2013-11-28",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "22:55～23:20 NHK「MUSIC JAPAN",
+      "member_uids": [],
+      "id": "28428"
+    },
+    {
+      "date": "2013-11-30",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "伊藤 純奈",
+      "member_uids": [
+        "17376"
+      ],
+      "id": "100035"
+    },
+    {
+      "date": "2013-12-01",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28328"
+    },
+    {
+      "date": "2013-12-01",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "19:57～20:54 TBS系「駆け込みドクター!運命を変える健康診断」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "28330"
+    },
+    {
+      "date": "2013-12-01",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28329"
+    },
+    {
+      "date": "2013-12-02",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "28331"
+    },
+    {
+      "date": "2013-12-03",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "18:55～19:25 NHKEテレ「Rの法則」",
+      "member_uids": [],
+      "id": "28333"
+    },
+    {
+      "date": "2013-12-03",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "19:25～19:50 NHKEテレ「すイエんサー」秋元真夏、衛藤美彩、桜井玲香",
+      "member_uids": [
+        "7639",
+        "260",
+        "267"
+      ],
+      "id": "28332"
+    },
+    {
+      "date": "2013-12-04",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "19:00～ フジテレビ系「2013 FNS歌謡祭」",
+      "member_uids": [],
+      "id": "28334"
+    },
+    {
+      "date": "2013-12-05",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "19:00～19:57 フジテレビ系「VS嵐」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28336"
+    },
+    {
+      "date": "2013-12-05",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "22:00～23:45 J-WAVE「HELLO WORLD」高山一実、深川麻衣",
+      "member_uids": [
+        "269"
+      ],
+      "id": "28335"
+    },
+    {
+      "date": "2013-12-06",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「GiRLPOP 2014 WINTER」衛藤美彩、川後陽菜、中元日芽香、堀未央奈",
+      "member_uids": [
+        "14470",
+        "260",
+        "262",
+        "271"
+      ],
+      "id": "28337"
+    },
+    {
+      "date": "2013-12-06",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「ヤングガンガン」生田絵梨花",
+      "member_uids": [
+        "253"
+      ],
+      "id": "28338"
+    },
+    {
+      "date": "2013-12-06",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "22:00～24:00 文化放送「スパカン！」秋元真夏、深川麻衣、松村沙友理",
+      "member_uids": [
+        "7639",
+        "280"
+      ],
+      "id": "28339"
+    },
+    {
+      "date": "2013-12-06",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:29～25:44 MBS（毎日放送）「弁当少女」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "28340"
+    },
+    {
+      "date": "2013-12-07",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "19:30～20:00 NHK総合「伝えてピカッチ」深川麻衣",
+      "member_uids": [],
+      "id": "28345"
+    },
+    {
+      "date": "2013-12-07",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "22:00～23:00 フジテレビNEXT「綾小路 翔の六本木バナナボーイズ」高山一実、松村沙友理、若月佑美",
+      "member_uids": [
+        "269",
+        "280",
+        "283"
+      ],
+      "id": "28344"
+    },
+    {
+      "date": "2013-12-07",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "24:50～25:20 日本テレビ系ドラマ「４９」西野七瀬",
+      "member_uids": [
+        "273"
+      ],
+      "id": "28342"
+    },
+    {
+      "date": "2013-12-07",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28343"
+    },
+    {
+      "date": "2013-12-07",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "28341"
+    },
+    {
+      "date": "2013-12-08",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28346"
+    },
+    {
+      "date": "2013-12-08",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28347"
+    },
+    {
+      "date": "2013-12-08",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "23:30～24:00 BS-TBS「音ボケPOPS」井上小百合、斉藤優里、永島聖羅",
+      "member_uids": [
+        "258",
+        "266"
+      ],
+      "id": "28348"
+    },
+    {
+      "date": "2013-12-08",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "7thｼﾝｸﾞﾙ『ﾊﾞﾚｯﾀ』全国握手会＠ﾊﾟｼﾌｨｺ横浜",
+      "member_uids": [],
+      "id": "28349"
+    },
+    {
+      "date": "2013-12-09",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "28351"
+    },
+    {
+      "date": "2013-12-09",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "23:59～24:29 TBS系「Sound Room」",
+      "member_uids": [],
+      "id": "28350"
+    },
+    {
+      "date": "2013-12-10",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「FINEBOYS」西野七瀬",
+      "member_uids": [
+        "273"
+      ],
+      "id": "28352"
+    },
+    {
+      "date": "2013-12-11",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "スペースシャワーTV「スペシャエリア」桜井玲香",
+      "member_uids": [
+        "267"
+      ],
+      "time_start": "19:00",
+      "time_end": "21:00",
+      "id": "28354"
+    },
+    {
+      "date": "2013-12-11",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "19:00～19:50 bay fm「K・WEST ENTAME GENERATION」伊藤寧々・井上小百合・永島聖羅",
+      "member_uids": [
+        "258"
+      ],
+      "id": "28353"
+    },
+    {
+      "date": "2013-12-12",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「CUTiE」白石麻衣、橋本奈々未、松村沙友理",
+      "member_uids": [
+        "268",
+        "280"
+      ],
+      "id": "28355"
+    },
+    {
+      "date": "2013-12-13",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「ヤングアニマル」桜井玲香、白石麻衣、松村沙友理",
+      "member_uids": [
+        "267",
+        "268",
+        "280"
+      ],
+      "id": "28356"
+    },
+    {
+      "date": "2013-12-13",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:29～25:44 MBS（毎日放送）「弁当少女」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "28357"
+    },
+    {
+      "date": "2013-12-14",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "11:59～14:00 TBS系「王様のブランチ」生駒里奈、橋本奈々未、深川麻衣、松村沙友理",
+      "member_uids": [
+        "254",
+        "280"
+      ],
+      "id": "28358"
+    },
+    {
+      "date": "2013-12-14",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28360"
+    },
+    {
+      "date": "2013-12-14",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "28359"
+    },
+    {
+      "date": "2013-12-15",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28364"
+    },
+    {
+      "date": "2013-12-15",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「EX大衆」",
+      "member_uids": [],
+      "id": "28361"
+    },
+    {
+      "date": "2013-12-15",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28365"
+    },
+    {
+      "date": "2013-12-15",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "23:00～24:00 NHKBSプレミアム「ロックの学園2013」",
+      "member_uids": [],
+      "id": "28362"
+    },
+    {
+      "date": "2013-12-15",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "7thｼﾝｸﾞﾙ「ﾊﾞﾚｯﾀ」個握＠幕張ﾒｯｾ",
+      "member_uids": [],
+      "id": "28363"
+    },
+    {
+      "date": "2013-12-16",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「DIME」橋本奈々未",
+      "member_uids": [],
+      "id": "28367"
+    },
+    {
+      "date": "2013-12-16",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「スポーツ報知」堀未央奈",
+      "member_uids": [
+        "14470"
+      ],
+      "id": "28368"
+    },
+    {
+      "date": "2013-12-16",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「週刊ヤングマガジン」表紙：堀未央奈、白石麻衣、生駒里奈、松村沙友理、橋本奈々未、西野七瀬、深川麻衣",
+      "member_uids": [
+        "14470",
+        "254",
+        "268",
+        "273",
+        "280"
+      ],
+      "id": "28366"
+    },
+    {
+      "date": "2013-12-16",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "28369"
+    },
+    {
+      "date": "2013-12-17",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「アクション」松村沙友理",
+      "member_uids": [
+        "280"
+      ],
+      "id": "28370"
+    },
+    {
+      "date": "2013-12-20",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「AKB新聞」",
+      "member_uids": [],
+      "id": "28373"
+    },
+    {
+      "date": "2013-12-20",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「mina」[連載]伊藤寧々、桜井玲香、西野七瀬、橋本奈々未、若月佑美",
+      "member_uids": [
+        "267",
+        "273",
+        "283"
+      ],
+      "id": "28372"
+    },
+    {
+      "date": "2013-12-20",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "18:30～20:50 テレビ東京系「仰天パニックシアター」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "28374"
+    },
+    {
+      "date": "2013-12-20",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:29～25:44 MBS（毎日放送）「弁当少女」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "28375"
+    },
+    {
+      "date": "2013-12-20",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "乃木坂46　Merry X'mas Show 2013",
+      "member_uids": [],
+      "id": "28376"
+    },
+    {
+      "date": "2013-12-21",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28378"
+    },
+    {
+      "date": "2013-12-21",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "28377"
+    },
+    {
+      "date": "2013-12-22",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28380"
+    },
+    {
+      "date": "2013-12-22",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28381"
+    },
+    {
+      "date": "2013-12-22",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "FamilyMart Presents　MUSIC FOR ALL, ALL FOR ONE 2013",
+      "member_uids": [],
+      "id": "28379"
+    },
+    {
+      "date": "2013-12-23",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「Ray」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28382"
+    },
+    {
+      "date": "2013-12-23",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「ViVi」橋本奈々未",
+      "member_uids": [],
+      "id": "28383"
+    },
+    {
+      "date": "2013-12-23",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "28384"
+    },
+    {
+      "date": "2013-12-23",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "7thｼﾝｸﾞﾙ『ﾊﾞﾚｯﾀ』全国握手会＠ﾎﾟｰﾄﾒｯｾ名古屋",
+      "member_uids": [],
+      "id": "28385"
+    },
+    {
+      "date": "2013-12-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「Ｂ.Ｌ.Ｔ.」[連載]堀未央奈",
+      "member_uids": [
+        "14470"
+      ],
+      "id": "28387"
+    },
+    {
+      "date": "2013-12-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「Samurai ELO」桜井玲香",
+      "member_uids": [
+        "267"
+      ],
+      "id": "28388"
+    },
+    {
+      "date": "2013-12-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「street Jack」川後陽菜、高山一実、深川麻衣、若月佑美",
+      "member_uids": [
+        "262",
+        "269",
+        "283"
+      ],
+      "id": "28389"
+    },
+    {
+      "date": "2013-12-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「アップトゥボーイ」中元日芽香",
+      "member_uids": [
+        "271"
+      ],
+      "id": "28386"
+    },
+    {
+      "date": "2013-12-25",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「シティ情報おおいた」[連載]",
+      "member_uids": [],
+      "id": "28392"
+    },
+    {
+      "date": "2013-12-25",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "19:00～ スペースシャワーTV「スペシャエリア」桜井玲香",
+      "member_uids": [
+        "267"
+      ],
+      "id": "28390"
+    },
+    {
+      "date": "2013-12-25",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "24:10～24:39 NHK総合「ハロー・グッバイの日々」生田絵梨花",
+      "member_uids": [
+        "253"
+      ],
+      "id": "28391"
+    },
+    {
+      "date": "2013-12-26",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「20±SWEET 2014WINTER」",
+      "member_uids": [],
+      "id": "28393"
+    },
+    {
+      "date": "2013-12-26",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「ヤングジャンプ」深川麻衣",
+      "member_uids": [],
+      "id": "28394"
+    },
+    {
+      "date": "2013-12-27",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "23:12～24:48 テレビ東京系「ＬＯＶＥ理論」橋本奈々未",
+      "member_uids": [],
+      "id": "28395"
+    },
+    {
+      "date": "2013-12-28",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「with」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28396"
+    },
+    {
+      "date": "2013-12-28",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「装苑」伊藤万理華、白石麻衣、西野七瀬、橋本奈々未、堀未央奈",
+      "member_uids": [
+        "14470",
+        "257",
+        "268",
+        "273"
+      ],
+      "id": "28397"
+    },
+    {
+      "date": "2013-12-28",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "7thｼﾝｸﾞﾙ『ﾊﾞﾚｯﾀ』全握＠京都ﾊﾟﾙｽﾌﾟﾗｻﾞ",
+      "member_uids": [],
+      "id": "28398"
+    },
+    {
+      "date": "2013-12-29",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28401"
+    },
+    {
+      "date": "2013-12-29",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「ブブカ」",
+      "member_uids": [],
+      "id": "28399"
+    },
+    {
+      "date": "2013-12-29",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "7thｼﾝｸﾞﾙ『ﾊﾞﾚｯﾀ』個別握手会＠京都ﾊﾟﾙｽﾌﾟﾗｻﾞ",
+      "member_uids": [],
+      "id": "28400"
+    },
+    {
+      "date": "2013-12-30",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「月刊エンタメ」秋元真夏、中田花奈",
+      "member_uids": [
+        "7639",
+        "270"
+      ],
+      "id": "28402"
+    },
+    {
+      "date": "2013-12-31",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "18:00～25:30 テレビ朝日系「今年スゴかった人大集合テレビ」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "28404"
+    },
+    {
+      "date": "2013-12-31",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "19:00～20:49 フジテレビ系「祝!2020東京決定SP」白石麻衣、西野七瀬、橋本奈々未、松村沙友理",
+      "member_uids": [
+        "268",
+        "273",
+        "280"
+      ],
+      "id": "28403"
+    },
+    {
+      "date": "2013-12-31",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "23:45～ TBS系「CDTVスペシャル！年越しプレミアムライブ2013→2014」",
+      "member_uids": [],
+      "id": "28405"
+    }
+  ]
+}

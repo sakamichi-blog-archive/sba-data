@@ -1,0 +1,7269 @@
+{
+  "count": 682,
+  "events": [
+    {
+      "date": "2019-02-01",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「bis」3月号",
+      "member_uids": [
+        "5",
+        "6",
+        "10",
+        "11",
+        "13"
+      ],
+      "id": "1930"
+    },
+    {
+      "date": "2019-02-01",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「Seventeen」3月号",
+      "member_uids": [
+        "14"
+      ],
+      "id": "1928"
+    },
+    {
+      "date": "2019-02-02",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「THE突破ファイル」(再放送)",
+      "member_uids": [
+        "5",
+        "6",
+        "7",
+        "20"
+      ],
+      "time_start": "15:55",
+      "id": "1931"
+    },
+    {
+      "date": "2019-02-03",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「ひらがな推し」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "1948"
+    },
+    {
+      "date": "2019-02-04",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊プレイボーイ」7号",
+      "member_uids": [
+        "21"
+      ],
+      "id": "1932"
+    },
+    {
+      "date": "2019-02-07",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「イマドキッ」",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "1933"
+    },
+    {
+      "date": "2019-02-07",
+      "category_key": "event",
+      "category_name": "舞台",
+      "title": "舞台「ザンビ～Theater's end～」",
+      "member_uids": [
+        "2"
+      ],
+      "id": "1934"
+    },
+    {
+      "date": "2019-02-08",
+      "category_key": "event",
+      "category_name": "舞台",
+      "title": "舞台「ザンビ～Theater's end～」",
+      "member_uids": [
+        "18"
+      ],
+      "id": "1935"
+    },
+    {
+      "date": "2019-02-09",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「BOMB」3月号",
+      "member_uids": [
+        "21"
+      ],
+      "id": "1944"
+    },
+    {
+      "date": "2019-02-09",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「MEN'S NON-NO」3月号",
+      "member_uids": [
+        "14"
+      ],
+      "id": "1946"
+    },
+    {
+      "date": "2019-02-09",
+      "category_key": "event",
+      "category_name": "舞台",
+      "title": "舞台「ザンビ～Theater's end～」",
+      "member_uids": [
+        "2",
+        "7"
+      ],
+      "id": "1936"
+    },
+    {
+      "date": "2019-02-10",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「ひらがな推し」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "1948"
+    },
+    {
+      "date": "2019-02-10",
+      "category_key": "event",
+      "category_name": "舞台",
+      "title": "舞台「ザンビ～Theater's end～」",
+      "member_uids": [
+        "7",
+        "18"
+      ],
+      "id": "1937"
+    },
+    {
+      "date": "2019-02-11",
+      "category_key": "event",
+      "category_name": "舞台",
+      "title": "舞台「ザンビ～Theater's end～」",
+      "member_uids": [
+        "2",
+        "18"
+      ],
+      "id": "1938"
+    },
+    {
+      "date": "2019-02-12",
+      "category_key": "event",
+      "category_name": "舞台",
+      "title": "舞台「ザンビ～Theater's end～」",
+      "member_uids": [
+        "2",
+        "7"
+      ],
+      "id": "1939"
+    },
+    {
+      "date": "2019-02-13",
+      "category_key": "event",
+      "category_name": "舞台",
+      "title": "舞台「ザンビ～Theater's end～」",
+      "member_uids": [
+        "7",
+        "18"
+      ],
+      "id": "1940"
+    },
+    {
+      "date": "2019-02-14",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「イマドキッ」",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "1933"
+    },
+    {
+      "date": "2019-02-14",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「blt graph.」vol.40",
+      "member_uids": [
+        "21"
+      ],
+      "id": "1947"
+    },
+    {
+      "date": "2019-02-14",
+      "category_key": "event",
+      "category_name": "舞台",
+      "title": "舞台「ザンビ～Theater's end～」",
+      "member_uids": [
+        "2",
+        "18"
+      ],
+      "id": "1941"
+    },
+    {
+      "date": "2019-02-15",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「EX大衆」3月号",
+      "member_uids": [
+        "20",
+        "21"
+      ],
+      "id": "1964"
+    },
+    {
+      "date": "2019-02-15",
+      "category_key": "event",
+      "category_name": "舞台",
+      "title": "舞台「ザンビ～Theater's end～」",
+      "member_uids": [
+        "2",
+        "7"
+      ],
+      "id": "1942"
+    },
+    {
+      "date": "2019-02-17",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「ひらがな推し」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "1948"
+    },
+    {
+      "date": "2019-02-17",
+      "category_key": "event",
+      "category_name": "舞台",
+      "title": "舞台「ザンビ～Theater's end～」",
+      "member_uids": [
+        "7",
+        "18"
+      ],
+      "id": "1943"
+    },
+    {
+      "date": "2019-02-20",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「non-no」4月号",
+      "member_uids": [
+        "8"
+      ],
+      "id": "1984"
+    },
+    {
+      "date": "2019-02-23",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「B.L.T.」4月号",
+      "member_uids": [
+        "15",
+        "16"
+      ],
+      "id": "2002"
+    },
+    {
+      "date": "2019-02-23",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「CanCam」4月号",
+      "member_uids": [
+        "5"
+      ],
+      "id": "1983"
+    },
+    {
+      "date": "2019-02-23",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「JJ」4月号",
+      "member_uids": [
+        "10"
+      ],
+      "id": "1985"
+    },
+    {
+      "date": "2019-02-23",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「Ray」4月号",
+      "member_uids": [
+        "7"
+      ],
+      "id": "1965"
+    },
+    {
+      "date": "2019-02-24",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「ひらがな推し」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "1948"
+    },
+    {
+      "date": "2019-02-24",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「スカパー！ザテレビジョン 月刊大人ザテレビジョン」4月号",
+      "member_uids": [
+        "7",
+        "8",
+        "14"
+      ],
+      "id": "2007"
+    },
+    {
+      "date": "2019-02-25",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「スカパー！ＴＶガイドBS+CS」3月号",
+      "member_uids": [
+        "7",
+        "8",
+        "14"
+      ],
+      "id": "2015"
+    },
+    {
+      "date": "2019-02-25",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「スカパー！ＴＶガイドプレミアム」3月号",
+      "member_uids": [
+        "7",
+        "8",
+        "14"
+      ],
+      "id": "2016"
+    },
+    {
+      "date": "2019-02-27",
+      "category_key": "release",
+      "category_name": "リリース",
+      "title": "舞台「マギアレコード 魔法少女まどか☆マギカ外伝」Blu-ray&DVD",
+      "member_uids": [
+        "2",
+        "5",
+        "6",
+        "8",
+        "12",
+        "13",
+        "15",
+        "16",
+        "20"
+      ],
+      "id": "1945"
+    },
+    {
+      "date": "2019-02-28",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「BUBKA」4月号",
+      "member_uids": [
+        "6"
+      ],
+      "id": "2023"
+    },
+    {
+      "date": "2019-02-28",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「月刊エンタメ」4月号",
+      "member_uids": [
+        "6",
+        "9",
+        "12",
+        "14",
+        "16",
+        "19",
+        "20",
+        "21"
+      ],
+      "id": "1977"
+    },
+    {
+      "date": "2019-03-01",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「graduation2019高校卒業」",
+      "member_uids": [
+        "15",
+        "16"
+      ],
+      "id": "1978"
+    },
+    {
+      "date": "2019-03-01",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「Seventeen」4月号",
+      "member_uids": [
+        "14"
+      ],
+      "id": "2112"
+    },
+    {
+      "date": "2019-03-02",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "フジテレビ「深夜喫茶スジガネーゼ」",
+      "member_uids": [
+        "5",
+        "8"
+      ],
+      "time_start": "26:45",
+      "time_end": "27:00",
+      "id": "2032"
+    },
+    {
+      "date": "2019-03-03",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「THE突破ファイル」（再放送）",
+      "member_uids": [
+        "5",
+        "6"
+      ],
+      "time_start": "14:15",
+      "time_end": "15:15",
+      "id": "2036"
+    },
+    {
+      "date": "2019-03-03",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「ひらがな推し」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "1948"
+    },
+    {
+      "date": "2019-03-04",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊プレイボーイ」11号",
+      "member_uids": [
+        "5"
+      ],
+      "id": "2050"
+    },
+    {
+      "date": "2019-03-05",
+      "category_key": "event",
+      "category_name": "LIVE",
+      "title": "⽇向坂46 デビューカウントダウンライブ！！",
+      "member_uids": [],
+      "id": "1959"
+    },
+    {
+      "date": "2019-03-06",
+      "category_key": "event",
+      "category_name": "LIVE",
+      "title": "⽇向坂46 デビューカウントダウンライブ！！",
+      "member_uids": [],
+      "id": "1960"
+    },
+    {
+      "date": "2019-03-07",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「THE突破ファイル」",
+      "member_uids": [
+        "5",
+        "7"
+      ],
+      "time_start": "19:00",
+      "time_end": "19:56",
+      "id": "2035"
+    },
+    {
+      "date": "2019-03-09",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "フジテレビ「深夜喫茶スジガネーゼ」",
+      "member_uids": [
+        "5",
+        "8"
+      ],
+      "time_start": "27:05",
+      "time_end": "27:20",
+      "id": "2033"
+    },
+    {
+      "date": "2019-03-09",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「MEN'S NON-NO」4月号",
+      "member_uids": [
+        "21"
+      ],
+      "id": "1976"
+    },
+    {
+      "date": "2019-03-09",
+      "category_key": "shakehands",
+      "category_name": "握手会",
+      "title": "全国握手会：幕張メッセ（千葉）",
+      "member_uids": [],
+      "id": "1949"
+    },
+    {
+      "date": "2019-03-10",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "NHK BSプレミアム「AKB48 SHOW!」",
+      "member_uids": [
+        "5",
+        "6",
+        "8",
+        "14",
+        "20"
+      ],
+      "time_start": "22:50",
+      "id": "2084"
+    },
+    {
+      "date": "2019-03-10",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「ひらがな推し」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "1948"
+    },
+    {
+      "date": "2019-03-11",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊プレイボーイ」12号",
+      "member_uids": [
+        "8"
+      ],
+      "id": "2070"
+    },
+    {
+      "date": "2019-03-13",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「IDOL AND READ」018",
+      "member_uids": [
+        "1"
+      ],
+      "id": "1979"
+    },
+    {
+      "date": "2019-03-14",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「The NEW ERA Book Spring & Summer 2019」",
+      "member_uids": [
+        "20"
+      ],
+      "id": "1980"
+    },
+    {
+      "date": "2019-03-15",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレ朝チャンネル1 日向坂46 佐々木美玲の「開店！みーぱんベーカリー」",
+      "member_uids": [
+        "2",
+        "8",
+        "12",
+        "20"
+      ],
+      "time_start": "19:00",
+      "time_end": "20:00",
+      "id": "1994"
+    },
+    {
+      "date": "2019-03-15",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「EX大衆」4月号",
+      "member_uids": [
+        "1",
+        "6",
+        "11",
+        "16",
+        "17"
+      ],
+      "id": "2039"
+    },
+    {
+      "date": "2019-03-16",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "フジテレビ「深夜喫茶スジガネーゼ」",
+      "member_uids": [
+        "5",
+        "8"
+      ],
+      "time_start": "26:45",
+      "time_end": "27:00",
+      "id": "2064"
+    },
+    {
+      "date": "2019-03-16",
+      "category_key": "shakehands",
+      "category_name": "握手会",
+      "title": "全国握手会：ポートメッセなごや(愛知)",
+      "member_uids": [],
+      "id": "1950"
+    },
+    {
+      "date": "2019-03-17",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「ひらがな推し」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "1948"
+    },
+    {
+      "date": "2019-03-18",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊プレイボーイ」13号",
+      "member_uids": [
+        "6"
+      ],
+      "id": "2071"
+    },
+    {
+      "date": "2019-03-20",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「non-no」5月号",
+      "member_uids": [
+        "5",
+        "6",
+        "8",
+        "10",
+        "14"
+      ],
+      "id": "2062"
+    },
+    {
+      "date": "2019-03-20",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊少年マガジン」16号",
+      "member_uids": [
+        "12",
+        "14"
+      ],
+      "id": "2040"
+    },
+    {
+      "date": "2019-03-21",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "M-ON!「けやき坂46特集」",
+      "member_uids": [],
+      "time_start": "12:00",
+      "time_end": "12:30",
+      "id": "1981"
+    },
+    {
+      "date": "2019-03-21",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「イマドキッ」",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "1962"
+    },
+    {
+      "date": "2019-03-21",
+      "category_key": "shakehands",
+      "category_name": "握手会",
+      "title": "全国握手会：インテックス大阪(大阪)",
+      "member_uids": [],
+      "id": "1951"
+    },
+    {
+      "date": "2019-03-22",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレ朝「ラヲタの殿堂〜今一番うまいラーメン選手権〜」(再放送)",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "24:24",
+      "time_end": "25:24",
+      "id": "2123"
+    },
+    {
+      "date": "2019-03-23",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「THE突破ファイル」（再放送）",
+      "member_uids": [
+        "5",
+        "7"
+      ],
+      "time_start": "13:30",
+      "time_end": "14:30",
+      "id": "2129"
+    },
+    {
+      "date": "2019-03-23",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "MTV「日向坂46 VideoSelects」",
+      "member_uids": [],
+      "time_start": "18:00",
+      "time_end": "19:00",
+      "id": "2047"
+    },
+    {
+      "date": "2019-03-23",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "「MTV LIVE PREMIUM: 日向坂46 -1st Story-」",
+      "member_uids": [],
+      "time_start": "19:00",
+      "time_end": "20:00",
+      "id": "2009"
+    },
+    {
+      "date": "2019-03-23",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "NHK総合「坂道テレビ～乃木と欅と日向～」",
+      "member_uids": [],
+      "time_start": "23:00",
+      "time_end": "24:30",
+      "id": "2067"
+    },
+    {
+      "date": "2019-03-23",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "フジテレビ「深夜喫茶スジガネーゼ」",
+      "member_uids": [
+        "5",
+        "8"
+      ],
+      "time_start": "27:25",
+      "id": "2066"
+    },
+    {
+      "date": "2019-03-23",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「B.L.T.」5月号増刊 日向坂46版",
+      "member_uids": [],
+      "id": "2065"
+    },
+    {
+      "date": "2019-03-23",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「CanCam」5月号",
+      "member_uids": [
+        "5",
+        "6",
+        "14",
+        "20",
+        "21"
+      ],
+      "id": "2097"
+    },
+    {
+      "date": "2019-03-23",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「JJ」5月号",
+      "member_uids": [
+        "10"
+      ],
+      "id": "2063"
+    },
+    {
+      "date": "2019-03-23",
+      "category_key": "event",
+      "category_name": "イベント",
+      "title": "「LAGUNA MUSIC FES.2019」",
+      "member_uids": [],
+      "id": "1998"
+    },
+    {
+      "date": "2019-03-23",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「Ray」5月号",
+      "member_uids": [
+        "7"
+      ],
+      "id": "2110"
+    },
+    {
+      "date": "2019-03-24",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「ひらがな推し」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "1948"
+    },
+    {
+      "date": "2019-03-24",
+      "category_key": "shakehands",
+      "category_name": "握手会",
+      "title": "個別握手会：ポートメッセなごや(愛知)",
+      "member_uids": [],
+      "id": "1952"
+    },
+    {
+      "date": "2019-03-25",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "MTV「日向坂46 VideoSelects」（リピート放送）",
+      "member_uids": [],
+      "time_start": "19:00",
+      "time_end": "20:00",
+      "id": "2048"
+    },
+    {
+      "date": "2019-03-25",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "「MTV LIVE PREMIUM: 日向坂46 -1st Story-」（リピート放送）",
+      "member_uids": [],
+      "time_start": "20:00",
+      "time_end": "21:00",
+      "id": "2010"
+    },
+    {
+      "date": "2019-03-25",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊プレイボーイ」14号",
+      "member_uids": [
+        "14"
+      ],
+      "id": "2069"
+    },
+    {
+      "date": "2019-03-25",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊ヤングマガジン」No.17",
+      "member_uids": [
+        "5",
+        "8",
+        "10",
+        "11",
+        "13",
+        "14",
+        "18",
+        "20",
+        "21"
+      ],
+      "id": "2068"
+    },
+    {
+      "date": "2019-03-26",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "NHK Eテレ「沼にハマってきいてみた」",
+      "member_uids": [],
+      "time_start": "18:55",
+      "time_end": "19:25",
+      "id": "2119"
+    },
+    {
+      "date": "2019-03-26",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「Top Yell NEO 2019 SPRING」",
+      "member_uids": [
+        "8"
+      ],
+      "id": "2137"
+    },
+    {
+      "date": "2019-03-26",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊SPA！」4/2号",
+      "member_uids": [
+        "5",
+        "6",
+        "8"
+      ],
+      "id": "2072"
+    },
+    {
+      "date": "2019-03-27",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン!」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "22:00",
+      "time_end": "25:00",
+      "id": "2169"
+    },
+    {
+      "date": "2019-03-27",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "CS CXTWO「深夜喫茶スジガネーゼ＜延長営業＞」",
+      "member_uids": [
+        "5",
+        "8"
+      ],
+      "time_start": "23:00",
+      "time_end": "24:00",
+      "id": "2073"
+    },
+    {
+      "date": "2019-03-27",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「TV LIFE」No.8",
+      "member_uids": [],
+      "id": "2165"
+    },
+    {
+      "date": "2019-03-27",
+      "category_key": "event",
+      "category_name": "イベント",
+      "title": "「ZIP!春フェス2019」",
+      "member_uids": [],
+      "id": "2147"
+    },
+    {
+      "date": "2019-03-27",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊少年サンデー」17号",
+      "member_uids": [
+        "14"
+      ],
+      "id": "2074"
+    },
+    {
+      "date": "2019-03-27",
+      "category_key": "release",
+      "category_name": "リリース",
+      "title": "デビューシングル「キュン」発売日",
+      "member_uids": [],
+      "id": "1961"
+    },
+    {
+      "date": "2019-03-28",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "「MTV LIVE PREMIUM: 日向坂46 -1st Story-」（リピート放送）",
+      "member_uids": [],
+      "time_start": "18:00",
+      "time_end": "19:00",
+      "id": "2011"
+    },
+    {
+      "date": "2019-03-28",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "THE突破ファイル 日本一2時間スペシャル」",
+      "member_uids": [
+        "7",
+        "14"
+      ],
+      "time_start": "19:00",
+      "time_end": "20:54",
+      "id": "2090"
+    },
+    {
+      "date": "2019-03-28",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「イマドキッ」",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "1962"
+    },
+    {
+      "date": "2019-03-28",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「装苑」5月号",
+      "member_uids": [
+        "5",
+        "8",
+        "14"
+      ],
+      "id": "2143"
+    },
+    {
+      "date": "2019-03-28",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊少年チャンピオン」No.16",
+      "member_uids": [
+        "5",
+        "6"
+      ],
+      "id": "2138"
+    },
+    {
+      "date": "2019-03-29",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "MTV「日向坂46 VideoSelects」（リピート放送）",
+      "member_uids": [],
+      "time_start": "18:00",
+      "time_end": "19:00",
+      "id": "2049"
+    },
+    {
+      "date": "2019-03-29",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「Mac Fan」5月号",
+      "member_uids": [
+        "14"
+      ],
+      "id": "2077"
+    },
+    {
+      "date": "2019-03-30",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "フジテレビ「MUSIC FAIR」",
+      "member_uids": [],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "2153"
+    },
+    {
+      "date": "2019-03-30",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「CDTV」",
+      "member_uids": [],
+      "time_start": "24:58",
+      "time_end": "26:08",
+      "id": "2079"
+    },
+    {
+      "date": "2019-03-30",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「BIG ONE GIRL」5月号",
+      "member_uids": [
+        "2",
+        "7",
+        "9",
+        "21"
+      ],
+      "id": "2078"
+    },
+    {
+      "date": "2019-03-30",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「BUBKA」5月号",
+      "member_uids": [],
+      "id": "2152"
+    },
+    {
+      "date": "2019-03-30",
+      "category_key": "event",
+      "category_name": "イベント",
+      "title": "「マイナビ presents TOKYO GIRLS COLLECTION 2019 SPRING/SUMMER」",
+      "member_uids": [
+        "5",
+        "7",
+        "8",
+        "10",
+        "14"
+      ],
+      "id": "1992"
+    },
+    {
+      "date": "2019-03-30",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「月刊エンタメ」5月号",
+      "member_uids": [
+        "11"
+      ],
+      "id": "2080"
+    },
+    {
+      "date": "2019-03-31",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "M-ON!「けやき坂46特集」（リピート放送）",
+      "member_uids": [],
+      "time_start": "23:30",
+      "time_end": "24:00",
+      "id": "1982"
+    },
+    {
+      "date": "2019-03-31",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「ひらがな推し」",
+      "member_uids": [],
+      "time_start": "26:04",
+      "time_end": "26:34",
+      "id": "2170"
+    },
+    {
+      "date": "2019-04-01",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "NHK-FM「ゆうがたパラダイス」",
+      "member_uids": [
+        "9",
+        "11"
+      ],
+      "time_start": "16:40",
+      "time_end": "18:00",
+      "id": "2183"
+    },
+    {
+      "date": "2019-04-01",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「bis」5月号",
+      "member_uids": [
+        "12",
+        "13",
+        "17"
+      ],
+      "id": "2167"
+    },
+    {
+      "date": "2019-04-01",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「Seventeen」5月号",
+      "member_uids": [
+        "12",
+        "13",
+        "14",
+        "17",
+        "21"
+      ],
+      "id": "2113"
+    },
+    {
+      "date": "2019-04-02",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン!」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "23:00",
+      "time_end": "25:00",
+      "id": "2172"
+    },
+    {
+      "date": "2019-04-03",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊少年マガジン」18号",
+      "member_uids": [
+        "20"
+      ],
+      "id": "2176"
+    },
+    {
+      "date": "2019-04-04",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「イマドキッ」",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "1962"
+    },
+    {
+      "date": "2019-04-04",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "日経エンタテインメント! 2019年5月号臨時増刊 日向坂46特装版",
+      "member_uids": [],
+      "id": "2168"
+    },
+    {
+      "date": "2019-04-05",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "ニッポン放送「日向坂46のオールナイトニッポンGOLD」",
+      "member_uids": [
+        "1",
+        "2",
+        "5",
+        "7",
+        "8"
+      ],
+      "time_start": "22:00",
+      "id": "2199"
+    },
+    {
+      "date": "2019-04-05",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「バズリズム02」",
+      "member_uids": [],
+      "time_start": "25:34",
+      "id": "2177"
+    },
+    {
+      "date": "2019-04-06",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "CS CXTWO「深夜喫茶スジガネーゼ＜延長営業＞」",
+      "member_uids": [
+        "5",
+        "8"
+      ],
+      "time_start": "24:00",
+      "time_end": "25:00",
+      "id": "2144"
+    },
+    {
+      "date": "2019-04-06",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "NHK「シブヤノオト」",
+      "member_uids": [],
+      "time_start": "24:05",
+      "id": "2154"
+    },
+    {
+      "date": "2019-04-06",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "静岡朝日テレビ「さわやか五郎のショールーム」",
+      "member_uids": [
+        "6",
+        "12",
+        "13"
+      ],
+      "time_start": "25:30",
+      "id": "2200"
+    },
+    {
+      "date": "2019-04-07",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「日向坂で会いましょう」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "2184"
+    },
+    {
+      "date": "2019-04-07",
+      "category_key": "shakehands",
+      "category_name": "握手会",
+      "title": "個別握手会：大阪ATCホール(大阪)",
+      "member_uids": [],
+      "id": "1970"
+    },
+    {
+      "date": "2019-04-09",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "NHK「うたコン」",
+      "member_uids": [],
+      "time_start": "19:57",
+      "time_end": "20:42",
+      "id": "2197"
+    },
+    {
+      "date": "2019-04-09",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン!」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "23:00",
+      "time_end": "25:00",
+      "id": "2172"
+    },
+    {
+      "date": "2019-04-09",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "CS CXTWO「深夜喫茶スジガネーゼ＜延長営業＞」",
+      "member_uids": [
+        "5",
+        "8"
+      ],
+      "time_start": "24:00",
+      "time_end": "25:00",
+      "id": "2145"
+    },
+    {
+      "date": "2019-04-09",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "名古屋テレビ「BomberE」",
+      "member_uids": [
+        "5",
+        "12",
+        "20"
+      ],
+      "time_start": "24:59",
+      "id": "2198"
+    },
+    {
+      "date": "2019-04-09",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「BOMB」5月号",
+      "member_uids": [
+        "1",
+        "2",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "16",
+        "18",
+        "19"
+      ],
+      "id": "2178"
+    },
+    {
+      "date": "2019-04-09",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「UTB+」vol.47",
+      "member_uids": [
+        "20",
+        "21"
+      ],
+      "id": "2139"
+    },
+    {
+      "date": "2019-04-10",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "「SPACE SHOWER TV Plus」",
+      "member_uids": [],
+      "time_start": "22:30",
+      "time_end": "23:00",
+      "id": "2187"
+    },
+    {
+      "date": "2019-04-10",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「MARQUEE」Vol.132",
+      "member_uids": [
+        "12",
+        "15",
+        "16",
+        "18",
+        "19"
+      ],
+      "id": "2185"
+    },
+    {
+      "date": "2019-04-11",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「イマドキッ」",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "1962"
+    },
+    {
+      "date": "2019-04-12",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "上村ひなのの誕生日",
+      "member_uids": [
+        "21"
+      ],
+      "id": "1920"
+    },
+    {
+      "date": "2019-04-13",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "CS CXTWO「深夜喫茶スジガネーゼ＜延長営業＞」",
+      "member_uids": [
+        "5",
+        "8"
+      ],
+      "time_start": "13:30",
+      "time_end": "14:30",
+      "id": "2146"
+    },
+    {
+      "date": "2019-04-13",
+      "category_key": "media",
+      "category_name": "メディア",
+      "title": "ニコニコ生放送 日向坂46「LAGUNA MUSIC FES.2019 Special Live」独占最速放送",
+      "member_uids": [],
+      "time_start": "21:00",
+      "time_end": "23:00",
+      "id": "2215"
+    },
+    {
+      "date": "2019-04-14",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「THE突破ファイル」（再放送）",
+      "member_uids": [
+        "7",
+        "14"
+      ],
+      "time_start": "16:25",
+      "time_end": "17:00",
+      "id": "2213"
+    },
+    {
+      "date": "2019-04-14",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「日向坂で会いましょう」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "2184"
+    },
+    {
+      "date": "2019-04-15",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「全力! 日向坂46バラエティー HINABINGO!」",
+      "member_uids": [],
+      "time_start": "25:29",
+      "id": "2175"
+    },
+    {
+      "date": "2019-04-15",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「プレミアMelodiX!」",
+      "member_uids": [],
+      "time_start": "26:50",
+      "time_end": "27:20",
+      "id": "2212"
+    },
+    {
+      "date": "2019-04-16",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「超特大さんま御殿！！坂上忍ヒロミ女子アナ 豪華芸能人が満開SP」",
+      "member_uids": [
+        "7"
+      ],
+      "time_start": "19:00",
+      "time_end": "21:54",
+      "id": "2206"
+    },
+    {
+      "date": "2019-04-16",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン!」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "23:00",
+      "time_end": "25:00",
+      "id": "2172"
+    },
+    {
+      "date": "2019-04-18",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "ＮＨＫ Eテレ（教育テレビ）高校講座 「社会と情報 」",
+      "member_uids": [
+        "18"
+      ],
+      "time_start": "14:00",
+      "time_end": "14:20",
+      "id": "2132"
+    },
+    {
+      "date": "2019-04-18",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「イマドキッ」",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "1962"
+    },
+    {
+      "date": "2019-04-19",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「MUSIC STATION」",
+      "member_uids": [],
+      "time_start": "20:00",
+      "id": "2216"
+    },
+    {
+      "date": "2019-04-19",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "「SPACE SHOWER TV Plus」(リピート)",
+      "member_uids": [],
+      "time_start": "21:00",
+      "id": "2188"
+    },
+    {
+      "date": "2019-04-20",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "NHK名古屋「Uta-Tube」",
+      "member_uids": [],
+      "time_start": "10:55",
+      "time_end": "11:15",
+      "id": "2151"
+    },
+    {
+      "date": "2019-04-20",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「non-no」6月号",
+      "member_uids": [
+        "8"
+      ],
+      "id": "2116"
+    },
+    {
+      "date": "2019-04-20",
+      "category_key": "event",
+      "category_name": "イベント",
+      "title": "「TGC KUMAMOTO 2019 by TOKYO GIRLS COLLECTION」",
+      "member_uids": [
+        "5",
+        "7",
+        "8",
+        "10",
+        "14"
+      ],
+      "id": "2130"
+    },
+    {
+      "date": "2019-04-21",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "NHK BSプレミアム「Uta-Tube」",
+      "member_uids": [],
+      "time_start": "23:20",
+      "id": "2222"
+    },
+    {
+      "date": "2019-04-21",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「日向坂で会いましょう」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "2184"
+    },
+    {
+      "date": "2019-04-22",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「全力! 日向坂46バラエティー HINABINGO!」",
+      "member_uids": [],
+      "time_start": "25:29",
+      "id": "2175"
+    },
+    {
+      "date": "2019-04-23",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "「SPACE SHOWER TV Plus」(リピート)",
+      "member_uids": [],
+      "time_start": "22:30",
+      "id": "2189"
+    },
+    {
+      "date": "2019-04-23",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「CanCam」6月号",
+      "member_uids": [
+        "5"
+      ],
+      "id": "2117"
+    },
+    {
+      "date": "2019-04-23",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「JJ」6月号",
+      "member_uids": [
+        "10"
+      ],
+      "id": "2118"
+    },
+    {
+      "date": "2019-04-23",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「Ray」6月号",
+      "member_uids": [
+        "7"
+      ],
+      "id": "2111"
+    },
+    {
+      "date": "2019-04-24",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "NHK名古屋「Uta-Tube」(再放送)",
+      "member_uids": [],
+      "time_start": "23:50",
+      "id": "2231"
+    },
+    {
+      "date": "2019-04-24",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「B.L.T.」6月号",
+      "member_uids": [],
+      "id": "2240"
+    },
+    {
+      "date": "2019-04-25",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「イマドキッ」",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "1962"
+    },
+    {
+      "date": "2019-04-25",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊ヤングジャンプ」2019年No.21・22合併特大号",
+      "member_uids": [
+        "14"
+      ],
+      "id": "2229"
+    },
+    {
+      "date": "2019-04-26",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「Quick Japan」vol.143",
+      "member_uids": [],
+      "id": "2227"
+    },
+    {
+      "date": "2019-04-27",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TKUテレビ熊本「TGC KUMAMOTO 2019 byTOKYO GIRLS COLLECTION」",
+      "member_uids": [
+        "5",
+        "7",
+        "8",
+        "10",
+        "14"
+      ],
+      "time_start": "13:55",
+      "time_end": "14:50",
+      "id": "2233"
+    },
+    {
+      "date": "2019-04-27",
+      "category_key": "event",
+      "category_name": "イベント",
+      "title": "「札幌コレクション」",
+      "member_uids": [
+        "5"
+      ],
+      "id": "2223"
+    },
+    {
+      "date": "2019-04-28",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "CS日テレ「ZIP!春フェス2019」",
+      "member_uids": [],
+      "time_start": "16:30",
+      "id": "2237"
+    },
+    {
+      "date": "2019-04-28",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「日向坂で会いましょう」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "2184"
+    },
+    {
+      "date": "2019-04-29",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「全力! 日向坂46バラエティー HINABINGO!」",
+      "member_uids": [],
+      "time_start": "25:29",
+      "id": "2175"
+    },
+    {
+      "date": "2019-04-29",
+      "category_key": "shakehands",
+      "category_name": "握手会",
+      "title": "個別握手会：幕張メッセ(千葉)",
+      "member_uids": [],
+      "id": "1953"
+    },
+    {
+      "date": "2019-04-30",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン!」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "23:00",
+      "time_end": "25:00",
+      "id": "2238"
+    },
+    {
+      "date": "2019-04-30",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「Seventeen」6月号",
+      "member_uids": [
+        "14"
+      ],
+      "id": "2114"
+    },
+    {
+      "date": "2019-04-30",
+      "category_key": "shakehands",
+      "category_name": "握手会",
+      "title": "全国握手会：幕張メッセ（千葉）",
+      "member_uids": [],
+      "id": "1966"
+    },
+    {
+      "date": "2019-05-02",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "ＮＨＫ Eテレ（教育テレビ）高校講座 「社会と情報 」",
+      "member_uids": [
+        "18"
+      ],
+      "time_start": "14:00",
+      "time_end": "14:20",
+      "id": "2244"
+    },
+    {
+      "date": "2019-05-02",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「THE突破ファイル ミステリー2時間スペシャル」",
+      "member_uids": [
+        "6",
+        "8"
+      ],
+      "time_start": "19:00",
+      "time_end": "20:54",
+      "id": "2239"
+    },
+    {
+      "date": "2019-05-02",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「イマドキッ」",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "1962"
+    },
+    {
+      "date": "2019-05-04",
+      "category_key": "shakehands",
+      "category_name": "握手会",
+      "title": "個別握手会：パシフィコ横浜(神奈川)",
+      "member_uids": [],
+      "id": "1954"
+    },
+    {
+      "date": "2019-05-05",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「日向坂で会いましょう」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "2184"
+    },
+    {
+      "date": "2019-05-06",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「全力! 日向坂46バラエティー HINABINGO!」",
+      "member_uids": [],
+      "time_start": "25:29",
+      "id": "2175"
+    },
+    {
+      "date": "2019-05-06",
+      "category_key": "shakehands",
+      "category_name": "握手会",
+      "title": "個別握手会：幕張メッセ(千葉)",
+      "member_uids": [],
+      "id": "1971"
+    },
+    {
+      "date": "2019-05-07",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン!」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "23:00",
+      "time_end": "25:00",
+      "id": "2238"
+    },
+    {
+      "date": "2019-05-12",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「日向坂で会いましょう」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "2184"
+    },
+    {
+      "date": "2019-05-12",
+      "category_key": "shakehands",
+      "category_name": "握手会",
+      "title": "全国握手会：ポートメッセなごや（愛知）",
+      "member_uids": [],
+      "id": "1968"
+    },
+    {
+      "date": "2019-05-13",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「全力! 日向坂46バラエティー HINABINGO!」",
+      "member_uids": [],
+      "time_start": "25:29",
+      "id": "2175"
+    },
+    {
+      "date": "2019-05-14",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン!」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "23:00",
+      "time_end": "25:00",
+      "id": "2238"
+    },
+    {
+      "date": "2019-05-15",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "CS日テレ「ZIP!春フェス2019」",
+      "member_uids": [],
+      "time_start": "20:00",
+      "id": "2258"
+    },
+    {
+      "date": "2019-05-15",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「EX大衆」2019年6月号",
+      "member_uids": [
+        "12",
+        "16"
+      ],
+      "id": "2264"
+    },
+    {
+      "date": "2019-05-16",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "ＮＨＫ Eテレ（教育テレビ）高校講座 「社会と情報 」",
+      "member_uids": [
+        "18"
+      ],
+      "time_start": "14:00",
+      "time_end": "14:20",
+      "id": "2245"
+    },
+    {
+      "date": "2019-05-16",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「イマドキッ」",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "2263"
+    },
+    {
+      "date": "2019-05-17",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「blt graph.」vol.43",
+      "member_uids": [
+        "12"
+      ],
+      "id": "2259"
+    },
+    {
+      "date": "2019-05-18",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "NHK名古屋「Uta-Tube」",
+      "member_uids": [],
+      "time_start": "10:55",
+      "time_end": "11:15",
+      "id": "2267"
+    },
+    {
+      "date": "2019-05-18",
+      "category_key": "event",
+      "category_name": "イベント",
+      "title": "「Rakuten GirlsAward 2019 SPRING/SUMMER」",
+      "member_uids": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "10",
+        "14"
+      ],
+      "id": "2225"
+    },
+    {
+      "date": "2019-05-19",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「日向坂で会いましょう」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "2184"
+    },
+    {
+      "date": "2019-05-20",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「全力! 日向坂46バラエティー HINABINGO!」",
+      "member_uids": [],
+      "time_start": "25:29",
+      "id": "2175"
+    },
+    {
+      "date": "2019-05-20",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「non-no」7月号",
+      "member_uids": [
+        "8"
+      ],
+      "id": "2277"
+    },
+    {
+      "date": "2019-05-20",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊プレイボーイ」22号",
+      "member_uids": [
+        "18"
+      ],
+      "id": "2278"
+    },
+    {
+      "date": "2019-05-21",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン!」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "23:00",
+      "time_end": "25:00",
+      "id": "2238"
+    },
+    {
+      "date": "2019-05-21",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「FLASH」1515号",
+      "member_uids": [
+        "7"
+      ],
+      "id": "2286"
+    },
+    {
+      "date": "2019-05-23",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「イマドキッ」",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "2263"
+    },
+    {
+      "date": "2019-05-23",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「CanCam」7月号",
+      "member_uids": [
+        "5"
+      ],
+      "id": "2282"
+    },
+    {
+      "date": "2019-05-23",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「JJ」7月号",
+      "member_uids": [
+        "10"
+      ],
+      "id": "2275"
+    },
+    {
+      "date": "2019-05-23",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「Ray」7月号",
+      "member_uids": [
+        "7"
+      ],
+      "id": "2276"
+    },
+    {
+      "date": "2019-05-24",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「FLASHスペシャル グラビアBEST 2019初夏号」",
+      "member_uids": [
+        "6",
+        "14",
+        "15",
+        "18"
+      ],
+      "id": "2292"
+    },
+    {
+      "date": "2019-05-24",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「読売中高生新聞」",
+      "member_uids": [
+        "7"
+      ],
+      "id": "2242"
+    },
+    {
+      "date": "2019-05-25",
+      "category_key": "event",
+      "category_name": "イベント",
+      "title": "「AirAsia Presents メ～テレ MUSIC WAVE 2019 ～踊るラグーナビーチ～」",
+      "member_uids": [],
+      "id": "2150"
+    },
+    {
+      "date": "2019-05-26",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "「Making of MTV LIVE PREMIUM: 日向坂46 -1st Story-」",
+      "member_uids": [],
+      "time_start": "19:00",
+      "time_end": "19:30",
+      "id": "2148"
+    },
+    {
+      "date": "2019-05-26",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「日向坂で会いましょう」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "2184"
+    },
+    {
+      "date": "2019-05-27",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「全力! 日向坂46バラエティー HINABINGO!」",
+      "member_uids": [],
+      "time_start": "25:29",
+      "id": "2175"
+    },
+    {
+      "date": "2019-05-27",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊プレイボーイ」23号",
+      "member_uids": [],
+      "id": "2293"
+    },
+    {
+      "date": "2019-05-28",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン!」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "23:00",
+      "time_end": "25:00",
+      "id": "2238"
+    },
+    {
+      "date": "2019-05-28",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「日刊スポーツ」",
+      "member_uids": [
+        "5"
+      ],
+      "id": "2313"
+    },
+    {
+      "date": "2019-05-30",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "ＮＨＫ Eテレ（教育テレビ）高校講座 「社会と情報 」",
+      "member_uids": [
+        "18"
+      ],
+      "time_start": "14:00",
+      "time_end": "14:20",
+      "id": "2246"
+    },
+    {
+      "date": "2019-05-30",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「イマドキッ」",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "2263"
+    },
+    {
+      "date": "2019-05-30",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊少年チャンピオン」2019年No.25",
+      "member_uids": [
+        "6"
+      ],
+      "id": "2294"
+    },
+    {
+      "date": "2019-05-31",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "「Making of MTV LIVE PREMIUM: 日向坂46 -1st Story-」（リピート放送）",
+      "member_uids": [],
+      "time_start": "19:00",
+      "time_end": "19:30",
+      "id": "2149"
+    },
+    {
+      "date": "2019-05-31",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「BIG ONE GIRLS」7月号",
+      "member_uids": [
+        "5",
+        "6"
+      ],
+      "id": "2283"
+    },
+    {
+      "date": "2019-05-31",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「BUBKA」7月号",
+      "member_uids": [
+        "12"
+      ],
+      "id": "2299"
+    },
+    {
+      "date": "2019-06-01",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「アッパレ オレたちゴチャ祭 ～ナガシマスパーランドからやってまーす～」公開収録",
+      "member_uids": [
+        "1",
+        "2",
+        "6",
+        "7",
+        "16",
+        "19",
+        "20",
+        "21"
+      ],
+      "time_start": "13:00",
+      "id": "2288"
+    },
+    {
+      "date": "2019-06-01",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「bis」7月号",
+      "member_uids": [
+        "12",
+        "13",
+        "17"
+      ],
+      "id": "2295"
+    },
+    {
+      "date": "2019-06-01",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「Seventeen」7月号",
+      "member_uids": [
+        "14"
+      ],
+      "id": "2115"
+    },
+    {
+      "date": "2019-06-02",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「日向坂で会いましょう」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "2184"
+    },
+    {
+      "date": "2019-06-02",
+      "category_key": "shakehands",
+      "category_name": "握手会",
+      "title": "個別握手会：パシフィコ横浜(神奈川)",
+      "member_uids": [],
+      "id": "1955"
+    },
+    {
+      "date": "2019-06-03",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "NHK-FM「ゆうがたパラダイス」",
+      "member_uids": [
+        "15",
+        "18"
+      ],
+      "time_start": "16:40",
+      "time_end": "18:00",
+      "id": "2305"
+    },
+    {
+      "date": "2019-06-03",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「全力! 日向坂46バラエティー HINABINGO!」",
+      "member_uids": [],
+      "time_start": "25:29",
+      "id": "2175"
+    },
+    {
+      "date": "2019-06-03",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊プレイボーイ」24号",
+      "member_uids": [],
+      "id": "2300"
+    },
+    {
+      "date": "2019-06-04",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン!」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "23:00",
+      "time_end": "25:00",
+      "id": "2238"
+    },
+    {
+      "date": "2019-06-04",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「日刊スポーツ」",
+      "member_uids": [
+        "5"
+      ],
+      "id": "2386"
+    },
+    {
+      "date": "2019-06-05",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京YouTubeチャンネル生配信「卓志ぃぃeeeee！」",
+      "member_uids": [],
+      "time_start": "19:00",
+      "time_end": "21:00",
+      "id": "2351"
+    },
+    {
+      "date": "2019-06-05",
+      "category_key": "event",
+      "category_name": "舞台",
+      "title": "Reading♥Stage「百合と薔薇」",
+      "member_uids": [
+        "8"
+      ],
+      "id": "2303"
+    },
+    {
+      "date": "2019-06-06",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「イマドキッ」",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "2263"
+    },
+    {
+      "date": "2019-06-08",
+      "category_key": "shakehands",
+      "category_name": "握手会",
+      "title": "個別握手会：幕張メッセ(千葉)",
+      "member_uids": [],
+      "id": "1972"
+    },
+    {
+      "date": "2019-06-09",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「日向坂で会いましょう」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "2422"
+    },
+    {
+      "date": "2019-06-10",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン！日向坂祭り」",
+      "member_uids": [
+        "15",
+        "20"
+      ],
+      "time_start": "22:00",
+      "id": "2347"
+    },
+    {
+      "date": "2019-06-10",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「全力! 日向坂46バラエティー HINABINGO!」",
+      "member_uids": [],
+      "time_start": "25:29",
+      "id": "2175"
+    },
+    {
+      "date": "2019-06-10",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「MARQUEE」Vol.133",
+      "member_uids": [
+        "21"
+      ],
+      "id": "2315"
+    },
+    {
+      "date": "2019-06-10",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊プレイボーイ」25号",
+      "member_uids": [],
+      "id": "2357"
+    },
+    {
+      "date": "2019-06-10",
+      "category_key": "event",
+      "category_name": "舞台",
+      "title": "Reading♥Stage「百合と薔薇」",
+      "member_uids": [
+        "18"
+      ],
+      "id": "2304"
+    },
+    {
+      "date": "2019-06-11",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京YouTubeチャンネル生配信「卓志ぃぃeeeee！」",
+      "member_uids": [
+        "12",
+        "20"
+      ],
+      "time_start": "19:30",
+      "id": "2384"
+    },
+    {
+      "date": "2019-06-11",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン！日向坂祭り」",
+      "member_uids": [
+        "5",
+        "7",
+        "10"
+      ],
+      "time_start": "22:00",
+      "id": "2348"
+    },
+    {
+      "date": "2019-06-11",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン!」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "23:00",
+      "time_end": "25:00",
+      "id": "2238"
+    },
+    {
+      "date": "2019-06-11",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「日刊スポーツ」",
+      "member_uids": [
+        "5"
+      ],
+      "id": "2387"
+    },
+    {
+      "date": "2019-06-12",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "CS日テレ「ZIP!春フェス2019」",
+      "member_uids": [],
+      "time_start": "20:00",
+      "id": "2316"
+    },
+    {
+      "date": "2019-06-12",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン！日向坂祭り」",
+      "member_uids": [
+        "1",
+        "16"
+      ],
+      "time_start": "22:00",
+      "id": "2349"
+    },
+    {
+      "date": "2019-06-12",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「ar」7月号",
+      "member_uids": [
+        "6"
+      ],
+      "id": "2314"
+    },
+    {
+      "date": "2019-06-13",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "ＮＨＫ Eテレ（教育テレビ）高校講座 「社会と情報 」",
+      "member_uids": [
+        "18"
+      ],
+      "time_start": "14:00",
+      "time_end": "14:20",
+      "id": "2247"
+    },
+    {
+      "date": "2019-06-13",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "CBCラジオ「ナガオカ×スクランブル」",
+      "member_uids": [
+        "2",
+        "9"
+      ],
+      "time_start": "22:00",
+      "id": "2359"
+    },
+    {
+      "date": "2019-06-13",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「イマドキッ」",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "2263"
+    },
+    {
+      "date": "2019-06-15",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "NHK「第6回明石家紅白！」",
+      "member_uids": [],
+      "time_start": "19:30",
+      "id": "2317"
+    },
+    {
+      "date": "2019-06-16",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ大阪「JAPAN COUNTDOWN」",
+      "member_uids": [],
+      "time_start": "09:30",
+      "id": "2409"
+    },
+    {
+      "date": "2019-06-16",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「日向坂で会いましょう」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "2422"
+    },
+    {
+      "date": "2019-06-17",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "NHK-FM「ゆうがたパラダイス」",
+      "member_uids": [
+        "12",
+        "20"
+      ],
+      "time_start": "16:40",
+      "time_end": "18:00",
+      "id": "2383"
+    },
+    {
+      "date": "2019-06-17",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「全力! 日向坂46バラエティー HINABINGO!」",
+      "member_uids": [],
+      "time_start": "25:29",
+      "id": "2175"
+    },
+    {
+      "date": "2019-06-17",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊プレイボーイ」26号",
+      "member_uids": [],
+      "id": "2385"
+    },
+    {
+      "date": "2019-06-18",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン!」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "23:00",
+      "time_end": "25:00",
+      "id": "2238"
+    },
+    {
+      "date": "2019-06-20",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「イマドキッ」",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "2263"
+    },
+    {
+      "date": "2019-06-20",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「non-no」8月号",
+      "member_uids": [
+        "6",
+        "8"
+      ],
+      "id": "2287"
+    },
+    {
+      "date": "2019-06-21",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「読売中高生新聞」",
+      "member_uids": [
+        "7"
+      ],
+      "id": "2242"
+    },
+    {
+      "date": "2019-06-22",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「CanCam」8月号",
+      "member_uids": [
+        "5"
+      ],
+      "id": "2401"
+    },
+    {
+      "date": "2019-06-22",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「JJ」8月号",
+      "member_uids": [
+        "10"
+      ],
+      "id": "2400"
+    },
+    {
+      "date": "2019-06-22",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「Ray」8月号",
+      "member_uids": [
+        "7"
+      ],
+      "id": "2402"
+    },
+    {
+      "date": "2019-06-22",
+      "category_key": "shakehands",
+      "category_name": "握手会",
+      "title": "全国握手会：京都パルスプラザ（京都）",
+      "member_uids": [],
+      "id": "1969"
+    },
+    {
+      "date": "2019-06-23",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「日向坂で会いましょう」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "2422"
+    },
+    {
+      "date": "2019-06-23",
+      "category_key": "shakehands",
+      "category_name": "握手会",
+      "title": "個別握手会：京都パルスプラザ(京都)",
+      "member_uids": [],
+      "id": "1956"
+    },
+    {
+      "date": "2019-06-24",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「全力! 日向坂46バラエティー HINABINGO!」",
+      "member_uids": [],
+      "time_start": "25:29",
+      "id": "2175"
+    },
+    {
+      "date": "2019-06-24",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「B.L.T.」2019年8月号",
+      "member_uids": [
+        "8",
+        "10",
+        "11",
+        "12",
+        "16"
+      ],
+      "id": "2318"
+    },
+    {
+      "date": "2019-06-24",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊プレイボーイ」27号",
+      "member_uids": [],
+      "id": "2430"
+    },
+    {
+      "date": "2019-06-25",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン!」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "23:00",
+      "time_end": "25:00",
+      "id": "2238"
+    },
+    {
+      "date": "2019-06-25",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "名古屋テレビ「BomberE」",
+      "member_uids": [],
+      "time_start": "24:59",
+      "id": "2410"
+    },
+    {
+      "date": "2019-06-26",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「テレ東音楽祭 2019」",
+      "member_uids": [],
+      "time_start": "17:55",
+      "time_end": "22:54",
+      "id": "2399"
+    },
+    {
+      "date": "2019-06-26",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「anan」No.2157",
+      "member_uids": [
+        "21"
+      ],
+      "id": "2407"
+    },
+    {
+      "date": "2019-06-26",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「BIG ONE GIRLS BEST SHOT 2019」",
+      "member_uids": [
+        "2",
+        "6",
+        "7",
+        "8",
+        "9",
+        "11",
+        "12",
+        "13",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21"
+      ],
+      "id": "2450"
+    },
+    {
+      "date": "2019-06-27",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "ＮＨＫ Eテレ（教育テレビ）高校講座 「社会と情報 」",
+      "member_uids": [
+        "18"
+      ],
+      "time_start": "14:00",
+      "time_end": "14:20",
+      "id": "2248"
+    },
+    {
+      "date": "2019-06-27",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「THE突破ファイル ギリギリのミッション大突破2時間SP」",
+      "member_uids": [
+        "8",
+        "20"
+      ],
+      "time_start": "19:00",
+      "time_end": "21:00",
+      "id": "2319"
+    },
+    {
+      "date": "2019-06-27",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「イマドキッ」",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "2263"
+    },
+    {
+      "date": "2019-06-28",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京YouTubeチャンネル生配信「TOKYO eSPORTS HIGH! Powered by テレビ東京」",
+      "member_uids": [],
+      "time_start": "19:00",
+      "id": "2452"
+    },
+    {
+      "date": "2019-06-28",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「月刊エンタメ」8月号",
+      "member_uids": [
+        "1",
+        "8",
+        "16",
+        "18",
+        "20"
+      ],
+      "id": "2411"
+    },
+    {
+      "date": "2019-06-30",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「日向坂で会いましょう」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "2422"
+    },
+    {
+      "date": "2019-06-30",
+      "category_key": "shakehands",
+      "category_name": "握手会",
+      "title": "個別握手会：東京ビッグサイト(東京)",
+      "member_uids": [],
+      "id": "1973"
+    },
+    {
+      "date": "2019-07-01",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "NHK-FM「ゆうがたパラダイス」",
+      "member_uids": [
+        "1",
+        "2"
+      ],
+      "time_start": "16:40",
+      "time_end": "18:00",
+      "id": "2438"
+    },
+    {
+      "date": "2019-07-01",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「Seventeen」8月号",
+      "member_uids": [
+        "14"
+      ],
+      "id": "2345"
+    },
+    {
+      "date": "2019-07-01",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊プレイボーイ」28号",
+      "member_uids": [],
+      "id": "2453"
+    },
+    {
+      "date": "2019-07-02",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン!」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "23:00",
+      "time_end": "25:00",
+      "id": "2389"
+    },
+    {
+      "date": "2019-07-02",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊SPA！」",
+      "member_uids": [
+        "5",
+        "10",
+        "11"
+      ],
+      "id": "2412"
+    },
+    {
+      "date": "2019-07-04",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "MTV「日向坂46 VideoSelects」",
+      "member_uids": [],
+      "time_start": "19:00",
+      "time_end": "20:00",
+      "id": "2467"
+    },
+    {
+      "date": "2019-07-04",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「イマドキッ」",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "2263"
+    },
+    {
+      "date": "2019-07-04",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊少年チャンピオン」2019年31号",
+      "member_uids": [
+        "14"
+      ],
+      "id": "2413"
+    },
+    {
+      "date": "2019-07-06",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「THE MUSIC DAY 時代」",
+      "member_uids": [],
+      "time_start": "13:30",
+      "id": "2447"
+    },
+    {
+      "date": "2019-07-07",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "NHK-BSプレミアム「Uta-Tube 日向坂46&みやかわくん蔵出しPS」",
+      "member_uids": [],
+      "time_start": "23:40",
+      "time_end": "24:00",
+      "id": "2454"
+    },
+    {
+      "date": "2019-07-07",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「日向坂で会いましょう」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "2422"
+    },
+    {
+      "date": "2019-07-08",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "NHK-FM「ゆうがたパラダイス」",
+      "member_uids": [
+        "10",
+        "13"
+      ],
+      "time_start": "16:40",
+      "time_end": "18:00",
+      "id": "2466"
+    },
+    {
+      "date": "2019-07-08",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊プレイボーイ」29号",
+      "member_uids": [],
+      "id": "2469"
+    },
+    {
+      "date": "2019-07-09",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン!」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "23:00",
+      "time_end": "25:00",
+      "id": "2389"
+    },
+    {
+      "date": "2019-07-09",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「BOMB」8月号",
+      "member_uids": [
+        "5",
+        "6",
+        "10",
+        "13",
+        "16",
+        "18",
+        "20",
+        "21"
+      ],
+      "id": "2414"
+    },
+    {
+      "date": "2019-07-09",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「UTB+」8月号",
+      "member_uids": [
+        "2",
+        "13",
+        "14",
+        "16",
+        "19"
+      ],
+      "id": "2405"
+    },
+    {
+      "date": "2019-07-10",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "CS日テレ「ZIP!春フェス2019」(再放送)",
+      "member_uids": [],
+      "time_start": "20:00",
+      "id": "2356"
+    },
+    {
+      "date": "2019-07-10",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「anan」No.2159",
+      "member_uids": [
+        "5",
+        "12",
+        "14",
+        "16"
+      ],
+      "id": "2510"
+    },
+    {
+      "date": "2019-07-10",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「blt graph. 」vol.45",
+      "member_uids": [
+        "13"
+      ],
+      "id": "2448"
+    },
+    {
+      "date": "2019-07-10",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊少年マガジン」32号",
+      "member_uids": [
+        "14"
+      ],
+      "id": "2415"
+    },
+    {
+      "date": "2019-07-11",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "ＮＨＫ Eテレ（教育テレビ）高校講座 「社会と情報 」",
+      "member_uids": [
+        "18"
+      ],
+      "time_start": "14:00",
+      "time_end": "14:20",
+      "id": "2249"
+    },
+    {
+      "date": "2019-07-11",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「イマドキッ」",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "2263"
+    },
+    {
+      "date": "2019-07-11",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊少年チャンピオン」2019年No.31",
+      "member_uids": [
+        "16"
+      ],
+      "id": "2416"
+    },
+    {
+      "date": "2019-07-12",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京公式ゲームチャンネル「TOKYO eSPORTS HIGH!」",
+      "member_uids": [
+        "9",
+        "12",
+        "18"
+      ],
+      "time_start": "19:00",
+      "id": "2484"
+    },
+    {
+      "date": "2019-07-12",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「ar」8月号",
+      "member_uids": [
+        "6"
+      ],
+      "id": "2403"
+    },
+    {
+      "date": "2019-07-13",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「音楽の日」",
+      "member_uids": [],
+      "time_start": "14:00",
+      "id": "2485"
+    },
+    {
+      "date": "2019-07-13",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「EX大衆」2019年8月号",
+      "member_uids": [
+        "2",
+        "9",
+        "12",
+        "14",
+        "21"
+      ],
+      "id": "2465"
+    },
+    {
+      "date": "2019-07-14",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "M-ON!「日向坂46特集」",
+      "member_uids": [],
+      "time_start": "23:30",
+      "time_end": "24:30",
+      "id": "2486"
+    },
+    {
+      "date": "2019-07-14",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「日向坂で会いましょう」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "2422"
+    },
+    {
+      "date": "2019-07-14",
+      "category_key": "shakehands",
+      "category_name": "握手会",
+      "title": "個別握手会：パシフィコ横浜(神奈川)",
+      "member_uids": [],
+      "id": "1957"
+    },
+    {
+      "date": "2019-07-15",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "NHK Eテレ「沼にハマってきいてみた」(再放送)",
+      "member_uids": [],
+      "time_start": "18:55",
+      "time_end": "19:25",
+      "id": "2459"
+    },
+    {
+      "date": "2019-07-15",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「全力! 日向坂46バラエティーHINABINGO!2」",
+      "member_uids": [],
+      "time_start": "25:29",
+      "id": "2437"
+    },
+    {
+      "date": "2019-07-15",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊プレイボーイ」30号",
+      "member_uids": [],
+      "id": "2475"
+    },
+    {
+      "date": "2019-07-16",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "TOKYO FM「SCHOOL OF LOCK!」",
+      "member_uids": [
+        "20"
+      ],
+      "time_start": "22:00",
+      "id": "2483"
+    },
+    {
+      "date": "2019-07-16",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン!」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "23:00",
+      "time_end": "25:00",
+      "id": "2389"
+    },
+    {
+      "date": "2019-07-16",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「日刊スポーツ」",
+      "member_uids": [
+        "13",
+        "16"
+      ],
+      "id": "2520"
+    },
+    {
+      "date": "2019-07-17",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "ミュージック・ジャパンTV「日向坂46 スペシャル」",
+      "member_uids": [],
+      "time_start": "21:00",
+      "id": "2489"
+    },
+    {
+      "date": "2019-07-17",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン!」",
+      "member_uids": [
+        "2",
+        "16"
+      ],
+      "time_start": "22:00",
+      "time_end": "25:00",
+      "id": "2516"
+    },
+    {
+      "date": "2019-07-17",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "M-ON!「日向坂46特集」(リピート放送)",
+      "member_uids": [],
+      "time_start": "23:00",
+      "time_end": "24:00",
+      "id": "2487"
+    },
+    {
+      "date": "2019-07-17",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "M-ON「ZOOM UP!」",
+      "member_uids": [
+        "11",
+        "12",
+        "13",
+        "16"
+      ],
+      "time_start": "26:00",
+      "time_end": "26:30",
+      "id": "2428"
+    },
+    {
+      "date": "2019-07-17",
+      "category_key": "release",
+      "category_name": "リリース",
+      "title": "2ndシングル「ドレミソラシド」発売日",
+      "member_uids": [],
+      "id": "2335"
+    },
+    {
+      "date": "2019-07-18",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "ミュージック・ジャパンTV「日向坂46 スペシャル」(リピート放送)",
+      "member_uids": [],
+      "time_start": "22:30",
+      "id": "2490"
+    },
+    {
+      "date": "2019-07-18",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「イマドキッ」",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "2263"
+    },
+    {
+      "date": "2019-07-19",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「MUSIC STATION」",
+      "member_uids": [],
+      "time_start": "20:00",
+      "id": "2512"
+    },
+    {
+      "date": "2019-07-19",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「non-no」9月号",
+      "member_uids": [
+        "5",
+        "8",
+        "10",
+        "11",
+        "16"
+      ],
+      "id": "2534"
+    },
+    {
+      "date": "2019-07-20",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "ニッポン放送「日向坂46のオールナイトニッポン0(ZERO)」",
+      "member_uids": [
+        "13",
+        "18",
+        "21"
+      ],
+      "time_start": "27:00",
+      "time_end": "28:30",
+      "id": "2480"
+    },
+    {
+      "date": "2019-07-21",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "ミュージック・ジャパンTV「日向坂46 スペシャル」(リピート放送)",
+      "member_uids": [],
+      "time_start": "09:00",
+      "id": "2491"
+    },
+    {
+      "date": "2019-07-21",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ大阪「JAPAN COUNTDOWN」",
+      "member_uids": [],
+      "time_start": "09:30",
+      "id": "2527"
+    },
+    {
+      "date": "2019-07-21",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「THE突破ファイル 」（再放送）",
+      "member_uids": [
+        "7",
+        "14"
+      ],
+      "time_start": "16:00",
+      "time_end": "17:00",
+      "id": "2458"
+    },
+    {
+      "date": "2019-07-21",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「日向坂で会いましょう」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "2422"
+    },
+    {
+      "date": "2019-07-21",
+      "category_key": "shakehands",
+      "category_name": "握手会",
+      "title": "個別握手会：東京流通センター(東京)",
+      "member_uids": [],
+      "id": "1974"
+    },
+    {
+      "date": "2019-07-22",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "ミュージック・ジャパンTV「日向坂46 スペシャル」(リピート放送)",
+      "member_uids": [],
+      "time_start": "24:30",
+      "id": "2492"
+    },
+    {
+      "date": "2019-07-22",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「全力! 日向坂46バラエティーHINABINGO!2」",
+      "member_uids": [],
+      "time_start": "25:29",
+      "id": "2437"
+    },
+    {
+      "date": "2019-07-22",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊プレイボーイ」31号",
+      "member_uids": [],
+      "id": "2517"
+    },
+    {
+      "date": "2019-07-23",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン!」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "23:00",
+      "time_end": "25:00",
+      "id": "2389"
+    },
+    {
+      "date": "2019-07-23",
+      "category_key": "media",
+      "category_name": "TV",
+      "title": "テレビ東京「吉本坂46が売れるまでの全記録 シーズン2」",
+      "member_uids": [
+        "18"
+      ],
+      "time_start": "26:05",
+      "time_end": "26:35",
+      "id": "2518"
+    },
+    {
+      "date": "2019-07-23",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「CanCam」9月号",
+      "member_uids": [
+        "5"
+      ],
+      "id": "2439"
+    },
+    {
+      "date": "2019-07-23",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「JJ」9月号",
+      "member_uids": [
+        "10"
+      ],
+      "id": "2541"
+    },
+    {
+      "date": "2019-07-23",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「Ray」9月号",
+      "member_uids": [
+        "7"
+      ],
+      "id": "2542"
+    },
+    {
+      "date": "2019-07-23",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「日刊スポーツ」",
+      "member_uids": [
+        "13",
+        "16"
+      ],
+      "id": "2521"
+    },
+    {
+      "date": "2019-07-24",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "TOKYO FM「LOVE CONNECTION」",
+      "member_uids": [
+        "7"
+      ],
+      "time_start": "11:30",
+      "time_end": "13:00",
+      "id": "2528"
+    },
+    {
+      "date": "2019-07-24",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "フジテレビ「FNSうたの夏まつり」",
+      "member_uids": [],
+      "time_start": "19:00",
+      "id": "2436"
+    },
+    {
+      "date": "2019-07-24",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "ミュージック・ジャパンTV「日向坂46 スペシャル」(リピート放送)",
+      "member_uids": [],
+      "time_start": "19:00",
+      "id": "2493"
+    },
+    {
+      "date": "2019-07-24",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「テレビステーション」2019年16号",
+      "member_uids": [
+        "2",
+        "9"
+      ],
+      "id": "2451"
+    },
+    {
+      "date": "2019-07-24",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「テレビステーション」2019年16号",
+      "member_uids": [
+        "2",
+        "9"
+      ],
+      "id": "2496"
+    },
+    {
+      "date": "2019-07-25",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "ＮＨＫ Eテレ（教育テレビ）高校講座 「社会と情報 」",
+      "member_uids": [
+        "18"
+      ],
+      "time_start": "14:00",
+      "time_end": "14:20",
+      "id": "2250"
+    },
+    {
+      "date": "2019-07-25",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「イマドキッ」",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "2263"
+    },
+    {
+      "date": "2019-07-26",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "ミュージック・ジャパンTV「日向坂46 スペシャル」(リピート放送)",
+      "member_uids": [],
+      "time_start": "11:30",
+      "id": "2494"
+    },
+    {
+      "date": "2019-07-26",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日テレプラス「舞台『ザンビ』TEAM\"RED\"」",
+      "member_uids": [
+        "6",
+        "14"
+      ],
+      "time_start": "24:55",
+      "id": "2497"
+    },
+    {
+      "date": "2019-07-26",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「読売中高生新聞」",
+      "member_uids": [
+        "7"
+      ],
+      "id": "2404"
+    },
+    {
+      "date": "2019-07-27",
+      "category_key": "event",
+      "category_name": "イベント",
+      "title": "「TGC TOYAMA 2019 by TOKYO GIRLS COLLECTION」",
+      "member_uids": [
+        "7",
+        "10"
+      ],
+      "id": "2421"
+    },
+    {
+      "date": "2019-07-28",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "MTV「日向坂46 VideoSelects」（リピート放送）",
+      "member_uids": [],
+      "time_start": "21:00",
+      "time_end": "22:00",
+      "id": "2468"
+    },
+    {
+      "date": "2019-07-28",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「日向坂で会いましょう」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "2422"
+    },
+    {
+      "date": "2019-07-29",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "NHK-FM「ゆうがたパラダイス」",
+      "member_uids": [
+        "16",
+        "19"
+      ],
+      "time_start": "16:40",
+      "time_end": "18:00",
+      "id": "2546"
+    },
+    {
+      "date": "2019-07-29",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「世界まる見え！テレビ特捜部」",
+      "member_uids": [
+        "16"
+      ],
+      "time_start": "20:00",
+      "time_end": "21:00",
+      "id": "2481"
+    },
+    {
+      "date": "2019-07-29",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「全力! 日向坂46バラエティーHINABINGO!2」",
+      "member_uids": [],
+      "time_start": "25:29",
+      "id": "2437"
+    },
+    {
+      "date": "2019-07-29",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊プレイボーイ」32号",
+      "member_uids": [],
+      "id": "2529"
+    },
+    {
+      "date": "2019-07-30",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン!」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "23:00",
+      "time_end": "25:00",
+      "id": "2389"
+    },
+    {
+      "date": "2019-07-30",
+      "category_key": "media",
+      "category_name": "TV",
+      "title": "テレビ東京「吉本坂46が売れるまでの全記録 シーズン2」",
+      "member_uids": [
+        "18"
+      ],
+      "time_start": "26:05",
+      "time_end": "26:35",
+      "id": "2543"
+    },
+    {
+      "date": "2019-07-30",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「日刊スポーツ」",
+      "member_uids": [
+        "13",
+        "16"
+      ],
+      "id": "2522"
+    },
+    {
+      "date": "2019-07-31",
+      "category_key": "media",
+      "category_name": "TV",
+      "title": "テレビ東京「家、ついて行ってイイですか？」",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "21:00",
+      "time_end": "22:00",
+      "id": "2545"
+    },
+    {
+      "date": "2019-07-31",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "ミュージック・ジャパンTV「日向坂46 スペシャル」(リピート放送)",
+      "member_uids": [],
+      "time_start": "21:30",
+      "id": "2495"
+    },
+    {
+      "date": "2019-08-01",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「イマドキッ」",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "2597"
+    },
+    {
+      "date": "2019-08-01",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「Seventeen」9月号",
+      "member_uids": [
+        "14"
+      ],
+      "id": "2560"
+    },
+    {
+      "date": "2019-08-01",
+      "category_key": "event",
+      "category_name": "イベント",
+      "title": "「ザンビ THE ROOM 最後の選択」",
+      "member_uids": [
+        "1",
+        "9",
+        "10",
+        "13",
+        "20"
+      ],
+      "id": "2507"
+    },
+    {
+      "date": "2019-08-02",
+      "category_key": "event",
+      "category_name": "イベント",
+      "title": "「ザンビ THE ROOM 最後の選択」",
+      "member_uids": [
+        "5",
+        "6",
+        "11",
+        "12",
+        "14",
+        "18"
+      ],
+      "id": "2508"
+    },
+    {
+      "date": "2019-08-03",
+      "category_key": "event",
+      "category_name": "イベント",
+      "title": "「TOKYO IDOL FESTIVAL 2019」",
+      "member_uids": [],
+      "id": "2476"
+    },
+    {
+      "date": "2019-08-04",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「日向坂で会いましょう」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "2422"
+    },
+    {
+      "date": "2019-08-04",
+      "category_key": "event",
+      "category_name": "イベント",
+      "title": "「ザンビ THE ROOM 最後の選択」",
+      "member_uids": [
+        "2",
+        "7",
+        "8",
+        "15",
+        "16",
+        "19",
+        "21"
+      ],
+      "id": "2509"
+    },
+    {
+      "date": "2019-08-05",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「全力! 日向坂46バラエティーHINABINGO!2」",
+      "member_uids": [],
+      "time_start": "25:29",
+      "id": "2437"
+    },
+    {
+      "date": "2019-08-05",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「マーガレット」17号",
+      "member_uids": [
+        "19"
+      ],
+      "id": "2525"
+    },
+    {
+      "date": "2019-08-05",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊プレイボーイ」No.33・34",
+      "member_uids": [],
+      "id": "2549"
+    },
+    {
+      "date": "2019-08-06",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン!」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "23:00",
+      "time_end": "25:00",
+      "id": "2389"
+    },
+    {
+      "date": "2019-08-08",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「イマドキッ」",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "2597"
+    },
+    {
+      "date": "2019-08-09",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「ar」9月号",
+      "member_uids": [
+        "6"
+      ],
+      "id": "2571"
+    },
+    {
+      "date": "2019-08-10",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「THE突破ファイル 」（再放送）",
+      "member_uids": [
+        "8",
+        "20"
+      ],
+      "time_start": "10:30",
+      "time_end": "11:25",
+      "id": "2550"
+    },
+    {
+      "date": "2019-08-11",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "「SPACE SHOWER TV Plus」",
+      "member_uids": [],
+      "time_start": "19:00",
+      "time_end": "20:00",
+      "id": "2551"
+    },
+    {
+      "date": "2019-08-11",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「日向坂で会いましょう」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "2422"
+    },
+    {
+      "date": "2019-08-11",
+      "category_key": "shakehands",
+      "category_name": "握手会",
+      "title": "個別握手会：吹上ホール(愛知)",
+      "member_uids": [],
+      "id": "1975"
+    },
+    {
+      "date": "2019-08-12",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「全力! 日向坂46バラエティーHINABINGO!2」",
+      "member_uids": [],
+      "time_start": "25:29",
+      "id": "2437"
+    },
+    {
+      "date": "2019-08-13",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "CS日テレ「ZIP!春フェス2019」",
+      "member_uids": [],
+      "time_start": "20:00",
+      "id": "2552"
+    },
+    {
+      "date": "2019-08-13",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン!」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "23:00",
+      "time_end": "25:00",
+      "id": "2389"
+    },
+    {
+      "date": "2019-08-14",
+      "category_key": "media",
+      "category_name": "TV",
+      "title": "テレビ東京「家、ついて行ってイイですか？」",
+      "member_uids": [
+        "7",
+        "8"
+      ],
+      "time_start": "21:00",
+      "time_end": "22:00",
+      "id": "2553"
+    },
+    {
+      "date": "2019-08-15",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「イマドキッ」",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "2597"
+    },
+    {
+      "date": "2019-08-17",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "M-ON!「日向坂46特集」(リピート放送)",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "25:00",
+      "id": "2488"
+    },
+    {
+      "date": "2019-08-17",
+      "category_key": "shakehands",
+      "category_name": "握手会",
+      "title": "全国握手会：京都パルスプラザ（京都）",
+      "member_uids": [],
+      "id": "2336"
+    },
+    {
+      "date": "2019-08-18",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「日向坂で会いましょう」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "2422"
+    },
+    {
+      "date": "2019-08-19",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "NHK-FM「ゆうがたパラダイス」",
+      "member_uids": [
+        "9",
+        "11"
+      ],
+      "time_start": "16:40",
+      "time_end": "18:00",
+      "id": "2591"
+    },
+    {
+      "date": "2019-08-19",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「クイズプレゼンバラエティー Qさま!!」",
+      "member_uids": [
+        "7"
+      ],
+      "time_start": "19:00",
+      "time_end": "21:48",
+      "id": "2554"
+    },
+    {
+      "date": "2019-08-19",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「全力! 日向坂46バラエティーHINABINGO!2」",
+      "member_uids": [],
+      "time_start": "25:29",
+      "id": "2437"
+    },
+    {
+      "date": "2019-08-19",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊プレイボーイ」No.35",
+      "member_uids": [],
+      "id": "2589"
+    },
+    {
+      "date": "2019-08-20",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン!」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "23:00",
+      "time_end": "25:00",
+      "id": "2389"
+    },
+    {
+      "date": "2019-08-20",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「non-no」10月号",
+      "member_uids": [
+        "8"
+      ],
+      "id": "2577"
+    },
+    {
+      "date": "2019-08-21",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「日刊スポーツ」",
+      "member_uids": [
+        "2",
+        "5"
+      ],
+      "id": "2593"
+    },
+    {
+      "date": "2019-08-22",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "「SPACE SHOWER TV Plus」(リピート)",
+      "member_uids": [],
+      "time_start": "24:00",
+      "id": "2572"
+    },
+    {
+      "date": "2019-08-22",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「イマドキッ」",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "2597"
+    },
+    {
+      "date": "2019-08-23",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日テレプラス「舞台『ザンビ』TEAM\"BLUE\"」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "24:55",
+      "id": "2498"
+    },
+    {
+      "date": "2019-08-23",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「CanCam」10月号",
+      "member_uids": [
+        "5"
+      ],
+      "id": "2579"
+    },
+    {
+      "date": "2019-08-23",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「FLASHスペシャル グラビアBEST 2019年盛夏号」",
+      "member_uids": [
+        "13"
+      ],
+      "id": "2555"
+    },
+    {
+      "date": "2019-08-23",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「JJ」10月号",
+      "member_uids": [
+        "10"
+      ],
+      "id": "2578"
+    },
+    {
+      "date": "2019-08-23",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「Ray」10月号",
+      "member_uids": [
+        "7"
+      ],
+      "id": "2580"
+    },
+    {
+      "date": "2019-08-23",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「読売中高生新聞」",
+      "member_uids": [
+        "7"
+      ],
+      "id": "2404"
+    },
+    {
+      "date": "2019-08-24",
+      "category_key": "shakehands",
+      "category_name": "握手会",
+      "title": "個別握手会：パシフィコ横浜(神奈川)",
+      "member_uids": [],
+      "id": "2339"
+    },
+    {
+      "date": "2019-08-25",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "「SPACE SHOWER TV Plus」(リピート)",
+      "member_uids": [],
+      "time_start": "22:00",
+      "id": "2573"
+    },
+    {
+      "date": "2019-08-25",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「日向坂で会いましょう」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "2422"
+    },
+    {
+      "date": "2019-08-25",
+      "category_key": "event",
+      "category_name": "イベント",
+      "title": "「@JAM EXPO 2019」",
+      "member_uids": [],
+      "id": "2478"
+    },
+    {
+      "date": "2019-08-26",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "NHK-FM「ゆうがたパラダイス」",
+      "member_uids": [
+        "13",
+        "15"
+      ],
+      "time_start": "16:40",
+      "time_end": "18:00",
+      "id": "2604"
+    },
+    {
+      "date": "2019-08-26",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン!」",
+      "member_uids": [
+        "2",
+        "10"
+      ],
+      "time_start": "22:00",
+      "id": "2598"
+    },
+    {
+      "date": "2019-08-26",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「全力! 日向坂46バラエティーHINABINGO!2」",
+      "member_uids": [],
+      "time_start": "25:29",
+      "id": "2437"
+    },
+    {
+      "date": "2019-08-26",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊プレイボーイ」No.36",
+      "member_uids": [],
+      "id": "2601"
+    },
+    {
+      "date": "2019-08-27",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン!」",
+      "member_uids": [
+        "11",
+        "16"
+      ],
+      "time_start": "22:00",
+      "id": "2599"
+    },
+    {
+      "date": "2019-08-27",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン!」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "23:00",
+      "time_end": "25:00",
+      "id": "2389"
+    },
+    {
+      "date": "2019-08-27",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「日刊スポーツ」",
+      "member_uids": [
+        "2",
+        "5"
+      ],
+      "id": "2603"
+    },
+    {
+      "date": "2019-08-28",
+      "category_key": "media",
+      "category_name": "写真集",
+      "title": "日向坂46 ファースト写真集『立ち漕ぎ』",
+      "member_uids": [],
+      "id": "2561"
+    },
+    {
+      "date": "2019-08-29",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「イマドキッ」",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "2597"
+    },
+    {
+      "date": "2019-08-30",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「Seventeen」10月号",
+      "member_uids": [
+        "14"
+      ],
+      "id": "2617"
+    },
+    {
+      "date": "2019-08-31",
+      "category_key": "shakehands",
+      "category_name": "握手会",
+      "title": "個別握手会：パシフィコ横浜(神奈川)",
+      "member_uids": [],
+      "id": "2340"
+    },
+    {
+      "date": "2019-09-01",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「日向坂で会いましょう」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "2596"
+    },
+    {
+      "date": "2019-09-02",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "NHK-FM「ゆうがたパラダイス」",
+      "member_uids": [
+        "7",
+        "10"
+      ],
+      "time_start": "16:40",
+      "time_end": "18:00",
+      "id": "2605"
+    },
+    {
+      "date": "2019-09-02",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "フジテレビ「ネプリーグ」",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "19:00",
+      "id": "2618"
+    },
+    {
+      "date": "2019-09-02",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「全力! 日向坂46バラエティーHINABINGO!2」",
+      "member_uids": [],
+      "time_start": "25:29",
+      "id": "2437"
+    },
+    {
+      "date": "2019-09-02",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊プレイボーイ」No.37",
+      "member_uids": [],
+      "id": "2602"
+    },
+    {
+      "date": "2019-09-03",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン!」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "23:00",
+      "time_end": "25:00",
+      "id": "2389"
+    },
+    {
+      "date": "2019-09-05",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "ＮＨＫ Eテレ（教育テレビ）高校講座 「社会と情報 」",
+      "member_uids": [
+        "18"
+      ],
+      "time_start": "14:00",
+      "time_end": "14:20",
+      "id": "2629"
+    },
+    {
+      "date": "2019-09-05",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「イマドキッ」",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "2597"
+    },
+    {
+      "date": "2019-09-05",
+      "category_key": "event",
+      "category_name": "舞台",
+      "title": "舞台「サザエさん」",
+      "member_uids": [
+        "6"
+      ],
+      "id": "2360"
+    },
+    {
+      "date": "2019-09-06",
+      "category_key": "event",
+      "category_name": "舞台",
+      "title": "舞台「サザエさん」",
+      "member_uids": [
+        "6"
+      ],
+      "id": "2361"
+    },
+    {
+      "date": "2019-09-07",
+      "category_key": "event",
+      "category_name": "イベント",
+      "title": "「マイナビ　presents TOKYO GIRLS COLLECTION 2019 AUTUMN/WINTER」",
+      "member_uids": [
+        "5",
+        "7",
+        "8",
+        "10",
+        "14"
+      ],
+      "id": "2563"
+    },
+    {
+      "date": "2019-09-07",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "小坂菜緒の誕生日",
+      "member_uids": [
+        "14"
+      ],
+      "id": "1912"
+    },
+    {
+      "date": "2019-09-07",
+      "category_key": "event",
+      "category_name": "舞台",
+      "title": "舞台「サザエさん」",
+      "member_uids": [
+        "6"
+      ],
+      "id": "2362"
+    },
+    {
+      "date": "2019-09-08",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「日向坂で会いましょう」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "2596"
+    },
+    {
+      "date": "2019-09-08",
+      "category_key": "event",
+      "category_name": "舞台",
+      "title": "舞台「サザエさん」",
+      "member_uids": [
+        "6"
+      ],
+      "id": "2363"
+    },
+    {
+      "date": "2019-09-09",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "NHK-FM「ゆうがたパラダイス」",
+      "member_uids": [
+        "12",
+        "21"
+      ],
+      "time_start": "16:40",
+      "time_end": "18:00",
+      "id": "2623"
+    },
+    {
+      "date": "2019-09-09",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「全力! 日向坂46バラエティーHINABINGO!2」",
+      "member_uids": [],
+      "time_start": "25:29",
+      "id": "2437"
+    },
+    {
+      "date": "2019-09-09",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊プレイボーイ」No.38",
+      "member_uids": [],
+      "id": "2641"
+    },
+    {
+      "date": "2019-09-09",
+      "category_key": "event",
+      "category_name": "舞台",
+      "title": "舞台「サザエさん」",
+      "member_uids": [
+        "6"
+      ],
+      "id": "2364"
+    },
+    {
+      "date": "2019-09-10",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン!」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "23:00",
+      "time_end": "25:00",
+      "id": "2389"
+    },
+    {
+      "date": "2019-09-10",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "金村美玖の誕生日",
+      "member_uids": [
+        "12"
+      ],
+      "id": "1910"
+    },
+    {
+      "date": "2019-09-12",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「イマドキッ」",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "2597"
+    },
+    {
+      "date": "2019-09-12",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「ar」10月号",
+      "member_uids": [
+        "6"
+      ],
+      "id": "2581"
+    },
+    {
+      "date": "2019-09-12",
+      "category_key": "event",
+      "category_name": "舞台",
+      "title": "舞台「サザエさん」",
+      "member_uids": [
+        "6"
+      ],
+      "id": "2365"
+    },
+    {
+      "date": "2019-09-13",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「ガールズゲーマー“PARTY\"」",
+      "member_uids": [
+        "12",
+        "18"
+      ],
+      "id": "2627"
+    },
+    {
+      "date": "2019-09-13",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「読売中高生新聞」",
+      "member_uids": [
+        "7",
+        "10"
+      ],
+      "id": "2675"
+    },
+    {
+      "date": "2019-09-13",
+      "category_key": "event",
+      "category_name": "舞台",
+      "title": "舞台「サザエさん」",
+      "member_uids": [
+        "6"
+      ],
+      "id": "2366"
+    },
+    {
+      "date": "2019-09-14",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「EX大衆」2019年10月号",
+      "member_uids": [
+        "6",
+        "12",
+        "13",
+        "14",
+        "16",
+        "20"
+      ],
+      "id": "2616"
+    },
+    {
+      "date": "2019-09-14",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊プレイボーイ」No.39",
+      "member_uids": [],
+      "id": "2656"
+    },
+    {
+      "date": "2019-09-14",
+      "category_key": "shakehands",
+      "category_name": "握手会",
+      "title": "個別握手会：Aichi Sky Expo(愛知)",
+      "member_uids": [],
+      "id": "2341"
+    },
+    {
+      "date": "2019-09-15",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「日向坂で会いましょう」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "2596"
+    },
+    {
+      "date": "2019-09-15",
+      "category_key": "event",
+      "category_name": "イベント",
+      "title": "「KOYABU SONIC 2019」",
+      "member_uids": [],
+      "id": "2463"
+    },
+    {
+      "date": "2019-09-16",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「全力! 日向坂46バラエティーHINABINGO!2」",
+      "member_uids": [],
+      "time_start": "25:29",
+      "id": "2437"
+    },
+    {
+      "date": "2019-09-16",
+      "category_key": "shakehands",
+      "category_name": "握手会",
+      "title": "全国握手会：幕張メッセ（千葉）",
+      "member_uids": [],
+      "id": "2337"
+    },
+    {
+      "date": "2019-09-17",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン!」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "23:00",
+      "time_end": "25:00",
+      "id": "2389"
+    },
+    {
+      "date": "2019-09-17",
+      "category_key": "media",
+      "category_name": "TV",
+      "title": "テレビ東京「吉本坂46が売れるまでの全記録 シーズン2」",
+      "member_uids": [
+        "2"
+      ],
+      "time_start": "26:05",
+      "time_end": "26:35",
+      "id": "2670"
+    },
+    {
+      "date": "2019-09-17",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「The NEW ERA Book Fall & Winter 2019」",
+      "member_uids": [
+        "11"
+      ],
+      "id": "2664"
+    },
+    {
+      "date": "2019-09-18",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "CS日テレ「ZIP!春フェス2019」",
+      "member_uids": [],
+      "time_start": "20:00",
+      "id": "2646"
+    },
+    {
+      "date": "2019-09-18",
+      "category_key": "event",
+      "category_name": "イベント",
+      "title": "「MTV VMAJ 2019 -THE LIVE-」",
+      "member_uids": [],
+      "id": "2406"
+    },
+    {
+      "date": "2019-09-19",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "ＮＨＫ Eテレ（教育テレビ）高校講座 「社会と情報 」",
+      "member_uids": [
+        "18"
+      ],
+      "time_start": "14:00",
+      "time_end": "14:20",
+      "id": "2630"
+    },
+    {
+      "date": "2019-09-19",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「イマドキッ」",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "2597"
+    },
+    {
+      "date": "2019-09-20",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「non-no」11月号",
+      "member_uids": [
+        "8"
+      ],
+      "id": "2649"
+    },
+    {
+      "date": "2019-09-21",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「JJ」11月号",
+      "member_uids": [
+        "10"
+      ],
+      "id": "2650"
+    },
+    {
+      "date": "2019-09-21",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「Ray」11月号",
+      "member_uids": [
+        "7"
+      ],
+      "id": "2648"
+    },
+    {
+      "date": "2019-09-21",
+      "category_key": "event",
+      "category_name": "イベント",
+      "title": "「イナズマロック フェス 2019」",
+      "member_uids": [],
+      "id": "2477"
+    },
+    {
+      "date": "2019-09-22",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「日向坂で会いましょう」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "2596"
+    },
+    {
+      "date": "2019-09-22",
+      "category_key": "media",
+      "category_name": "TV",
+      "title": "GYAO「MTV VMAJ 2019 –THE LIVE-」ライブ映像",
+      "member_uids": [],
+      "id": "2679"
+    },
+    {
+      "date": "2019-09-22",
+      "category_key": "shakehands",
+      "category_name": "握手会",
+      "title": "全国握手会：Aichi Sky Expo（愛知）",
+      "member_uids": [],
+      "id": "2338"
+    },
+    {
+      "date": "2019-09-23",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「全力! 日向坂46バラエティーHINABINGO!2」",
+      "member_uids": [],
+      "time_start": "25:29",
+      "id": "2437"
+    },
+    {
+      "date": "2019-09-23",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「CanCam」11月号",
+      "member_uids": [
+        "5"
+      ],
+      "id": "2647"
+    },
+    {
+      "date": "2019-09-23",
+      "category_key": "media",
+      "category_name": "TV",
+      "title": "GYAO「MTV VMAJ 2019 –THE LIVE-」ライブ映像",
+      "member_uids": [],
+      "id": "2680"
+    },
+    {
+      "date": "2019-09-24",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン!」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "23:00",
+      "time_end": "25:00",
+      "id": "2389"
+    },
+    {
+      "date": "2019-09-24",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「B.L.T.」2019年11月号",
+      "member_uids": [
+        "5",
+        "18"
+      ],
+      "id": "2678"
+    },
+    {
+      "date": "2019-09-24",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「IDOL AND READ 020」",
+      "member_uids": [
+        "18"
+      ],
+      "id": "2622"
+    },
+    {
+      "date": "2019-09-24",
+      "category_key": "media",
+      "category_name": "TV",
+      "title": "GYAO「MTV VMAJ 2019 –THE LIVE-」ライブ映像",
+      "member_uids": [],
+      "id": "2681"
+    },
+    {
+      "date": "2019-09-25",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「HaaaaaN Antares」",
+      "member_uids": [
+        "1"
+      ],
+      "id": "2625"
+    },
+    {
+      "date": "2019-09-25",
+      "category_key": "media",
+      "category_name": "TV",
+      "title": "GYAO「MTV VMAJ 2019 –THE LIVE-」ライブ映像",
+      "member_uids": [],
+      "id": "2682"
+    },
+    {
+      "date": "2019-09-26",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「イマドキッ」",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "2597"
+    },
+    {
+      "date": "2019-09-26",
+      "category_key": "media",
+      "category_name": "TV",
+      "title": "GYAO「MTV VMAJ 2019 –THE LIVE-」ライブ映像",
+      "member_uids": [],
+      "id": "2683"
+    },
+    {
+      "date": "2019-09-26",
+      "category_key": "event",
+      "category_name": "LIVE",
+      "title": "⽇向坂46 3rdシングル発売記念ワンマンライブ",
+      "member_uids": [],
+      "id": "2590"
+    },
+    {
+      "date": "2019-09-27",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「読売中高生新聞」",
+      "member_uids": [
+        "7"
+      ],
+      "id": "2404"
+    },
+    {
+      "date": "2019-09-27",
+      "category_key": "media",
+      "category_name": "TV",
+      "title": "GYAO「MTV VMAJ 2019 –THE LIVE-」ライブ映像",
+      "member_uids": [],
+      "id": "2684"
+    },
+    {
+      "date": "2019-09-28",
+      "category_key": "event",
+      "category_name": "イベント",
+      "title": "「Rakuten GirlsAward 2019 AUTUMN/WINTER」",
+      "member_uids": [
+        "5",
+        "7",
+        "8",
+        "10",
+        "14"
+      ],
+      "id": "2619"
+    },
+    {
+      "date": "2019-09-28",
+      "category_key": "event",
+      "category_name": "舞台",
+      "title": "舞台「サザエさん」",
+      "member_uids": [
+        "6"
+      ],
+      "id": "2367"
+    },
+    {
+      "date": "2019-09-29",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBSチャンネル1「セルフ Documentary of 日向坂46」",
+      "member_uids": [
+        "7",
+        "10",
+        "11"
+      ],
+      "time_start": "22:30",
+      "time_end": "23:30",
+      "id": "2667"
+    },
+    {
+      "date": "2019-09-29",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「日向坂で会いましょう」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "2596"
+    },
+    {
+      "date": "2019-09-29",
+      "category_key": "shakehands",
+      "category_name": "握手会",
+      "title": "個別握手会：京都パルスプラザ(京都)",
+      "member_uids": [],
+      "id": "2342"
+    },
+    {
+      "date": "2019-09-29",
+      "category_key": "event",
+      "category_name": "舞台",
+      "title": "舞台「サザエさん」",
+      "member_uids": [
+        "6"
+      ],
+      "id": "2368"
+    },
+    {
+      "date": "2019-09-30",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "NHK-FM「ゆうがたパラダイス」",
+      "member_uids": [
+        "12",
+        "21"
+      ],
+      "time_start": "16:40",
+      "time_end": "18:00",
+      "id": "2697"
+    },
+    {
+      "date": "2019-09-30",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「BIG ONE GIRLS」11月号",
+      "member_uids": [
+        "7",
+        "13",
+        "15"
+      ],
+      "id": "2698"
+    },
+    {
+      "date": "2019-09-30",
+      "category_key": "event",
+      "category_name": "舞台",
+      "title": "舞台「サザエさん」",
+      "member_uids": [
+        "6"
+      ],
+      "id": "2369"
+    },
+    {
+      "date": "2019-10-01",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン!」",
+      "member_uids": [
+        "5",
+        "7",
+        "16"
+      ],
+      "time_start": "23:00",
+      "time_end": "25:00",
+      "id": "2696"
+    },
+    {
+      "date": "2019-10-01",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「Seventeen」11月号",
+      "member_uids": [
+        "14"
+      ],
+      "id": "2703"
+    },
+    {
+      "date": "2019-10-01",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「日刊スポーツ」",
+      "member_uids": [
+        "14"
+      ],
+      "id": "2699"
+    },
+    {
+      "date": "2019-10-01",
+      "category_key": "event",
+      "category_name": "舞台",
+      "title": "舞台「サザエさん」",
+      "member_uids": [
+        "6"
+      ],
+      "id": "2370"
+    },
+    {
+      "date": "2019-10-02",
+      "category_key": "release",
+      "category_name": "リリース",
+      "title": "3rdシングル「こんなに好きになっちゃっていいの？」発売日",
+      "member_uids": [],
+      "id": "2621"
+    },
+    {
+      "date": "2019-10-02",
+      "category_key": "event",
+      "category_name": "舞台",
+      "title": "舞台「サザエさん」",
+      "member_uids": [
+        "6"
+      ],
+      "id": "2371"
+    },
+    {
+      "date": "2019-10-03",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "ＮＨＫ Eテレ（教育テレビ）高校講座 「社会と情報 」",
+      "member_uids": [
+        "18"
+      ],
+      "time_start": "14:00",
+      "time_end": "14:20",
+      "id": "2631"
+    },
+    {
+      "date": "2019-10-03",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「イマドキッ」",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "2597"
+    },
+    {
+      "date": "2019-10-03",
+      "category_key": "event",
+      "category_name": "舞台",
+      "title": "舞台「サザエさん」",
+      "member_uids": [
+        "6"
+      ],
+      "id": "2372"
+    },
+    {
+      "date": "2019-10-05",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBSチャンネル1「セルフ Documentary of 日向坂46」(再放送)",
+      "member_uids": [
+        "7",
+        "10",
+        "11"
+      ],
+      "time_start": "09:30",
+      "time_end": "10:30",
+      "id": "2701"
+    },
+    {
+      "date": "2019-10-05",
+      "category_key": "event",
+      "category_name": "イベント",
+      "title": "「TGC KITAKYUSHU 2019」",
+      "member_uids": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "10",
+        "14"
+      ],
+      "id": "2666"
+    },
+    {
+      "date": "2019-10-05",
+      "category_key": "event",
+      "category_name": "舞台",
+      "title": "舞台「サザエさん」",
+      "member_uids": [
+        "6"
+      ],
+      "id": "2373"
+    },
+    {
+      "date": "2019-10-06",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「日向坂で会いましょう」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "2596"
+    },
+    {
+      "date": "2019-10-06",
+      "category_key": "event",
+      "category_name": "イベント",
+      "title": "「MBS音祭2019」",
+      "member_uids": [],
+      "id": "2544"
+    },
+    {
+      "date": "2019-10-06",
+      "category_key": "event",
+      "category_name": "舞台",
+      "title": "舞台「サザエさん」",
+      "member_uids": [
+        "6"
+      ],
+      "id": "2374"
+    },
+    {
+      "date": "2019-10-07",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン!」",
+      "member_uids": [
+        "15",
+        "18"
+      ],
+      "time_start": "23:00",
+      "time_end": "25:00",
+      "id": "2709"
+    },
+    {
+      "date": "2019-10-07",
+      "category_key": "event",
+      "category_name": "舞台",
+      "title": "舞台「サザエさん」",
+      "member_uids": [
+        "6"
+      ],
+      "id": "2375"
+    },
+    {
+      "date": "2019-10-08",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "NHK「うたコン」",
+      "member_uids": [],
+      "time_start": "19:57",
+      "time_end": "20:42",
+      "id": "2704"
+    },
+    {
+      "date": "2019-10-08",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン!」",
+      "member_uids": [
+        "5",
+        "10",
+        "11"
+      ],
+      "time_start": "23:00",
+      "time_end": "25:00",
+      "id": "2710"
+    },
+    {
+      "date": "2019-10-08",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「道玄坂コネクション」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "25:35",
+      "id": "2744"
+    },
+    {
+      "date": "2019-10-08",
+      "category_key": "event",
+      "category_name": "舞台",
+      "title": "舞台「サザエさん」",
+      "member_uids": [
+        "6"
+      ],
+      "id": "2376"
+    },
+    {
+      "date": "2019-10-09",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン!」",
+      "member_uids": [
+        "7",
+        "20"
+      ],
+      "time_start": "23:00",
+      "time_end": "25:00",
+      "id": "2711"
+    },
+    {
+      "date": "2019-10-09",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「blt graph. 」vol.48",
+      "member_uids": [
+        "5"
+      ],
+      "id": "2693"
+    },
+    {
+      "date": "2019-10-09",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「BOMB」11月号",
+      "member_uids": [
+        "12"
+      ],
+      "id": "2702"
+    },
+    {
+      "date": "2019-10-09",
+      "category_key": "event",
+      "category_name": "舞台",
+      "title": "舞台「サザエさん」",
+      "member_uids": [
+        "6"
+      ],
+      "id": "2377"
+    },
+    {
+      "date": "2019-10-10",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "TOKYO FM「LOVE CONNECTION」",
+      "member_uids": [
+        "2",
+        "20"
+      ],
+      "time_start": "11:30",
+      "time_end": "13:00",
+      "id": "2745"
+    },
+    {
+      "date": "2019-10-10",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「イマドキッ」",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "2597"
+    },
+    {
+      "date": "2019-10-10",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「CM NOW」11月号",
+      "member_uids": [
+        "5",
+        "12"
+      ],
+      "id": "2718"
+    },
+    {
+      "date": "2019-10-10",
+      "category_key": "event",
+      "category_name": "舞台",
+      "title": "舞台「サザエさん」",
+      "member_uids": [
+        "6"
+      ],
+      "id": "2378"
+    },
+    {
+      "date": "2019-10-12",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「COUNT DOWN TV」",
+      "member_uids": [],
+      "time_start": "25:28",
+      "time_end": "26:38",
+      "id": "2720"
+    },
+    {
+      "date": "2019-10-12",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "ニッポン放送「日向坂46のオールナイトニッポン0(ZERO)」",
+      "member_uids": [
+        "2",
+        "8",
+        "12",
+        "14"
+      ],
+      "time_start": "27:00",
+      "time_end": "28:30",
+      "id": "2690"
+    },
+    {
+      "date": "2019-10-12",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「ar」11月号",
+      "member_uids": [
+        "6"
+      ],
+      "id": "2727"
+    },
+    {
+      "date": "2019-10-12",
+      "category_key": "event",
+      "category_name": "イベント",
+      "title": "「長岡米百俵フェス～花火と食と音楽と～」",
+      "member_uids": [],
+      "id": "2482"
+    },
+    {
+      "date": "2019-10-12",
+      "category_key": "event",
+      "category_name": "舞台",
+      "title": "舞台「サザエさん」",
+      "member_uids": [
+        "6"
+      ],
+      "id": "2379"
+    },
+    {
+      "date": "2019-10-13",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「日向坂で会いましょう」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "2596"
+    },
+    {
+      "date": "2019-10-13",
+      "category_key": "shakehands",
+      "category_name": "握手会",
+      "title": "個別握手会：パシフィコ横浜(神奈川)",
+      "member_uids": [],
+      "id": "2343"
+    },
+    {
+      "date": "2019-10-13",
+      "category_key": "event",
+      "category_name": "舞台",
+      "title": "舞台「サザエさん」",
+      "member_uids": [
+        "6"
+      ],
+      "id": "2380"
+    },
+    {
+      "date": "2019-10-14",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "NACK5「Nutty Radio Show THE魂」",
+      "member_uids": [
+        "2",
+        "9"
+      ],
+      "time_start": "20:00",
+      "id": "2743"
+    },
+    {
+      "date": "2019-10-15",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン!」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "23:00",
+      "time_end": "25:00",
+      "id": "2695"
+    },
+    {
+      "date": "2019-10-15",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「道玄坂コネクション」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "25:35",
+      "id": "2744"
+    },
+    {
+      "date": "2019-10-16",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "ニッポン放送「坂道グループのオールナイトニッポン」",
+      "member_uids": [
+        "7",
+        "18"
+      ],
+      "time_start": "25:00",
+      "time_end": "27:00",
+      "id": "2712"
+    },
+    {
+      "date": "2019-10-17",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "ＮＨＫ Eテレ（教育テレビ）高校講座 「社会と情報 」",
+      "member_uids": [
+        "18"
+      ],
+      "time_start": "14:00",
+      "time_end": "14:20",
+      "id": "2632"
+    },
+    {
+      "date": "2019-10-17",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「イマドキッ」",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "2597"
+    },
+    {
+      "date": "2019-10-18",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「MUSIC STATION 3時間SP」",
+      "member_uids": [],
+      "time_start": "19:00",
+      "id": "2735"
+    },
+    {
+      "date": "2019-10-19",
+      "category_key": "shakehands",
+      "category_name": "握手会",
+      "title": "全国握手会：幕張メッセ(千葉)",
+      "member_uids": [],
+      "id": "2835"
+    },
+    {
+      "date": "2019-10-20",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "TBSラジオ「PLAZA 東京 presents： THINGS GIRLS LIKE」",
+      "member_uids": [
+        "7",
+        "11",
+        "12"
+      ],
+      "time_start": "12:00",
+      "time_end": "12:30",
+      "id": "2737"
+    },
+    {
+      "date": "2019-10-20",
+      "category_key": "media",
+      "category_name": "TV",
+      "title": "Paravi「日向坂46の好きになっちゃっていいの？ PLAZA 東京店編」",
+      "member_uids": [],
+      "time_start": "12:30",
+      "id": "2765"
+    },
+    {
+      "date": "2019-10-20",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「日向坂で会いましょう」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "2596"
+    },
+    {
+      "date": "2019-10-20",
+      "category_key": "event",
+      "category_name": "イベント",
+      "title": "「LAGUNA MUSIC FES. 2019 Autumn Special」",
+      "member_uids": [],
+      "id": "2595"
+    },
+    {
+      "date": "2019-10-20",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「MARQUEE」Vol.135",
+      "member_uids": [
+        "10",
+        "12",
+        "21"
+      ],
+      "id": "2736"
+    },
+    {
+      "date": "2019-10-20",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「non-no」12月号",
+      "member_uids": [
+        "8"
+      ],
+      "id": "2870"
+    },
+    {
+      "date": "2019-10-21",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "NHK-FM「ゆうがたパラダイス」",
+      "member_uids": [
+        "5",
+        "6"
+      ],
+      "time_start": "16:40",
+      "time_end": "18:00",
+      "id": "2769"
+    },
+    {
+      "date": "2019-10-22",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン!」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "23:00",
+      "time_end": "25:00",
+      "id": "2695"
+    },
+    {
+      "date": "2019-10-22",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「道玄坂コネクション」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "25:35",
+      "id": "2744"
+    },
+    {
+      "date": "2019-10-22",
+      "category_key": "shakehands",
+      "category_name": "握手会",
+      "title": "個別握手会：東京流通センター(東京)",
+      "member_uids": [],
+      "id": "2344"
+    },
+    {
+      "date": "2019-10-23",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「CanCam」12月号",
+      "member_uids": [
+        "5"
+      ],
+      "id": "2725"
+    },
+    {
+      "date": "2019-10-23",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「JJ」12月号",
+      "member_uids": [
+        "10"
+      ],
+      "id": "2726"
+    },
+    {
+      "date": "2019-10-23",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「Ray」12月号",
+      "member_uids": [
+        "7"
+      ],
+      "id": "2724"
+    },
+    {
+      "date": "2019-10-23",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊少年サンデー」2019年11月6日号",
+      "member_uids": [
+        "14"
+      ],
+      "id": "2738"
+    },
+    {
+      "date": "2019-10-24",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「THE突破ファイル 日米警察2時間スペシャル」",
+      "member_uids": [
+        "5",
+        "7"
+      ],
+      "time_start": "19:00",
+      "time_end": "21:00",
+      "id": "2774"
+    },
+    {
+      "date": "2019-10-24",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「イマドキッ」",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "2597"
+    },
+    {
+      "date": "2019-10-24",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「B.L.T.」2019年12月号",
+      "member_uids": [
+        "5"
+      ],
+      "id": "2775"
+    },
+    {
+      "date": "2019-10-24",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊少年チャンピオン」2019年No.47",
+      "member_uids": [
+        "5"
+      ],
+      "id": "2739"
+    },
+    {
+      "date": "2019-10-25",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「FRIDAY」2019年11月8日号",
+      "member_uids": [],
+      "id": "2758"
+    },
+    {
+      "date": "2019-10-25",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「読売中高生新聞」",
+      "member_uids": [
+        "7"
+      ],
+      "id": "2676"
+    },
+    {
+      "date": "2019-10-26",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「CARトップ」12月号",
+      "member_uids": [
+        "7",
+        "10"
+      ],
+      "id": "2782"
+    },
+    {
+      "date": "2019-10-27",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBSチャンネル1「セルフ Documentary of 日向坂46」",
+      "member_uids": [
+        "2",
+        "9",
+        "19"
+      ],
+      "time_start": "22:30",
+      "time_end": "23:30",
+      "id": "2668"
+    },
+    {
+      "date": "2019-10-27",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「日向坂で会いましょう」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "2596"
+    },
+    {
+      "date": "2019-10-28",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "NHK-FM「ゆうがたパラダイス」",
+      "member_uids": [
+        "2",
+        "14"
+      ],
+      "time_start": "16:40",
+      "time_end": "18:00",
+      "id": "2778"
+    },
+    {
+      "date": "2019-10-28",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBS「ENT」",
+      "member_uids": [],
+      "time_start": "26:20",
+      "time_end": "26:45",
+      "id": "2741"
+    },
+    {
+      "date": "2019-10-28",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「波」2019年11月号",
+      "member_uids": [
+        "19"
+      ],
+      "id": "2802"
+    },
+    {
+      "date": "2019-10-29",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "J-WAVE「GROOVE LINE」",
+      "member_uids": [],
+      "time_start": "16:30",
+      "id": "2797"
+    },
+    {
+      "date": "2019-10-29",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン!」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "23:00",
+      "time_end": "25:00",
+      "id": "2695"
+    },
+    {
+      "date": "2019-10-29",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「道玄坂コネクション」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "25:35",
+      "id": "2744"
+    },
+    {
+      "date": "2019-10-29",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「日刊スポーツ」",
+      "member_uids": [
+        "7"
+      ],
+      "id": "2799"
+    },
+    {
+      "date": "2019-10-30",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「HaaaaaN Fomalhaut」",
+      "member_uids": [
+        "9",
+        "10"
+      ],
+      "id": "2655"
+    },
+    {
+      "date": "2019-10-30",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「テレビステーション」2019年23号",
+      "member_uids": [
+        "14"
+      ],
+      "id": "2776"
+    },
+    {
+      "date": "2019-10-30",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「月刊エンタメ」12月号",
+      "member_uids": [
+        "9",
+        "10",
+        "15",
+        "18"
+      ],
+      "id": "2742"
+    },
+    {
+      "date": "2019-10-31",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "ＮＨＫ Eテレ（教育テレビ）高校講座 「社会と情報 」",
+      "member_uids": [
+        "18"
+      ],
+      "time_start": "14:00",
+      "time_end": "14:20",
+      "id": "2633"
+    },
+    {
+      "date": "2019-10-31",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「イマドキッ」",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "2597"
+    },
+    {
+      "date": "2019-10-31",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「BUBKA」12月号",
+      "member_uids": [
+        "11",
+        "13",
+        "14"
+      ],
+      "id": "2746"
+    },
+    {
+      "date": "2019-10-31",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊少年チャンピオン」2019年No.48",
+      "member_uids": [
+        "14"
+      ],
+      "id": "2803"
+    },
+    {
+      "date": "2019-11-01",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「FRIDAY」2019年11月15日号",
+      "member_uids": [],
+      "id": "2740"
+    },
+    {
+      "date": "2019-11-01",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「Seventeen」12月号",
+      "member_uids": [
+        "12",
+        "14",
+        "21"
+      ],
+      "id": "2708"
+    },
+    {
+      "date": "2019-11-02",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBSチャンネル1「セルフ Documentary of 日向坂46」(再放送)",
+      "member_uids": [
+        "2",
+        "9",
+        "19"
+      ],
+      "time_start": "09:30",
+      "time_end": "10:30",
+      "id": "2756"
+    },
+    {
+      "date": "2019-11-02",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "NHK「シブヤノオト」",
+      "member_uids": [],
+      "time_start": "24:05",
+      "time_end": "24:34",
+      "id": "2755"
+    },
+    {
+      "date": "2019-11-02",
+      "category_key": "event",
+      "category_name": "イベント",
+      "title": "「FAI Drone Tokyo 2019 Racing & Conference〈決勝〉in TMS」",
+      "member_uids": [],
+      "id": "2766"
+    },
+    {
+      "date": "2019-11-03",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「日向坂で会いましょう」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "2596"
+    },
+    {
+      "date": "2019-11-03",
+      "category_key": "shakehands",
+      "category_name": "握手会",
+      "title": "全国握手会：京都パルスプラザ(京都)",
+      "member_uids": [],
+      "id": "2833"
+    },
+    {
+      "date": "2019-11-05",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン!」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "23:00",
+      "time_end": "25:00",
+      "id": "2695"
+    },
+    {
+      "date": "2019-11-05",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「道玄坂コネクション」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "25:35",
+      "id": "2744"
+    },
+    {
+      "date": "2019-11-05",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「日刊スポーツ」",
+      "member_uids": [
+        "7"
+      ],
+      "id": "2807"
+    },
+    {
+      "date": "2019-11-06",
+      "category_key": "media",
+      "category_name": "TV",
+      "title": "テレビ東京「家、ついて行ってイイですか？」",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "21:00",
+      "time_end": "22:00",
+      "id": "2805"
+    },
+    {
+      "date": "2019-11-06",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊少年マガジン」49号",
+      "member_uids": [
+        "14"
+      ],
+      "id": "2757"
+    },
+    {
+      "date": "2019-11-07",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「イマドキッ」",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "2597"
+    },
+    {
+      "date": "2019-11-08",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「FRIDAY」2019年11月22日号",
+      "member_uids": [],
+      "id": "2779"
+    },
+    {
+      "date": "2019-11-09",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「THE突破ファイル 名突破傑作選」",
+      "member_uids": [
+        "5",
+        "7"
+      ],
+      "time_start": "14:30",
+      "time_end": "15:30",
+      "id": "2830"
+    },
+    {
+      "date": "2019-11-09",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "フジテレビNEXT「コヤブソニック 2019 DAY2」",
+      "member_uids": [],
+      "time_start": "23:00",
+      "time_end": "24:30",
+      "id": "2829"
+    },
+    {
+      "date": "2019-11-09",
+      "category_key": "event",
+      "category_name": "イベント",
+      "title": "朝日新聞スポ－ツイベント「TOKYOユニコレ2019 ニッポン応援宣言」",
+      "member_uids": [
+        "7",
+        "8",
+        "20"
+      ],
+      "id": "2767"
+    },
+    {
+      "date": "2019-11-10",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「日向坂で会いましょう」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "2596"
+    },
+    {
+      "date": "2019-11-12",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン!」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "23:00",
+      "time_end": "25:00",
+      "id": "2695"
+    },
+    {
+      "date": "2019-11-12",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「道玄坂コネクション」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "25:35",
+      "id": "2744"
+    },
+    {
+      "date": "2019-11-12",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「ar」12月号",
+      "member_uids": [
+        "6"
+      ],
+      "id": "2792"
+    },
+    {
+      "date": "2019-11-13",
+      "category_key": "media",
+      "category_name": "TV",
+      "title": "読売テレビ「ベストヒット歌謡祭2019」",
+      "member_uids": [],
+      "time_start": "19:00",
+      "time_end": "21:00",
+      "id": "2810"
+    },
+    {
+      "date": "2019-11-13",
+      "category_key": "media",
+      "category_name": "TV",
+      "title": "テレビ東京「家、ついて行ってイイですか？～２時間スペシャル～」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "21:00",
+      "time_end": "23:00",
+      "id": "2806"
+    },
+    {
+      "date": "2019-11-13",
+      "category_key": "media",
+      "category_name": "Web",
+      "title": "Web「SCREEN ONLINE」",
+      "member_uids": [
+        "14"
+      ],
+      "id": "2862"
+    },
+    {
+      "date": "2019-11-14",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "ＮＨＫ Eテレ（教育テレビ）高校講座 「社会と情報 」",
+      "member_uids": [
+        "18"
+      ],
+      "time_start": "14:00",
+      "time_end": "14:20",
+      "id": "2634"
+    },
+    {
+      "date": "2019-11-14",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「THE突破ファイル 突破交番＆自衛隊 絶体絶命2時間SP」",
+      "member_uids": [
+        "8",
+        "12",
+        "16"
+      ],
+      "time_start": "19:00",
+      "id": "2812"
+    },
+    {
+      "date": "2019-11-14",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「イマドキッ」",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "2597"
+    },
+    {
+      "date": "2019-11-15",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「FRIDAY」2019年11月29日号",
+      "member_uids": [],
+      "id": "2780"
+    },
+    {
+      "date": "2019-11-15",
+      "category_key": "media",
+      "category_name": "映画",
+      "title": "映画「恐怖人形」",
+      "member_uids": [
+        "14"
+      ],
+      "id": "2764"
+    },
+    {
+      "date": "2019-11-17",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「ポケットモンスター」第1話 ポケモン×スカイツリーレイド生中継SP",
+      "member_uids": [
+        "5",
+        "12",
+        "15"
+      ],
+      "time_start": "17:30",
+      "time_end": "18:30",
+      "id": "2854"
+    },
+    {
+      "date": "2019-11-17",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「日向坂で会いましょう」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "2596"
+    },
+    {
+      "date": "2019-11-18",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「世界まる見え！テレビ特捜部」",
+      "member_uids": [
+        "20"
+      ],
+      "time_start": "20:00",
+      "time_end": "21:00",
+      "id": "2855"
+    },
+    {
+      "date": "2019-11-18",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "MBS「+music」",
+      "member_uids": [],
+      "time_start": "24:59",
+      "id": "2760"
+    },
+    {
+      "date": "2019-11-19",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン!」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "23:00",
+      "time_end": "25:00",
+      "id": "2695"
+    },
+    {
+      "date": "2019-11-19",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「道玄坂コネクション」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "25:35",
+      "id": "2744"
+    },
+    {
+      "date": "2019-11-20",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「blt graph. 」vol.49",
+      "member_uids": [
+        "11"
+      ],
+      "id": "2759"
+    },
+    {
+      "date": "2019-11-20",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「non-no」1月号",
+      "member_uids": [
+        "8",
+        "12",
+        "13"
+      ],
+      "id": "2791"
+    },
+    {
+      "date": "2019-11-21",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「イマドキッ」",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "2597"
+    },
+    {
+      "date": "2019-11-21",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「Platinum FLASH」Vol.11",
+      "member_uids": [
+        "6",
+        "16"
+      ],
+      "id": "2761"
+    },
+    {
+      "date": "2019-11-22",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「B.L.T.」2020年1月号",
+      "member_uids": [
+        "11"
+      ],
+      "id": "2867"
+    },
+    {
+      "date": "2019-11-22",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「CanCam」1月号",
+      "member_uids": [
+        "5"
+      ],
+      "id": "2795"
+    },
+    {
+      "date": "2019-11-22",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「FRIDAY」2019年12月6日号",
+      "member_uids": [],
+      "id": "2781"
+    },
+    {
+      "date": "2019-11-22",
+      "category_key": "release",
+      "category_name": "リリース",
+      "title": "「HINABINGO!」Blu-ray&DVD BOX",
+      "member_uids": [
+        "2",
+        "5",
+        "6",
+        "8",
+        "12",
+        "13",
+        "15",
+        "16",
+        "20"
+      ],
+      "id": "2674"
+    },
+    {
+      "date": "2019-11-22",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「JJ」1月号",
+      "member_uids": [
+        "10"
+      ],
+      "id": "2794"
+    },
+    {
+      "date": "2019-11-22",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「Ray」1月号",
+      "member_uids": [
+        "7"
+      ],
+      "id": "2793"
+    },
+    {
+      "date": "2019-11-22",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「アップトゥボーイ 」Vol.285",
+      "member_uids": [
+        "10"
+      ],
+      "id": "2804"
+    },
+    {
+      "date": "2019-11-22",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「読売中高生新聞」",
+      "member_uids": [
+        "7"
+      ],
+      "id": "2676"
+    },
+    {
+      "date": "2019-11-23",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBSチャンネル1「日向坂46の好きになっちゃっていいの？ PLAZA 東京店編」",
+      "member_uids": [
+        "7",
+        "11",
+        "12"
+      ],
+      "time_start": "17:30",
+      "time_end": "18:00",
+      "id": "2777"
+    },
+    {
+      "date": "2019-11-23",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "フジテレビNEXT「イナズマロック フェス 2019」",
+      "member_uids": [],
+      "time_start": "21:00",
+      "time_end": "24:00",
+      "id": "2762"
+    },
+    {
+      "date": "2019-11-24",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBSチャンネル1「セルフ Documentary of 日向坂46」",
+      "member_uids": [
+        "12",
+        "14",
+        "21"
+      ],
+      "time_start": "22:30",
+      "time_end": "23:30",
+      "id": "2669"
+    },
+    {
+      "date": "2019-11-24",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「日向坂で会いましょう」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "2596"
+    },
+    {
+      "date": "2019-11-24",
+      "category_key": "shakehands",
+      "category_name": "握手会",
+      "title": "個別握手会：パシフィコ横浜(神奈川)",
+      "member_uids": [],
+      "id": "2836"
+    },
+    {
+      "date": "2019-11-26",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン!」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "23:00",
+      "time_end": "25:00",
+      "id": "2695"
+    },
+    {
+      "date": "2019-11-26",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「道玄坂コネクション」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "25:35",
+      "id": "2744"
+    },
+    {
+      "date": "2019-11-26",
+      "category_key": "media",
+      "category_name": "TV",
+      "title": "テレビ東京「吉本坂46が売れるまでの全記録 シーズン2」",
+      "member_uids": [
+        "12"
+      ],
+      "time_start": "26:05",
+      "time_end": "26:35",
+      "id": "2881"
+    },
+    {
+      "date": "2019-11-27",
+      "category_key": "media",
+      "category_name": "TV",
+      "title": "日本テレビ「ベストアーティスト2019」",
+      "member_uids": [],
+      "time_start": "19:00",
+      "time_end": "22:54",
+      "id": "2882"
+    },
+    {
+      "date": "2019-11-28",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "ＮＨＫ Eテレ（教育テレビ）高校講座 「社会と情報 」",
+      "member_uids": [
+        "18"
+      ],
+      "time_start": "14:00",
+      "time_end": "14:20",
+      "id": "2635"
+    },
+    {
+      "date": "2019-11-28",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「イマドキッ」",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "2597"
+    },
+    {
+      "date": "2019-11-29",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「FRIDAY」2019年12月13日号",
+      "member_uids": [],
+      "id": "2863"
+    },
+    {
+      "date": "2019-11-30",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBSチャンネル1「セルフ Documentary of 日向坂46」(再放送)",
+      "member_uids": [
+        "12",
+        "14",
+        "21"
+      ],
+      "time_start": "09:30",
+      "time_end": "10:30",
+      "id": "2876"
+    },
+    {
+      "date": "2019-11-30",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「BIG ONE GIRLS」1月号",
+      "member_uids": [
+        "14"
+      ],
+      "id": "2831"
+    },
+    {
+      "date": "2019-11-30",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「Seventeen」1月号",
+      "member_uids": [
+        "14"
+      ],
+      "id": "2832"
+    },
+    {
+      "date": "2019-11-30",
+      "category_key": "event",
+      "category_name": "LIVE",
+      "title": "日向坂46 Xmas SPECIAL LIVE 2019 at UNIVERSAL STUDIOS JAPAN",
+      "member_uids": [],
+      "id": "2821"
+    },
+    {
+      "date": "2019-12-01",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「日向坂で会いましょう」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "2596"
+    },
+    {
+      "date": "2019-12-01",
+      "category_key": "event",
+      "category_name": "LIVE",
+      "title": "日向坂46 Xmas SPECIAL LIVE 2019 at UNIVERSAL STUDIOS JAPAN",
+      "member_uids": [],
+      "id": "2821"
+    },
+    {
+      "date": "2019-12-02",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「THE突破ファイル 突破交番名作選」",
+      "member_uids": [
+        "8",
+        "16"
+      ],
+      "time_start": "24:59",
+      "time_end": "25:29",
+      "id": "2924"
+    },
+    {
+      "date": "2019-12-03",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン!」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "23:00",
+      "time_end": "25:00",
+      "id": "2695"
+    },
+    {
+      "date": "2019-12-03",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「道玄坂コネクション」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "25:35",
+      "id": "2744"
+    },
+    {
+      "date": "2019-12-03",
+      "category_key": "media",
+      "category_name": "TV",
+      "title": "テレビ東京「吉本坂46が売れるまでの全記録 シーズン2」",
+      "member_uids": [
+        "12"
+      ],
+      "time_start": "26:05",
+      "time_end": "26:35",
+      "id": "2883"
+    },
+    {
+      "date": "2019-12-04",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「日経エンタテインメント! 」2020年1月号",
+      "member_uids": [
+        "5",
+        "6",
+        "14"
+      ],
+      "id": "2860"
+    },
+    {
+      "date": "2019-12-05",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「イマドキッ」",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "2597"
+    },
+    {
+      "date": "2019-12-06",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「FRIDAY」",
+      "member_uids": [],
+      "id": "2890"
+    },
+    {
+      "date": "2019-12-08",
+      "category_key": "media",
+      "category_name": "TV",
+      "title": "日本テレビ「行列のできる法律相談所」",
+      "member_uids": [
+        "14"
+      ],
+      "time_start": "21:00",
+      "time_end": "21:54",
+      "id": "2885"
+    },
+    {
+      "date": "2019-12-08",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「日向坂で会いましょう」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "2596"
+    },
+    {
+      "date": "2019-12-10",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン!」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "23:00",
+      "time_end": "25:00",
+      "id": "2695"
+    },
+    {
+      "date": "2019-12-10",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「道玄坂コネクション」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "25:35",
+      "id": "2744"
+    },
+    {
+      "date": "2019-12-10",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「日刊スポーツ」",
+      "member_uids": [
+        "12"
+      ],
+      "id": "2925"
+    },
+    {
+      "date": "2019-12-11",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "フジテレビ「FNS歌謡祭 第2夜」",
+      "member_uids": [],
+      "time_start": "19:00",
+      "id": "2887"
+    },
+    {
+      "date": "2019-12-11",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「テレビステーション」年末年始特大号",
+      "member_uids": [
+        "5",
+        "6",
+        "7"
+      ],
+      "id": "2945"
+    },
+    {
+      "date": "2019-12-12",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "ＮＨＫ Eテレ（教育テレビ）高校講座 「社会と情報 」",
+      "member_uids": [
+        "18"
+      ],
+      "time_start": "14:00",
+      "time_end": "14:20",
+      "id": "2636"
+    },
+    {
+      "date": "2019-12-12",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「イマドキッ」",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "2597"
+    },
+    {
+      "date": "2019-12-12",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「ar」1月号",
+      "member_uids": [
+        "6"
+      ],
+      "id": "2868"
+    },
+    {
+      "date": "2019-12-13",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「FRIDAY」2019年12月27日号",
+      "member_uids": [],
+      "id": "2891"
+    },
+    {
+      "date": "2019-12-14",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "NHK「シブヤノオト」",
+      "member_uids": [],
+      "time_start": "24:05",
+      "id": "2922"
+    },
+    {
+      "date": "2019-12-15",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「日向坂で会いましょう」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "2596"
+    },
+    {
+      "date": "2019-12-15",
+      "category_key": "shakehands",
+      "category_name": "握手会",
+      "title": "全国握手会：Aichi Sky Expo(愛知)",
+      "member_uids": [],
+      "id": "2834"
+    },
+    {
+      "date": "2019-12-16",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「しくじり先生 俺みたいになるな!!」",
+      "member_uids": [
+        "12"
+      ],
+      "time_start": "24:15",
+      "time_end": "24:45",
+      "id": "2916"
+    },
+    {
+      "date": "2019-12-16",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「月刊ヤングマガジン」2020年 No.1",
+      "member_uids": [
+        "5",
+        "6",
+        "8",
+        "12",
+        "14",
+        "15",
+        "16",
+        "18",
+        "20",
+        "21"
+      ],
+      "id": "2888"
+    },
+    {
+      "date": "2019-12-17",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン!」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "23:00",
+      "time_end": "25:00",
+      "id": "2695"
+    },
+    {
+      "date": "2019-12-17",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「道玄坂コネクション」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "25:35",
+      "id": "2744"
+    },
+    {
+      "date": "2019-12-17",
+      "category_key": "event",
+      "category_name": "LIVE",
+      "title": "日向坂46「ひなくり2019 ~17人のサンタクロースと空のクリスマス~」",
+      "member_uids": [],
+      "id": "2772"
+    },
+    {
+      "date": "2019-12-18",
+      "category_key": "event",
+      "category_name": "LIVE",
+      "title": "日向坂46「ひなくり2019 ~17人のサンタクロースと空のクリスマス~」",
+      "member_uids": [],
+      "id": "2773"
+    },
+    {
+      "date": "2019-12-19",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「イマドキッ」",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "2597"
+    },
+    {
+      "date": "2019-12-20",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「FRIDAY」2020年1月3日号",
+      "member_uids": [],
+      "id": "2892"
+    },
+    {
+      "date": "2019-12-20",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「non-no」2月号",
+      "member_uids": [
+        "8"
+      ],
+      "id": "2889"
+    },
+    {
+      "date": "2019-12-22",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「日向坂で会いましょう」",
+      "member_uids": [],
+      "time_start": "25:05",
+      "id": "2596"
+    },
+    {
+      "date": "2019-12-23",
+      "category_key": "media",
+      "category_name": "TV",
+      "title": "日本テレビ「人生が変わる1分間の深イイ話」",
+      "member_uids": [],
+      "time_start": "21:00",
+      "time_end": "22:54",
+      "id": "2896"
+    },
+    {
+      "date": "2019-12-23",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「CanCam」2月号",
+      "member_uids": [
+        "5"
+      ],
+      "id": "2902"
+    },
+    {
+      "date": "2019-12-23",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「JJ」2月号",
+      "member_uids": [
+        "10"
+      ],
+      "id": "2901"
+    },
+    {
+      "date": "2019-12-23",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「Ray」2月号",
+      "member_uids": [
+        "7"
+      ],
+      "id": "2903"
+    },
+    {
+      "date": "2019-12-24",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "NHK Eテレ「Eうた♪ドラマ『歌のおじさん Eたん』」",
+      "member_uids": [],
+      "time_start": "18:54",
+      "time_end": "19:40",
+      "id": "2960"
+    },
+    {
+      "date": "2019-12-24",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "NHK Eテレ「沼にハマってきいてみた」",
+      "member_uids": [
+        "5",
+        "7"
+      ],
+      "time_start": "18:55",
+      "time_end": "19:25",
+      "id": "2895"
+    },
+    {
+      "date": "2019-12-24",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「レコメン!」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "23:00",
+      "time_end": "25:00",
+      "id": "2695"
+    },
+    {
+      "date": "2019-12-24",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「道玄坂コネクション」",
+      "member_uids": [
+        "5"
+      ],
+      "time_start": "25:35",
+      "id": "2744"
+    },
+    {
+      "date": "2019-12-25",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「日経エンタテインメント！日向坂46 Special」",
+      "member_uids": [],
+      "id": "2956"
+    },
+    {
+      "date": "2019-12-26",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「イマドキッ」",
+      "member_uids": [
+        "6"
+      ],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "2597"
+    },
+    {
+      "date": "2019-12-26",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「20±SWEET 2020JANUARY」",
+      "member_uids": [
+        "8",
+        "18",
+        "20"
+      ],
+      "id": "2947"
+    },
+    {
+      "date": "2019-12-26",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「FLASHスペシャル グラビアBEST 2020年新年号」",
+      "member_uids": [
+        "5",
+        "6",
+        "14"
+      ],
+      "id": "2918"
+    },
+    {
+      "date": "2019-12-27",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「MUSIC STATION ウルトラSUPERLIVE2019」",
+      "member_uids": [],
+      "time_start": "12:00",
+      "time_end": "23:10",
+      "id": "2904"
+    },
+    {
+      "date": "2019-12-27",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「FRIDAY」2020年1月10日・17日号",
+      "member_uids": [],
+      "id": "2893"
+    },
+    {
+      "date": "2019-12-27",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「読売中高生新聞」",
+      "member_uids": [
+        "7"
+      ],
+      "id": "2676"
+    },
+    {
+      "date": "2019-12-28",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "NHKラジオ第1「ゆうパラプレゼンツ 日向坂46～終わらないストーリー～」",
+      "member_uids": [],
+      "time_start": "17:05",
+      "id": "2944"
+    },
+    {
+      "date": "2019-12-28",
+      "category_key": "media",
+      "category_name": "TV",
+      "title": "テレビ東京「MelodiX! Plemium 年末スペシャル」",
+      "member_uids": [],
+      "time_start": "23:25",
+      "time_end": "24:55",
+      "id": "2951"
+    },
+    {
+      "date": "2019-12-28",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「Seventeen」2月号",
+      "member_uids": [
+        "14"
+      ],
+      "id": "2923"
+    },
+    {
+      "date": "2019-12-29",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBSチャンネル1「日向坂46の好きになっちゃっていいの？ PLAZA 東京店編」",
+      "member_uids": [
+        "7",
+        "11",
+        "12"
+      ],
+      "time_start": "19:00",
+      "time_end": "19:30",
+      "id": "2884"
+    },
+    {
+      "date": "2019-12-29",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBSチャンネル1「セルフ Documentary of 日向坂46」(再放送)",
+      "member_uids": [
+        "7",
+        "10",
+        "11"
+      ],
+      "time_start": "19:30",
+      "time_end": "20:30",
+      "id": "2877"
+    },
+    {
+      "date": "2019-12-29",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBSチャンネル1「セルフ Documentary of 日向坂46」(再放送)",
+      "member_uids": [
+        "2",
+        "9",
+        "19"
+      ],
+      "time_start": "20:30",
+      "time_end": "21:30",
+      "id": "2878"
+    },
+    {
+      "date": "2019-12-29",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBSチャンネル1「セルフ Documentary of 日向坂46」(再放送)",
+      "member_uids": [
+        "12",
+        "14",
+        "21"
+      ],
+      "time_start": "21:30",
+      "time_end": "22:30",
+      "id": "2879"
+    },
+    {
+      "date": "2019-12-29",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBSチャンネル1「セルフ Documentary of 日向坂46」",
+      "member_uids": [],
+      "time_start": "22:30",
+      "time_end": "23:30",
+      "id": "2880"
+    },
+    {
+      "date": "2019-12-30",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「第61回 輝く！日本レコード大賞」",
+      "member_uids": [],
+      "time_start": "17:30",
+      "id": "2981"
+    },
+    {
+      "date": "2019-12-30",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "NHK総合「坂道テレビ～乃木と欅と日向～」",
+      "member_uids": [],
+      "time_start": "22:30",
+      "id": "2950"
+    },
+    {
+      "date": "2019-12-31",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "NHK「第70回NHK紅白歌合戦」",
+      "member_uids": [],
+      "time_start": "19:15",
+      "time_end": "23:45",
+      "id": "2864"
+    },
+    {
+      "date": "2019-12-31",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「CDTVスぺシャル！年越しプレミアライブ2019⇒2020」",
+      "member_uids": [],
+      "time_start": "23:55",
+      "id": "2969"
+    }
+  ]
+}

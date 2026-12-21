@@ -1,0 +1,8284 @@
+{
+  "count": 855,
+  "events": [
+    {
+      "date": "2014-01-01",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "12:00～16:30 テレビ朝日系「志村&所の戦うお正月2014」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "28327"
+    },
+    {
+      "date": "2014-01-01",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "朝日新聞　別刷り「第６部」",
+      "member_uids": [],
+      "id": "28298"
+    },
+    {
+      "date": "2014-01-03",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "松尾 美佑",
+      "member_uids": [
+        "55386"
+      ],
+      "id": "100071"
+    },
+    {
+      "date": "2014-01-04",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "21:00～23:55 フジテレビ系「土曜プレミアム・芸能界特技王決定戦　TEPPEN　2014」生田絵梨花",
+      "member_uids": [
+        "253"
+      ],
+      "id": "28299"
+    },
+    {
+      "date": "2014-01-05",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28301"
+    },
+    {
+      "date": "2014-01-05",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28302"
+    },
+    {
+      "date": "2014-01-05",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "7thｼﾝｸﾞﾙ『ﾊﾞﾚｯﾀ』個握＠ﾎﾟｰﾄﾒｯｾ名古屋",
+      "member_uids": [],
+      "id": "28300"
+    },
+    {
+      "date": "2014-01-06",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "日本テレビ系「うたうで!おどるで!THEカヴァ★コラTV」",
+      "member_uids": [],
+      "time_start": "19:00",
+      "time_end": "20:54",
+      "id": "28303"
+    },
+    {
+      "date": "2014-01-06",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "28304"
+    },
+    {
+      "date": "2014-01-06",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "梅澤 美波",
+      "member_uids": [
+        "36751"
+      ],
+      "id": "100047"
+    },
+    {
+      "date": "2014-01-10",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "24:15～24:20 テレビ朝日系「スマホPOLICE」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "28305"
+    },
+    {
+      "date": "2014-01-12",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28307"
+    },
+    {
+      "date": "2014-01-12",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28308"
+    },
+    {
+      "date": "2014-01-12",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "23:15～ フジテレビ系「新堂本兄弟」",
+      "member_uids": [],
+      "id": "28306"
+    },
+    {
+      "date": "2014-01-12",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "田村 真佑",
+      "member_uids": [
+        "48015"
+      ],
+      "id": "100064"
+    },
+    {
+      "date": "2014-01-13",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "28309"
+    },
+    {
+      "date": "2014-01-19",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28311"
+    },
+    {
+      "date": "2014-01-19",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28312"
+    },
+    {
+      "date": "2014-01-19",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "7thｼﾝｸﾞﾙ『ﾊﾞﾚｯﾀ』個別握手会＠幕張ﾒｯｾ",
+      "member_uids": [],
+      "id": "28310"
+    },
+    {
+      "date": "2014-01-19",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "黒見 明香",
+      "member_uids": [
+        "55383"
+      ],
+      "id": "100068"
+    },
+    {
+      "date": "2014-01-20",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "28314"
+    },
+    {
+      "date": "2014-01-20",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "24:30～25:00 WOWOWライブ「週刊NBAアクション」橋本奈々未",
+      "member_uids": [],
+      "id": "28313"
+    },
+    {
+      "date": "2014-01-22",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "20:00～ ニコニコ生放送「生のアイドルが好き」松村沙友理、中田花奈",
+      "member_uids": [
+        "270",
+        "280"
+      ],
+      "id": "28315"
+    },
+    {
+      "date": "2014-01-22",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "新内 眞衣",
+      "member_uids": [
+        "17068"
+      ],
+      "id": "100033"
+    },
+    {
+      "date": "2014-01-22",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "生田 絵梨花",
+      "member_uids": [
+        "253"
+      ],
+      "id": "100000"
+    },
+    {
+      "date": "2014-01-26",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28316"
+    },
+    {
+      "date": "2014-01-26",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28317"
+    },
+    {
+      "date": "2014-01-27",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "WOWOWライブ「週刊NBAアクション」橋本奈々未",
+      "member_uids": [],
+      "time_start": "25:30",
+      "time_end": "26:00",
+      "id": "28318"
+    },
+    {
+      "date": "2014-01-27",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "28319"
+    },
+    {
+      "date": "2014-01-29",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "25:00～25:30 TOKYO FM「AKIBA NOISE」井上小百合、斉藤優里",
+      "member_uids": [
+        "258",
+        "266"
+      ],
+      "id": "28320"
+    },
+    {
+      "date": "2014-01-31",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "樋口 日奈",
+      "member_uids": [
+        "277"
+      ],
+      "id": "100022"
+    },
+    {
+      "date": "2014-02-01",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "28246"
+    },
+    {
+      "date": "2014-02-02",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28247"
+    },
+    {
+      "date": "2014-02-02",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28248"
+    },
+    {
+      "date": "2014-02-02",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "岩本 蓮加",
+      "member_uids": [
+        "36750"
+      ],
+      "id": "100046"
+    },
+    {
+      "date": "2014-02-03",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "28249"
+    },
+    {
+      "date": "2014-02-03",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "弓木 奈於",
+      "member_uids": [
+        "55387"
+      ],
+      "id": "100072"
+    },
+    {
+      "date": "2014-02-06",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「Top Yell」生駒里奈、衛藤美彩、若月佑美",
+      "member_uids": [
+        "254",
+        "260",
+        "283"
+      ],
+      "id": "28252"
+    },
+    {
+      "date": "2014-02-06",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「ダ・ヴィンチ」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "28251"
+    },
+    {
+      "date": "2014-02-06",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "26:08～26:28 日本テレビ「それゆけ!ゲームパンサー!」生駒里奈、松村沙友理",
+      "member_uids": [
+        "254",
+        "280"
+      ],
+      "id": "28250"
+    },
+    {
+      "date": "2014-02-06",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "星野 みなみ",
+      "member_uids": [
+        "279"
+      ],
+      "id": "100024"
+    },
+    {
+      "date": "2014-02-07",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「ヤングガンガン」桜井玲香",
+      "member_uids": [
+        "267"
+      ],
+      "id": "28253"
+    },
+    {
+      "date": "2014-02-07",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:29～25:44 MBS（毎日放送）「弁当少女」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "28255"
+    },
+    {
+      "date": "2014-02-07",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:58～26:28 日本テレビ系「NOGIBINGO!2」",
+      "member_uids": [],
+      "id": "28254"
+    },
+    {
+      "date": "2014-02-08",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「BOMB」生駒里奈、桜井玲香",
+      "member_uids": [
+        "254",
+        "267"
+      ],
+      "id": "28256"
+    },
+    {
+      "date": "2014-02-08",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「HR」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "28257"
+    },
+    {
+      "date": "2014-02-08",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28258"
+    },
+    {
+      "date": "2014-02-08",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "高山 一実",
+      "member_uids": [
+        "269"
+      ],
+      "id": "100015"
+    },
+    {
+      "date": "2014-02-09",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28259"
+    },
+    {
+      "date": "2014-02-09",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28260"
+    },
+    {
+      "date": "2014-02-10",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "28262"
+    },
+    {
+      "date": "2014-02-11",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "7thｼﾝｸﾞﾙ『ﾊﾞﾚｯﾀ』個別握手会＠幕張ﾒｯｾ",
+      "member_uids": [],
+      "id": "28263"
+    },
+    {
+      "date": "2014-02-13",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "19:00～ 仮想ライブ空間「Showroom」研究生(2期生)",
+      "member_uids": [],
+      "id": "28264"
+    },
+    {
+      "date": "2014-02-14",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "21:00～22:54 日本テレビ系 「仮面ティーチャー」白石麻衣、永島聖羅",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28265"
+    },
+    {
+      "date": "2014-02-14",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:29～25:44 MBS（毎日放送）「弁当少女」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "28267"
+    },
+    {
+      "date": "2014-02-14",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:58～26:28 日本テレビ系「NOGIBINGO!2」",
+      "member_uids": [],
+      "id": "28266"
+    },
+    {
+      "date": "2014-02-15",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「EX大衆」桜井玲香",
+      "member_uids": [
+        "267"
+      ],
+      "id": "28268"
+    },
+    {
+      "date": "2014-02-15",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「KERA」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "28269"
+    },
+    {
+      "date": "2014-02-15",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28271"
+    },
+    {
+      "date": "2014-02-15",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "28270"
+    },
+    {
+      "date": "2014-02-16",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28272"
+    },
+    {
+      "date": "2014-02-16",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28273"
+    },
+    {
+      "date": "2014-02-17",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "28275"
+    },
+    {
+      "date": "2014-02-17",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "21:00～21:54 フジテレビ系月９ドラマ「失恋ショコラティエ」若月佑美",
+      "member_uids": [
+        "283"
+      ],
+      "id": "28274"
+    },
+    {
+      "date": "2014-02-19",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「mina」[連載] 伊藤寧々、桜井玲香、西野七瀬、橋本奈々未、若月佑美",
+      "member_uids": [
+        "267",
+        "273",
+        "283"
+      ],
+      "id": "28277"
+    },
+    {
+      "date": "2014-02-19",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "19:56～20:54 日本テレビ系「1億人の大質問!?笑ってコラえて!」生駒里奈、白石麻衣",
+      "member_uids": [
+        "254",
+        "268"
+      ],
+      "id": "28276"
+    },
+    {
+      "date": "2014-02-21",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「AKB新聞」",
+      "member_uids": [],
+      "id": "28278"
+    },
+    {
+      "date": "2014-02-21",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:29～25:44 MBS（毎日放送）「弁当少女」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "28280"
+    },
+    {
+      "date": "2014-02-21",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:58～26:28 日本テレビ系「NOGIBINGO!2」",
+      "member_uids": [],
+      "id": "28279"
+    },
+    {
+      "date": "2014-02-22",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "24:58～25:28 読売テレビ系「ガリゲル」永島聖羅、能條愛未",
+      "member_uids": [
+        "274"
+      ],
+      "id": "28282"
+    },
+    {
+      "date": "2014-02-22",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28283"
+    },
+    {
+      "date": "2014-02-22",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "2ND YEAR BIRTHDAY LIVE@横浜ｱﾘｰﾅ",
+      "member_uids": [],
+      "id": "28281"
+    },
+    {
+      "date": "2014-02-23",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28285"
+    },
+    {
+      "date": "2014-02-23",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「Ray」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28284"
+    },
+    {
+      "date": "2014-02-23",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28286"
+    },
+    {
+      "date": "2014-02-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「アップトゥボーイ」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "28287"
+    },
+    {
+      "date": "2014-02-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「月刊Ｂ.Ｌ.Ｔ.」[連載]",
+      "member_uids": [],
+      "id": "28288"
+    },
+    {
+      "date": "2014-02-24",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」伊藤かりん、矢田里沙子",
+      "member_uids": [
+        "17375"
+      ],
+      "id": "28289"
+    },
+    {
+      "date": "2014-02-25",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「月刊シティ情報おおいた」[連載]",
+      "member_uids": [],
+      "id": "28291"
+    },
+    {
+      "date": "2014-02-25",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "20:00～ 「生のアイドルが好き」松村沙友理、中田花奈",
+      "member_uids": [
+        "270",
+        "280"
+      ],
+      "id": "28290"
+    },
+    {
+      "date": "2014-02-26",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "19:00～ 仮想ライブ空間「Showroom」研究生(2期生)",
+      "member_uids": [],
+      "id": "28292"
+    },
+    {
+      "date": "2014-02-28",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「ブブカ」",
+      "member_uids": [],
+      "id": "28294"
+    },
+    {
+      "date": "2014-02-28",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「月刊エンタメ」",
+      "member_uids": [],
+      "id": "28293"
+    },
+    {
+      "date": "2014-02-28",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:29～25:44 MBS（毎日放送）「弁当少女」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "28296"
+    },
+    {
+      "date": "2014-02-28",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:58～26:28 日本テレビ系「NOGIBINGO!2」",
+      "member_uids": [],
+      "id": "28295"
+    },
+    {
+      "date": "2014-03-01",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "23:30～24:00 NHKBSプレミアム「乃木坂46SHOW!」",
+      "member_uids": [],
+      "id": "28222"
+    },
+    {
+      "date": "2014-03-01",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "24:58～25:28 読売テレビ系「ガリゲル」永島聖羅、能條愛未",
+      "member_uids": [
+        "274"
+      ],
+      "id": "28223"
+    },
+    {
+      "date": "2014-03-02",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28225"
+    },
+    {
+      "date": "2014-03-02",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "7thｼﾝｸﾞﾙ『ﾊﾞﾚｯﾀ』個別握手会＠ﾊﾟﾌｨｼｺ横浜",
+      "member_uids": [],
+      "id": "28224"
+    },
+    {
+      "date": "2014-03-03",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "柴田 柚菜",
+      "member_uids": [
+        "48013"
+      ],
+      "id": "100062"
+    },
+    {
+      "date": "2014-03-05",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "19:00～ 仮想ライブ空間「Showroom」研究生(2期生)",
+      "member_uids": [],
+      "id": "28227"
+    },
+    {
+      "date": "2014-03-05",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "21:00～21:54 TBS系「内村とザワつく夜」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "28226"
+    },
+    {
+      "date": "2014-03-05",
+      "category_key": "photo_book",
+      "category_name": "写真集",
+      "title": "写真集「季刊 乃木坂vol.1早春」発売",
+      "member_uids": [],
+      "id": "28228"
+    },
+    {
+      "date": "2014-03-05",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "鈴木 絢音",
+      "member_uids": [
+        "17378"
+      ],
+      "id": "100037"
+    },
+    {
+      "date": "2014-03-07",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "24:10～ NHK「双方向クイズ　天下統一」斉藤優里、松村沙友理",
+      "member_uids": [
+        "266",
+        "280"
+      ],
+      "id": "28229"
+    },
+    {
+      "date": "2014-03-09",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28230"
+    },
+    {
+      "date": "2014-03-14",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "5:50～8:00 日本テレビ系「ＺＩＰ！」内のコーナー『チューモク』生駒里奈、白石麻衣、西野七瀬",
+      "member_uids": [
+        "254",
+        "268",
+        "273"
+      ],
+      "id": "28231"
+    },
+    {
+      "date": "2014-03-16",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28232"
+    },
+    {
+      "date": "2014-03-18",
+      "category_key": "release",
+      "category_name": "CD/音楽配信/映像商品",
+      "title": "ムック本「乃木坂と、まなぶ」発売",
+      "member_uids": [],
+      "id": "28233"
+    },
+    {
+      "date": "2014-03-22",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "19:30～20:00 NHK「伝えてピカッチ」衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "28235"
+    },
+    {
+      "date": "2014-03-22",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～ フジテレビ「うまズキッ！」（歌披露あり）白石麻衣、橋本奈々未、松村沙友理",
+      "member_uids": [
+        "268",
+        "280"
+      ],
+      "id": "28234"
+    },
+    {
+      "date": "2014-03-23",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28236"
+    },
+    {
+      "date": "2014-03-23",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "佐藤 楓",
+      "member_uids": [
+        "36755"
+      ],
+      "id": "100051"
+    },
+    {
+      "date": "2014-03-26",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "日本テレビ主催「ZIP! 春フェス2014」",
+      "member_uids": [],
+      "id": "28237"
+    },
+    {
+      "date": "2014-03-28",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "19:00～ アメスタ（WEB）「気づいたら片想い」リリース記念特別番組 桜井玲香、西野七瀬、若月佑美",
+      "member_uids": [
+        "267",
+        "273",
+        "283"
+      ],
+      "id": "28239"
+    },
+    {
+      "date": "2014-03-28",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "NTV「春のPON!祭り」",
+      "member_uids": [],
+      "id": "28238"
+    },
+    {
+      "date": "2014-03-29",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "19：00～ ニコ生「33色のラブストーリー」西野七瀬、堀未央奈、高山一実、秋元真夏、深川麻衣、桜井玲香",
+      "member_uids": [
+        "7639",
+        "14470",
+        "267",
+        "269",
+        "273"
+      ],
+      "id": "28241"
+    },
+    {
+      "date": "2014-03-29",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "21:05～24:00 NHKラジオ『シゲゴリのwktkラヂオ学園』松村沙友理",
+      "member_uids": [
+        "280"
+      ],
+      "id": "28240"
+    },
+    {
+      "date": "2014-03-30",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28242"
+    },
+    {
+      "date": "2014-03-31",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "22:20～ NACK5「The Nutty Radio Show おに魂」斉藤優里、衛藤美彩、若月佑美",
+      "member_uids": [
+        "260",
+        "266",
+        "283"
+      ],
+      "id": "28243"
+    },
+    {
+      "date": "2014-04-01",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「mini」桜井玲香、高山一実、西野七瀬、深川麻衣",
+      "member_uids": [
+        "267",
+        "269",
+        "273"
+      ],
+      "id": "28086"
+    },
+    {
+      "date": "2014-04-01",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「週刊SPA!」表紙：生駒里奈、白石麻衣、西野七瀬、橋本奈々未、堀未央奈",
+      "member_uids": [
+        "14470",
+        "254",
+        "268",
+        "273"
+      ],
+      "id": "28085"
+    },
+    {
+      "date": "2014-04-01",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "15:20～15:50 CBCテレビ「ゴゴスマ～Go Go Smile～」高山一実、深川麻衣、堀未央奈",
+      "member_uids": [
+        "14470",
+        "269"
+      ],
+      "id": "28087"
+    },
+    {
+      "date": "2014-04-01",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "17:00～ FM OSAKA「乃木坂46公開収録 in あべのキューズモール」白石麻衣、西野七瀬、川村真洋",
+      "member_uids": [
+        "263",
+        "268",
+        "273"
+      ],
+      "id": "28090"
+    },
+    {
+      "date": "2014-04-01",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "19:00～19:50 FM愛知「A-live！」高山一実、深川麻衣、堀未央奈",
+      "member_uids": [
+        "14470",
+        "269"
+      ],
+      "id": "28088"
+    },
+    {
+      "date": "2014-04-01",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "23:59～24:54 日本テレビ系「JKP～美女12人生存競争～」高山一実",
+      "member_uids": [
+        "269"
+      ],
+      "id": "28091"
+    },
+    {
+      "date": "2014-04-01",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "二期生ミニトークショー＆ミニ握手会",
+      "member_uids": [],
+      "id": "28092"
+    },
+    {
+      "date": "2014-04-02",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「anan」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28094"
+    },
+    {
+      "date": "2014-04-02",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「Gザテレビジョン」松村沙友理",
+      "member_uids": [
+        "280"
+      ],
+      "id": "28095"
+    },
+    {
+      "date": "2014-04-02",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「ザテレビジョンZOOM!!」生駒里奈、川村真洋、深川麻衣、堀未央奈",
+      "member_uids": [
+        "14470",
+        "254",
+        "263"
+      ],
+      "id": "28098"
+    },
+    {
+      "date": "2014-04-02",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「別冊カドカワ　総力特集　広島東洋カープ 2014」和田まあや",
+      "member_uids": [
+        "284"
+      ],
+      "id": "28096"
+    },
+    {
+      "date": "2014-04-02",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「週刊TVガイド」生駒里奈、川村真洋、深川麻衣、堀未央奈",
+      "member_uids": [
+        "14470",
+        "254",
+        "263"
+      ],
+      "id": "28099"
+    },
+    {
+      "date": "2014-04-02",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「週刊少年マガジン」西野七瀬、白石麻衣、橋本奈々未、生駒里奈、堀未央奈",
+      "member_uids": [
+        "14470",
+        "254",
+        "268",
+        "273"
+      ],
+      "id": "28093"
+    },
+    {
+      "date": "2014-04-02",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "14:00～14:20 KBCラジオ「PAO～N」秋元真夏、松村沙友理",
+      "member_uids": [
+        "7639",
+        "280"
+      ],
+      "id": "28101"
+    },
+    {
+      "date": "2014-04-02",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "14:30～15:00 Date FM「J-SIDE STATION」生駒里奈、若月佑美、和田まあや",
+      "member_uids": [
+        "254",
+        "283",
+        "284"
+      ],
+      "id": "28104"
+    },
+    {
+      "date": "2014-04-02",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "18:00～18:20 LOVE FM「music×serendipity」秋元真夏、松村沙友理",
+      "member_uids": [
+        "7639",
+        "280"
+      ],
+      "id": "28102"
+    },
+    {
+      "date": "2014-04-02",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "19:15～19:30 FM FUKUOKA「Hyper Night Program GOW!!」秋元真夏、松村沙友理",
+      "member_uids": [
+        "7639",
+        "280"
+      ],
+      "id": "28103"
+    },
+    {
+      "date": "2014-04-02",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～20:45 AIR-G'特番公開収録「気づいたらサッポロファクトリー」橋本奈々未、桜井玲香、北野日奈子",
+      "member_uids": [
+        "16454",
+        "267"
+      ],
+      "id": "28105"
+    },
+    {
+      "date": "2014-04-02",
+      "category_key": "release",
+      "category_name": "CD/音楽配信/映像商品",
+      "title": "8thシングル「気づいたら片想い」発売",
+      "member_uids": [],
+      "id": "28106"
+    },
+    {
+      "date": "2014-04-02",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "イベント「東北楽天ゴールデンイーグルスVSオリックス・バファローズ戦」伊藤万理華、衛藤美彩、齋藤飛鳥、斉藤優里",
+      "member_uids": [
+        "257",
+        "260",
+        "264",
+        "266"
+      ],
+      "id": "28100"
+    },
+    {
+      "date": "2014-04-02",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "二期生ミニトークショー＆ミニ握手会",
+      "member_uids": [],
+      "id": "28107"
+    },
+    {
+      "date": "2014-04-03",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "10:40～10:50 KBS京都テレビ「ぽじポジたまご」白石麻衣、西野七瀬、川村真洋",
+      "member_uids": [
+        "263",
+        "268",
+        "273"
+      ],
+      "id": "28109"
+    },
+    {
+      "date": "2014-04-03",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "11:00～11:20 KBS京都ラジオ「森谷威夫のお世話になります」白石麻衣、西野七瀬、川村真洋",
+      "member_uids": [
+        "263",
+        "268",
+        "273"
+      ],
+      "id": "28110"
+    },
+    {
+      "date": "2014-04-03",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "12:00～12:30 STVラジオ「どさんこラジオ」橋本奈々未、桜井玲香、北野日奈子",
+      "member_uids": [
+        "16454",
+        "267"
+      ],
+      "id": "28111"
+    },
+    {
+      "date": "2014-04-03",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "13:00～13:30 HBCラジオ「カーナビラジオ午後一番」橋本奈々未、桜井玲香、北野日奈子",
+      "member_uids": [
+        "16454",
+        "267"
+      ],
+      "id": "28112"
+    },
+    {
+      "date": "2014-04-03",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "19:25～19:55 NHKEテレ「オトナへのトビラTV「\"ネット王\"になる！」」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "28113"
+    },
+    {
+      "date": "2014-04-03",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "二期生ミニトークショー＆ミニ握手会",
+      "member_uids": [],
+      "id": "28114"
+    },
+    {
+      "date": "2014-04-04",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「特捜警察ジャンポリス」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "28117"
+    },
+    {
+      "date": "2014-04-04",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「20±SWEET2014SPRING」松村沙友理",
+      "member_uids": [
+        "280"
+      ],
+      "id": "28115"
+    },
+    {
+      "date": "2014-04-04",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "24:58～25:58 日本テレビ「ミュージックドラゴン」",
+      "member_uids": [],
+      "id": "28120"
+    },
+    {
+      "date": "2014-04-04",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:26～25:41 MBS「みゅ～じキュン」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "28118"
+    },
+    {
+      "date": "2014-04-04",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:59～26:29 関西テレビ「ミュージャック」桜井玲香、白石麻衣、高山一実、西野七瀬、堀未央奈、松村沙友理、若月佑美",
+      "member_uids": [
+        "14470",
+        "267",
+        "268",
+        "269",
+        "273",
+        "280",
+        "283"
+      ],
+      "id": "28119"
+    },
+    {
+      "date": "2014-04-04",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "FM-FUJI「沈黙の金曜日」永島聖羅",
+      "member_uids": [],
+      "id": "28116"
+    },
+    {
+      "date": "2014-04-05",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "フジテレビ系「MUSIC　FAIR」",
+      "member_uids": [],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "28122"
+    },
+    {
+      "date": "2014-04-05",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28121"
+    },
+    {
+      "date": "2014-04-05",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "8thｼﾝｸﾞﾙ「気づいたら片想い」全国握手会＠京都ﾊﾟﾙｽﾌﾟﾗｻﾞ",
+      "member_uids": [],
+      "id": "28123"
+    },
+    {
+      "date": "2014-04-06",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28124"
+    },
+    {
+      "date": "2014-04-06",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28125"
+    },
+    {
+      "date": "2014-04-06",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "23:00～23:15 スペースシャワーＴＶ「みゅ～じキュン」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "28126"
+    },
+    {
+      "date": "2014-04-06",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "24:10～24:50 NHK総合「MUSIC　JAPAN」",
+      "member_uids": [],
+      "id": "28127"
+    },
+    {
+      "date": "2014-04-06",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "6:20～7:00 文化放送「志の輔ラジオ 落語ＤＥデート」松村沙友理",
+      "member_uids": [
+        "280"
+      ],
+      "id": "28128"
+    },
+    {
+      "date": "2014-04-06",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "8thｼﾝｸﾞﾙ『気づいたら片想い』個別握手会＠京都ﾊﾟﾙｽﾌﾟﾗｻﾞ",
+      "member_uids": [],
+      "id": "28129"
+    },
+    {
+      "date": "2014-04-07",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「POTATO」桜井玲香、高山一実、西野七瀬",
+      "member_uids": [
+        "267",
+        "269",
+        "273"
+      ],
+      "id": "28130"
+    },
+    {
+      "date": "2014-04-07",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「TopYell」",
+      "member_uids": [],
+      "id": "28131"
+    },
+    {
+      "date": "2014-04-07",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「ビッグコミックスピリッツ」表紙：生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "28132"
+    },
+    {
+      "date": "2014-04-07",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "28133"
+    },
+    {
+      "date": "2014-04-08",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "23:00～23:30 文化放送「レコメン！」川村真洋、松村沙友理、若月佑美",
+      "member_uids": [
+        "263",
+        "280",
+        "283"
+      ],
+      "id": "28134"
+    },
+    {
+      "date": "2014-04-08",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "5:10～5:25 東海ラジオ「なごみゅーじっく」高山一実、深川麻衣、堀未央奈",
+      "member_uids": [
+        "14470",
+        "269"
+      ],
+      "id": "28135"
+    },
+    {
+      "date": "2014-04-09",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「BOMB」表紙：生駒里奈、白石麻衣、西野七瀬、橋本奈々未、堀未央奈　中面：生田絵梨花、桜井玲香、高山一実、松村沙友理、若月佑美",
+      "member_uids": [
+        "14470",
+        "253",
+        "254",
+        "267",
+        "268",
+        "269",
+        "273",
+        "280",
+        "283"
+      ],
+      "id": "28138"
+    },
+    {
+      "date": "2014-04-09",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「TV navi SMILE」生駒里奈、白石麻衣、西野七瀬、堀未央奈",
+      "member_uids": [
+        "14470",
+        "254",
+        "268",
+        "273"
+      ],
+      "id": "28137"
+    },
+    {
+      "date": "2014-04-09",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「月刊ヤングマガジン」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28136"
+    },
+    {
+      "date": "2014-04-09",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "24:15～24:35 ニッポン放送「ミュ～コミ＋プラス」川村真洋、高山一実、若月佑美",
+      "member_uids": [
+        "263",
+        "269",
+        "283"
+      ],
+      "id": "28139"
+    },
+    {
+      "date": "2014-04-10",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「FINEBOYS」伊藤寧々、白石麻衣、永島聖羅",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28141"
+    },
+    {
+      "date": "2014-04-10",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「フリーペーパー MC（ミューズクリップ）」伊藤万理華、西野七瀬、樋口日奈",
+      "member_uids": [
+        "257",
+        "273",
+        "277"
+      ],
+      "id": "28142"
+    },
+    {
+      "date": "2014-04-10",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「週刊ヤングジャンプ」西野七瀬",
+      "member_uids": [
+        "273"
+      ],
+      "id": "28140"
+    },
+    {
+      "date": "2014-04-10",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "21:00～22:54 読売テレビ系「ダウンタウンDX」白石麻衣、西野七瀬",
+      "member_uids": [
+        "268",
+        "273"
+      ],
+      "id": "28145"
+    },
+    {
+      "date": "2014-04-10",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "5:20～6:30 読売テレビ「朝生ワイド　す・またん!」川村真洋、白石麻衣、西野七瀬",
+      "member_uids": [
+        "263",
+        "268",
+        "273"
+      ],
+      "id": "28144"
+    },
+    {
+      "date": "2014-04-10",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "6:00～8:00 名古屋テレビ「ドデスカ！」高山一実、深川麻衣、堀未央奈",
+      "member_uids": [
+        "14470",
+        "269"
+      ],
+      "id": "28143"
+    },
+    {
+      "date": "2014-04-11",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「特捜警察ジャンポリス」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "28149"
+    },
+    {
+      "date": "2014-04-11",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "20:00～20:54 テレビ朝日「ミュージックステーション」",
+      "member_uids": [],
+      "id": "28146"
+    },
+    {
+      "date": "2014-04-11",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "24:00～27:00 ZIP-FM「DIG IT! DIG IT!」高山一実、深川麻衣、堀未央奈",
+      "member_uids": [
+        "14470",
+        "269"
+      ],
+      "id": "28147"
+    },
+    {
+      "date": "2014-04-11",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "24:10～24:59 NHK特番「そして音楽が残った～プロデューサー佐久間正英\"音と言葉\"～(仮)」生田絵梨花",
+      "member_uids": [
+        "253"
+      ],
+      "id": "28151"
+    },
+    {
+      "date": "2014-04-11",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:26～25:41 MBS「みゅ～じキュン」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "28150"
+    },
+    {
+      "date": "2014-04-11",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "FM-FUJI「沈黙の金曜日」永島聖羅",
+      "member_uids": [],
+      "id": "28148"
+    },
+    {
+      "date": "2014-04-12",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "フジテレビ系「MUSIC　FAIR」",
+      "member_uids": [],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "28152"
+    },
+    {
+      "date": "2014-04-12",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28153"
+    },
+    {
+      "date": "2014-04-13",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28159"
+    },
+    {
+      "date": "2014-04-13",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28160"
+    },
+    {
+      "date": "2014-04-13",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "23:00～23:15 スペースシャワーＴＶ「みゅ～じキュン」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "28161"
+    },
+    {
+      "date": "2014-04-13",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "7:00～12:00 CBCラジオ「小堀勝啓の新栄トークジャンボリー」高山一実、深川麻衣、堀未央奈",
+      "member_uids": [
+        "14470",
+        "269"
+      ],
+      "id": "28162"
+    },
+    {
+      "date": "2014-04-13",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "8thｼﾝｸﾞﾙ「気づいたら片想い」全握＠幕張ﾒｯｾ",
+      "member_uids": [],
+      "id": "28163"
+    },
+    {
+      "date": "2014-04-13",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "楽天カード×乃木坂46アンダーライブ",
+      "member_uids": [],
+      "id": "28164"
+    },
+    {
+      "date": "2014-04-14",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "28166"
+    },
+    {
+      "date": "2014-04-14",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "25:00～26:00 FM愛知「何でも聞かせてDX」高山一実、深川麻衣、堀未央奈",
+      "member_uids": [
+        "14470",
+        "269"
+      ],
+      "id": "28165"
+    },
+    {
+      "date": "2014-04-15",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「EX大衆」秋元真夏",
+      "member_uids": [
+        "7639"
+      ],
+      "id": "28167"
+    },
+    {
+      "date": "2014-04-15",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "ZIP-FM「WOW!」高山一実、深川麻衣、堀未央奈",
+      "member_uids": [
+        "14470",
+        "269"
+      ],
+      "id": "28168"
+    },
+    {
+      "date": "2014-04-16",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「アニカンRヤンヤン!!」",
+      "member_uids": [],
+      "id": "28169"
+    },
+    {
+      "date": "2014-04-16",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "19:56～20:54 テレビ朝日系「くりぃむクイズ ミラクル9」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28170"
+    },
+    {
+      "date": "2014-04-17",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「ザテレビジョンCOLORS」高山一実",
+      "member_uids": [
+        "269"
+      ],
+      "id": "28171"
+    },
+    {
+      "date": "2014-04-17",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "17:00～23:00 「生のアイドルが好き　１周年SP」松村沙友理、中田花奈、斉藤優里、衛藤美彩、川村真洋",
+      "member_uids": [
+        "260",
+        "263",
+        "266",
+        "270",
+        "280"
+      ],
+      "id": "28172"
+    },
+    {
+      "date": "2014-04-18",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「特捜警察ジャンポリス」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "28177"
+    },
+    {
+      "date": "2014-04-18",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「AKB新聞」",
+      "member_uids": [],
+      "id": "28174"
+    },
+    {
+      "date": "2014-04-18",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「E★エブリスタ年鑑 2014年版」星野みなみ",
+      "member_uids": [
+        "279"
+      ],
+      "id": "28175"
+    },
+    {
+      "date": "2014-04-18",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「デ☆ビュー」生駒里奈、川村真洋、深川麻衣、堀未央奈",
+      "member_uids": [
+        "14470",
+        "254",
+        "263"
+      ],
+      "id": "28173"
+    },
+    {
+      "date": "2014-04-18",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:26～25:41 MBS「みゅ～じキュン」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "28178"
+    },
+    {
+      "date": "2014-04-18",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "FM-FUJI「沈黙の金曜日」永島聖羅",
+      "member_uids": [],
+      "id": "28176"
+    },
+    {
+      "date": "2014-04-19",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "「GirlsAward 2014 SPRING/SUMMER」橋本奈々未",
+      "member_uids": [],
+      "id": "28181"
+    },
+    {
+      "date": "2014-04-19",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「mina」[連載]",
+      "member_uids": [],
+      "id": "28179"
+    },
+    {
+      "date": "2014-04-19",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "『死の実況中継　劇場版』初日舞台挨拶イベント 能條愛未",
+      "member_uids": [
+        "274"
+      ],
+      "id": "28183"
+    },
+    {
+      "date": "2014-04-19",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "11:00～11:25 FM愛知「Soul of 日本」高山一実、深川麻衣、堀未央奈",
+      "member_uids": [
+        "14470",
+        "269"
+      ],
+      "id": "28182"
+    },
+    {
+      "date": "2014-04-19",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "23:30～24:00 NHKBSプレミアム「乃木坂46SHOW!」（AKB48SHOW「#26」）",
+      "member_uids": [],
+      "id": "28180"
+    },
+    {
+      "date": "2014-04-19",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28185"
+    },
+    {
+      "date": "2014-04-19",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "28184"
+    },
+    {
+      "date": "2014-04-20",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28187"
+    },
+    {
+      "date": "2014-04-20",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28188"
+    },
+    {
+      "date": "2014-04-20",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "23:00～23:15 スペースシャワーＴＶ「みゅ～じキュン」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "28189"
+    },
+    {
+      "date": "2014-04-20",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "8thｼﾝｸﾞﾙ『気づいたら片想い』個別握手会＠ﾊﾟﾌｨｼｺ横浜",
+      "member_uids": [],
+      "id": "28186"
+    },
+    {
+      "date": "2014-04-21",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "28190"
+    },
+    {
+      "date": "2014-04-22",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "24:55～25:25 名古屋テレビ「BOMBER-E」高山一実、深川麻衣、堀未央奈",
+      "member_uids": [
+        "14470",
+        "269"
+      ],
+      "id": "28192"
+    },
+    {
+      "date": "2014-04-22",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "ZIP-FM「WOW!」高山一実、深川麻衣、堀未央奈",
+      "member_uids": [
+        "14470",
+        "269"
+      ],
+      "id": "28191"
+    },
+    {
+      "date": "2014-04-23",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「MYOJO」西野七瀬",
+      "member_uids": [
+        "273"
+      ],
+      "id": "28194"
+    },
+    {
+      "date": "2014-04-23",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「Ray」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28193"
+    },
+    {
+      "date": "2014-04-23",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「アップトゥボーイ」",
+      "member_uids": [],
+      "id": "28195"
+    },
+    {
+      "date": "2014-04-23",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "『アイドルプラネット プレミアムLIVE Ver.2.5』中田花奈",
+      "member_uids": [
+        "270"
+      ],
+      "id": "28196"
+    },
+    {
+      "date": "2014-04-23",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "和田 まあや",
+      "member_uids": [
+        "284"
+      ],
+      "id": "100029"
+    },
+    {
+      "date": "2014-04-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「SamuraiELO」表紙：西野七瀬　中面：白石麻衣、深川麻衣、橋本奈々未",
+      "member_uids": [
+        "268",
+        "273"
+      ],
+      "id": "28199"
+    },
+    {
+      "date": "2014-04-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「月刊Ｂ.Ｌ.Ｔ.」[連載]",
+      "member_uids": [],
+      "id": "28197"
+    },
+    {
+      "date": "2014-04-25",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「特捜警察ジャンポリス」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "28204"
+    },
+    {
+      "date": "2014-04-25",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "TBSラジオ「JUNK バナナマンのバナナムーンGOLD」白石麻衣、橋本奈々未、松村沙友理",
+      "member_uids": [
+        "268",
+        "280"
+      ],
+      "time_start": "25:00",
+      "time_end": "27:00",
+      "id": "28200"
+    },
+    {
+      "date": "2014-04-25",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「FLASHスペシャル」生駒里奈、白石麻衣、西野七瀬、堀未央奈",
+      "member_uids": [
+        "14470",
+        "254",
+        "268",
+        "273"
+      ],
+      "id": "28201"
+    },
+    {
+      "date": "2014-04-25",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「月刊シティ情報おおいた」[連載]",
+      "member_uids": [],
+      "id": "28202"
+    },
+    {
+      "date": "2014-04-25",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:26～25:41 MBS「みゅ～じキュン」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "28205"
+    },
+    {
+      "date": "2014-04-25",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "FM-FUJI「沈黙の金曜日」永島聖羅",
+      "member_uids": [],
+      "id": "28203"
+    },
+    {
+      "date": "2014-04-26",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "14:00～16:00 東海ラジオ「深谷里奈の年リク！」高山一実、深川麻衣、堀未央奈",
+      "member_uids": [
+        "14470",
+        "269"
+      ],
+      "id": "28209"
+    },
+    {
+      "date": "2014-04-26",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "16:00～16:55 BSフジ「将棋ウォーズカップ～芸能界最強決定戦～」伊藤かりん",
+      "member_uids": [
+        "17375"
+      ],
+      "id": "28208"
+    },
+    {
+      "date": "2014-04-26",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "18:10～18:42 NHK総合「マサカメTV」衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "28207"
+    },
+    {
+      "date": "2014-04-26",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 FM愛知「おねだりミュージック・アワー」 高山一実、深川麻衣、堀未央奈",
+      "member_uids": [
+        "14470",
+        "269"
+      ],
+      "id": "28210"
+    },
+    {
+      "date": "2014-04-26",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28206"
+    },
+    {
+      "date": "2014-04-27",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28213"
+    },
+    {
+      "date": "2014-04-27",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "17:00～17:50 NHKBS1「地球アゴラ」市來玲奈",
+      "member_uids": [],
+      "id": "28211"
+    },
+    {
+      "date": "2014-04-27",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "18:00～18:55 FM愛知「Prime Time Living」高山一実、深川麻衣、堀未央奈",
+      "member_uids": [
+        "14470",
+        "269"
+      ],
+      "id": "28212"
+    },
+    {
+      "date": "2014-04-27",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28214"
+    },
+    {
+      "date": "2014-04-27",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "23:00～23:15 スペースシャワーＴＶ「みゅ～じキュン」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "28215"
+    },
+    {
+      "date": "2014-04-28",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "28216"
+    },
+    {
+      "date": "2014-04-29",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "10:00～11:00 テレビ東京系「ピラメキーノ特別編　デカ盛りツアーin沖縄」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "28218"
+    },
+    {
+      "date": "2014-04-29",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "13:00～15:51 bayfm公開生放送「ユアエルム presents with you SPRING FESTIVAL」",
+      "member_uids": [],
+      "id": "28219"
+    },
+    {
+      "date": "2014-04-29",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "24:59～25:29 日本テレビ系「AKBINGO!」",
+      "member_uids": [],
+      "id": "28217"
+    },
+    {
+      "date": "2014-04-30",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「ブブカ」",
+      "member_uids": [],
+      "id": "28221"
+    },
+    {
+      "date": "2014-04-30",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「月刊エンタメ」",
+      "member_uids": [],
+      "id": "28220"
+    },
+    {
+      "date": "2014-05-01",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:34～25:54 日本テレビ系「それゆけ!ゲームパンサー!」生駒里奈、西野七瀬、橋本奈々未、松村沙友理",
+      "member_uids": [
+        "254",
+        "273",
+        "280"
+      ],
+      "id": "28032"
+    },
+    {
+      "date": "2014-05-02",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「特捜警察ジャンポリス」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "28034"
+    },
+    {
+      "date": "2014-05-02",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:26～25:41 MBS「みゅ～じキュン」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "28035"
+    },
+    {
+      "date": "2014-05-02",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "FM-FUJI「沈黙の金曜日」永島聖羅",
+      "member_uids": [],
+      "id": "28033"
+    },
+    {
+      "date": "2014-05-03",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28036"
+    },
+    {
+      "date": "2014-05-03",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "アンダースペシャルライブ＠渋谷TSUTAYA O-EAST",
+      "member_uids": [],
+      "id": "28037"
+    },
+    {
+      "date": "2014-05-04",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "19:58～20:54 フジテレビ「クイズ30　団結せよ!」高山一実、松村沙友理、若月佑美",
+      "member_uids": [
+        "269",
+        "280",
+        "283"
+      ],
+      "id": "28039"
+    },
+    {
+      "date": "2014-05-04",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28038"
+    },
+    {
+      "date": "2014-05-04",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:10～26:10 フジテレビ系「淳のスポダビ」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "28040"
+    },
+    {
+      "date": "2014-05-05",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "28042"
+    },
+    {
+      "date": "2014-05-05",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "23:53～24:38 TBS「UTAGE！」川村真洋、桜井玲香、白石麻衣、高山一実、中田花奈、深川麻衣、松村沙友理、若月佑美",
+      "member_uids": [
+        "263",
+        "267",
+        "268",
+        "269",
+        "270",
+        "280",
+        "283"
+      ],
+      "id": "28043"
+    },
+    {
+      "date": "2014-05-05",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "8thｼﾝｸﾞﾙ『気づいたら片想い』個別握手会＠ﾊﾟﾌｨｼｺ横浜",
+      "member_uids": [],
+      "id": "28041"
+    },
+    {
+      "date": "2014-05-05",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "与田 祐希",
+      "member_uids": [
+        "36760"
+      ],
+      "id": "100056"
+    },
+    {
+      "date": "2014-05-07",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "19:56～20:54 テレビ朝日系「くりぃむクイズ ミラクル9」高山一実",
+      "member_uids": [
+        "269"
+      ],
+      "id": "28044"
+    },
+    {
+      "date": "2014-05-09",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「特捜警察ジャンポリス」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "28046"
+    },
+    {
+      "date": "2014-05-09",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:26～25:41 MBS「みゅ～じキュン」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "28047"
+    },
+    {
+      "date": "2014-05-09",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "FM-FUJI「沈黙の金曜日」永島聖羅",
+      "member_uids": [],
+      "id": "28045"
+    },
+    {
+      "date": "2014-05-10",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28049"
+    },
+    {
+      "date": "2014-05-10",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "28048"
+    },
+    {
+      "date": "2014-05-11",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28050"
+    },
+    {
+      "date": "2014-05-11",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28051"
+    },
+    {
+      "date": "2014-05-12",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "28052"
+    },
+    {
+      "date": "2014-05-16",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「特捜警察ジャンポリス」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "28054"
+    },
+    {
+      "date": "2014-05-16",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "19:00～19:56 日本テレビ系「笑神様は突然に...」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "28057"
+    },
+    {
+      "date": "2014-05-16",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "19:56～20:54 日本テレビ系「ネプ＆イモトの世界番付」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28056"
+    },
+    {
+      "date": "2014-05-16",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:26～25:41 MBS「みゅ～じキュン」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "28055"
+    },
+    {
+      "date": "2014-05-16",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "FM-FUJI「沈黙の金曜日」永島聖羅",
+      "member_uids": [],
+      "id": "28053"
+    },
+    {
+      "date": "2014-05-17",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "12:00～14:00 フジテレビ系「マカフシ」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "28061"
+    },
+    {
+      "date": "2014-05-17",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "18:56～20:54 テレビ朝日系「関ジャニの仕分け∞　2時間スペシャル」伊藤寧々",
+      "member_uids": [],
+      "id": "28063"
+    },
+    {
+      "date": "2014-05-17",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "19:56～20:54 日本テレビ系「世界一受けたい授業」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "28062"
+    },
+    {
+      "date": "2014-05-17",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28058"
+    },
+    {
+      "date": "2014-05-17",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "8thｼﾝｸﾞﾙ「気づいたら片想い」全国握手会＠ﾎﾟｰﾄﾒｯｾ名古屋",
+      "member_uids": [],
+      "id": "28059"
+    },
+    {
+      "date": "2014-05-17",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "アンダースペシャルライブ＠ポートメッセ名古屋",
+      "member_uids": [],
+      "id": "28060"
+    },
+    {
+      "date": "2014-05-18",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28065"
+    },
+    {
+      "date": "2014-05-18",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28066"
+    },
+    {
+      "date": "2014-05-18",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "8thｼﾝｸﾞﾙ『気づいたら片想い』個別握手会＠ﾎﾟｰﾄﾒｯｾ名古屋",
+      "member_uids": [],
+      "id": "28064"
+    },
+    {
+      "date": "2014-05-19",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "28067"
+    },
+    {
+      "date": "2014-05-21",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "山崎 怜奈",
+      "member_uids": [
+        "17381"
+      ],
+      "id": "100040"
+    },
+    {
+      "date": "2014-05-23",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「特捜警察ジャンポリス」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "28069"
+    },
+    {
+      "date": "2014-05-23",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:26～25:41 MBS「みゅ～じキュン」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "28070"
+    },
+    {
+      "date": "2014-05-23",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "FM-FUJI「沈黙の金曜日」永島聖羅",
+      "member_uids": [],
+      "id": "28068"
+    },
+    {
+      "date": "2014-05-24",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28072"
+    },
+    {
+      "date": "2014-05-24",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "28071"
+    },
+    {
+      "date": "2014-05-25",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28073"
+    },
+    {
+      "date": "2014-05-25",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28074"
+    },
+    {
+      "date": "2014-05-26",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "28075"
+    },
+    {
+      "date": "2014-05-30",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「特捜警察ジャンポリス」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "28078"
+    },
+    {
+      "date": "2014-05-30",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "『16人のﾌﾟﾘﾝｼﾊﾟﾙ』trois",
+      "member_uids": [],
+      "id": "28076"
+    },
+    {
+      "date": "2014-05-30",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:26～25:41 MBS「みゅ～じキュン」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "28079"
+    },
+    {
+      "date": "2014-05-30",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "FM-FUJI「沈黙の金曜日」永島聖羅",
+      "member_uids": [],
+      "id": "28077"
+    },
+    {
+      "date": "2014-05-31",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "『16人のﾌﾟﾘﾝｼﾊﾟﾙ』trois",
+      "member_uids": [],
+      "id": "28080"
+    },
+    {
+      "date": "2014-05-31",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28081"
+    },
+    {
+      "date": "2014-06-01",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "27946"
+    },
+    {
+      "date": "2014-06-01",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "『16人のﾌﾟﾘﾝｼﾊﾟﾙ』trois",
+      "member_uids": [],
+      "id": "27947"
+    },
+    {
+      "date": "2014-06-01",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "27945"
+    },
+    {
+      "date": "2014-06-02",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "27948"
+    },
+    {
+      "date": "2014-06-03",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "『16人のﾌﾟﾘﾝｼﾊﾟﾙ』trois",
+      "member_uids": [],
+      "id": "27949"
+    },
+    {
+      "date": "2014-06-04",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "『16人のﾌﾟﾘﾝｼﾊﾟﾙ』trois",
+      "member_uids": [],
+      "id": "27950"
+    },
+    {
+      "date": "2014-06-05",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "『16人のﾌﾟﾘﾝｼﾊﾟﾙ』trois",
+      "member_uids": [],
+      "id": "27951"
+    },
+    {
+      "date": "2014-06-06",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「特捜警察ジャンポリス」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "27954"
+    },
+    {
+      "date": "2014-06-06",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "『16人のﾌﾟﾘﾝｼﾊﾟﾙ』trois",
+      "member_uids": [],
+      "id": "27952"
+    },
+    {
+      "date": "2014-06-06",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:26～25:41 MBS「みゅ～じキュン」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "27955"
+    },
+    {
+      "date": "2014-06-06",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "FM-FUJI「沈黙の金曜日」永島聖羅",
+      "member_uids": [],
+      "id": "27953"
+    },
+    {
+      "date": "2014-06-07",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "『16人のﾌﾟﾘﾝｼﾊﾟﾙ』trois",
+      "member_uids": [],
+      "id": "27992"
+    },
+    {
+      "date": "2014-06-07",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "27991"
+    },
+    {
+      "date": "2014-06-08",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "27994"
+    },
+    {
+      "date": "2014-06-08",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "『16人のﾌﾟﾘﾝｼﾊﾟﾙ』trois",
+      "member_uids": [],
+      "id": "27993"
+    },
+    {
+      "date": "2014-06-08",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "27995"
+    },
+    {
+      "date": "2014-06-08",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "筒井 あやめ",
+      "member_uids": [
+        "48017"
+      ],
+      "id": "100065"
+    },
+    {
+      "date": "2014-06-09",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "『16人のﾌﾟﾘﾝｼﾊﾟﾙ』trois",
+      "member_uids": [],
+      "id": "27997"
+    },
+    {
+      "date": "2014-06-09",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "27996"
+    },
+    {
+      "date": "2014-06-10",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "『16人のﾌﾟﾘﾝｼﾊﾟﾙ』trois",
+      "member_uids": [],
+      "id": "27998"
+    },
+    {
+      "date": "2014-06-11",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "『16人のﾌﾟﾘﾝｼﾊﾟﾙ』trois",
+      "member_uids": [],
+      "id": "27999"
+    },
+    {
+      "date": "2014-06-12",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "『16人のﾌﾟﾘﾝｼﾊﾟﾙ』trois",
+      "member_uids": [],
+      "id": "28000"
+    },
+    {
+      "date": "2014-06-13",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「特捜警察ジャンポリス」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "28003"
+    },
+    {
+      "date": "2014-06-13",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "『16人のﾌﾟﾘﾝｼﾊﾟﾙ』trois",
+      "member_uids": [],
+      "id": "28001"
+    },
+    {
+      "date": "2014-06-13",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:26～25:41 MBS「みゅ～じキュン」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "28004"
+    },
+    {
+      "date": "2014-06-13",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "FM-FUJI「沈黙の金曜日」永島聖羅",
+      "member_uids": [],
+      "id": "28002"
+    },
+    {
+      "date": "2014-06-14",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "『16人のﾌﾟﾘﾝｼﾊﾟﾙ』trois",
+      "member_uids": [],
+      "id": "28005"
+    },
+    {
+      "date": "2014-06-14",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28007"
+    },
+    {
+      "date": "2014-06-14",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "28006"
+    },
+    {
+      "date": "2014-06-15",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28009"
+    },
+    {
+      "date": "2014-06-15",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "『16人のﾌﾟﾘﾝｼﾊﾟﾙ』trois",
+      "member_uids": [],
+      "id": "28008"
+    },
+    {
+      "date": "2014-06-15",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28010"
+    },
+    {
+      "date": "2014-06-16",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "28011"
+    },
+    {
+      "date": "2014-06-20",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「特捜警察ジャンポリス」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "28013"
+    },
+    {
+      "date": "2014-06-20",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:26～25:41 MBS「みゅ～じキュン」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "28014"
+    },
+    {
+      "date": "2014-06-20",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "FM-FUJI「沈黙の金曜日」永島聖羅",
+      "member_uids": [],
+      "id": "28012"
+    },
+    {
+      "date": "2014-06-21",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28016"
+    },
+    {
+      "date": "2014-06-21",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "28015"
+    },
+    {
+      "date": "2014-06-21",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "8thｼﾝｸﾞﾙ『気づいたら片想い』個握＠ﾊﾟﾌｨｼｺ横浜",
+      "member_uids": [],
+      "id": "28017"
+    },
+    {
+      "date": "2014-06-22",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28018"
+    },
+    {
+      "date": "2014-06-22",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28019"
+    },
+    {
+      "date": "2014-06-23",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "28020"
+    },
+    {
+      "date": "2014-06-25",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "20:00～ 「生のアイドルが好き」松村沙友理、中田花奈、星野みなみ、井上小百合、大和里菜",
+      "member_uids": [
+        "258",
+        "270",
+        "279",
+        "280"
+      ],
+      "id": "28021"
+    },
+    {
+      "date": "2014-06-27",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「特捜警察ジャンポリス」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "28023"
+    },
+    {
+      "date": "2014-06-27",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:26～25:41 MBS「みゅ～じキュン」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "28024"
+    },
+    {
+      "date": "2014-06-27",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "FM-FUJI「沈黙の金曜日」永島聖羅",
+      "member_uids": [],
+      "id": "28022"
+    },
+    {
+      "date": "2014-06-28",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "16:00～17:15 テレビ東京系列「木の国ニッポン～木づかいのすすめ～」生駒里奈、高山一実、深川麻衣",
+      "member_uids": [
+        "254",
+        "269"
+      ],
+      "id": "28026"
+    },
+    {
+      "date": "2014-06-28",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "28027"
+    },
+    {
+      "date": "2014-06-28",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "乃木坂46アンダーライブ",
+      "member_uids": [],
+      "id": "28025"
+    },
+    {
+      "date": "2014-06-29",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "28029"
+    },
+    {
+      "date": "2014-06-29",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "28030"
+    },
+    {
+      "date": "2014-06-29",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "乃木坂46アンダーライブ",
+      "member_uids": [],
+      "id": "28028"
+    },
+    {
+      "date": "2014-06-30",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "28031"
+    },
+    {
+      "date": "2014-07-01",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「漫画アクション」西野七瀬、井上小百合",
+      "member_uids": [
+        "258",
+        "273"
+      ],
+      "id": "27869"
+    },
+    {
+      "date": "2014-07-02",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「週刊少年マガジン」桜井玲香、西野七瀬、橋本奈々未、星野みなみ",
+      "member_uids": [
+        "267",
+        "273",
+        "279"
+      ],
+      "id": "27870"
+    },
+    {
+      "date": "2014-07-03",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「週刊少年チャンピオン」白石麻衣、西野七瀬",
+      "member_uids": [
+        "268",
+        "273"
+      ],
+      "id": "27871"
+    },
+    {
+      "date": "2014-07-04",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「特捜警察ジャンポリス」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "27878"
+    },
+    {
+      "date": "2014-07-04",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「20±SWEET2014SUMMER」西野七瀬",
+      "member_uids": [
+        "273"
+      ],
+      "id": "27872"
+    },
+    {
+      "date": "2014-07-04",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「FLASHスペシャル」秋元真夏、桜井玲香、若月佑美",
+      "member_uids": [
+        "7639",
+        "267",
+        "283"
+      ],
+      "id": "27873"
+    },
+    {
+      "date": "2014-07-04",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「ヤングガンガン」齋藤飛鳥",
+      "member_uids": [
+        "264"
+      ],
+      "id": "27875"
+    },
+    {
+      "date": "2014-07-04",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「日経エンタテインメント!」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "27874"
+    },
+    {
+      "date": "2014-07-04",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "『第15回 Japan Expo』参戦決定！",
+      "member_uids": [],
+      "id": "27880"
+    },
+    {
+      "date": "2014-07-04",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:20～25:35 広島ホームテレビ「鯉のはなシアター」和田まあや",
+      "member_uids": [
+        "284"
+      ],
+      "id": "27876"
+    },
+    {
+      "date": "2014-07-04",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:26～25:41 MBS「みゅ～じキュン」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "27879"
+    },
+    {
+      "date": "2014-07-04",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "FM-FUJI「沈黙の金曜日」永島聖羅",
+      "member_uids": [],
+      "id": "27877"
+    },
+    {
+      "date": "2014-07-05",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "CX系「MUSIC FAIR」",
+      "member_uids": [],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "27882"
+    },
+    {
+      "date": "2014-07-05",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "21:00～24:00 ニコニコ生放送｢ファントムゲート戦姫｣川村真洋、中田花奈、永島聖羅",
+      "member_uids": [
+        "263",
+        "270"
+      ],
+      "id": "27881"
+    },
+    {
+      "date": "2014-07-05",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "27884"
+    },
+    {
+      "date": "2014-07-05",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩、中元日芽香、川後陽菜",
+      "member_uids": [
+        "260",
+        "262",
+        "271"
+      ],
+      "id": "27883"
+    },
+    {
+      "date": "2014-07-06",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "27885"
+    },
+    {
+      "date": "2014-07-06",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "16:00～17:15 テレビ東京系列「木の国ニッポン～木づかいのすすめ～」生駒里奈、高山一実、深川麻衣",
+      "member_uids": [
+        "254",
+        "269"
+      ],
+      "id": "27888"
+    },
+    {
+      "date": "2014-07-06",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "27886"
+    },
+    {
+      "date": "2014-07-06",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "23:00～23:15 スペースシャワーＴＶ「みゅ～じキュン」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "27887"
+    },
+    {
+      "date": "2014-07-07",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "27890"
+    },
+    {
+      "date": "2014-07-08",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "18:00～18:20 FMヨコハマ「tre-sen」伊藤寧々、伊藤万理華、井上小百合",
+      "member_uids": [
+        "257",
+        "258"
+      ],
+      "id": "27891"
+    },
+    {
+      "date": "2014-07-09",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「BOMB」",
+      "member_uids": [],
+      "id": "27893"
+    },
+    {
+      "date": "2014-07-09",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「月刊ヤングマガジン」",
+      "member_uids": [],
+      "id": "27894"
+    },
+    {
+      "date": "2014-07-09",
+      "category_key": "release",
+      "category_name": "CD/音楽配信/映像商品",
+      "title": "9thシングル「夏のFree＆Easy」発売",
+      "member_uids": [],
+      "id": "27892"
+    },
+    {
+      "date": "2014-07-11",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「特捜警察ジャンポリス」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "27898"
+    },
+    {
+      "date": "2014-07-11",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「ヤングアニマル」松村沙友理",
+      "member_uids": [
+        "280"
+      ],
+      "id": "27895"
+    },
+    {
+      "date": "2014-07-11",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "20:00～20:54 テレビ朝日系「ミュージックステーション」",
+      "member_uids": [],
+      "id": "27900"
+    },
+    {
+      "date": "2014-07-11",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:26～25:41 MBS「みゅ～じキュン」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "27899"
+    },
+    {
+      "date": "2014-07-11",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "FM-FUJI「沈黙の金曜日」永島聖羅",
+      "member_uids": [],
+      "id": "27897"
+    },
+    {
+      "date": "2014-07-11",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "乃木坂46アンダーライブ",
+      "member_uids": [],
+      "id": "27896"
+    },
+    {
+      "date": "2014-07-12",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "CX系「MUSIC FAIR」",
+      "member_uids": [],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "27902"
+    },
+    {
+      "date": "2014-07-12",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "27904"
+    },
+    {
+      "date": "2014-07-12",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩、中元日芽香、川後陽菜",
+      "member_uids": [
+        "260",
+        "262",
+        "271"
+      ],
+      "id": "27903"
+    },
+    {
+      "date": "2014-07-12",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "乃木坂46アンダーライブ",
+      "member_uids": [],
+      "id": "27901"
+    },
+    {
+      "date": "2014-07-13",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "27906"
+    },
+    {
+      "date": "2014-07-13",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「EX大衆」井上小百合、高山一実、深川麻衣、堀未央奈、松村沙友理、若月佑美",
+      "member_uids": [
+        "14470",
+        "258",
+        "269",
+        "280",
+        "283"
+      ],
+      "id": "27905"
+    },
+    {
+      "date": "2014-07-13",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "27907"
+    },
+    {
+      "date": "2014-07-13",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "23:00～23:15 スペースシャワーＴＶ「みゅ～じキュン」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "27908"
+    },
+    {
+      "date": "2014-07-13",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "9thシングル 『夏のFree＆Easy』個握＠パシフィコ横浜",
+      "member_uids": [],
+      "id": "27909"
+    },
+    {
+      "date": "2014-07-14",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "19:00～22:54 日本テレビ系「有吉ゼミ×深イイ話合体4時間」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "27910"
+    },
+    {
+      "date": "2014-07-14",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "27911"
+    },
+    {
+      "date": "2014-07-14",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "久保 史緒里",
+      "member_uids": [
+        "36753"
+      ],
+      "id": "100049"
+    },
+    {
+      "date": "2014-07-16",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "19:56～20:54 テレビ朝日系「ミラクル9」高山一実",
+      "member_uids": [
+        "269"
+      ],
+      "id": "27912"
+    },
+    {
+      "date": "2014-07-17",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「LARME」齋藤飛鳥、桜井玲香、白石麻衣、堀未央奈、星野みなみ、若月佑美",
+      "member_uids": [
+        "14470",
+        "264",
+        "267",
+        "268",
+        "279",
+        "283"
+      ],
+      "id": "27913"
+    },
+    {
+      "date": "2014-07-17",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "北野 日奈子",
+      "member_uids": [
+        "16454"
+      ],
+      "id": "100032"
+    },
+    {
+      "date": "2014-07-18",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「特捜警察ジャンポリス」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "27916"
+    },
+    {
+      "date": "2014-07-18",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「AKB新聞」",
+      "member_uids": [],
+      "id": "27914"
+    },
+    {
+      "date": "2014-07-18",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:26～25:41 MBS「みゅ～じキュン」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "27917"
+    },
+    {
+      "date": "2014-07-18",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "FM-FUJI「沈黙の金曜日」永島聖羅",
+      "member_uids": [],
+      "id": "27915"
+    },
+    {
+      "date": "2014-07-19",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「mina」[連載]",
+      "member_uids": [],
+      "id": "27918"
+    },
+    {
+      "date": "2014-07-19",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "19:30～20:00 NHK総合「伝えてピカッチ」秋元真夏",
+      "member_uids": [
+        "7639"
+      ],
+      "id": "27919"
+    },
+    {
+      "date": "2014-07-19",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "27921"
+    },
+    {
+      "date": "2014-07-19",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "9thｼﾝｸﾞﾙ「夏のFree＆Easy」全国握手会@京都ﾊﾟﾙｽﾌﾟﾗｻﾞ",
+      "member_uids": [],
+      "id": "27920"
+    },
+    {
+      "date": "2014-07-20",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "27922"
+    },
+    {
+      "date": "2014-07-20",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "27923"
+    },
+    {
+      "date": "2014-07-20",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "23:00～23:15 スペースシャワーＴＶ「みゅ～じキュン」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "27924"
+    },
+    {
+      "date": "2014-07-21",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "27925"
+    },
+    {
+      "date": "2014-07-21",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "8thｼﾝｸﾞﾙ『気づいたら片想い』個握＠幕張ﾒｯｾ",
+      "member_uids": [],
+      "id": "27926"
+    },
+    {
+      "date": "2014-07-23",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「Ray」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "27927"
+    },
+    {
+      "date": "2014-07-23",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「アップトゥボーイ」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "27928"
+    },
+    {
+      "date": "2014-07-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「SamuraiELO」橋本奈々未、白石麻衣、松村沙友理",
+      "member_uids": [
+        "268",
+        "280"
+      ],
+      "id": "27930"
+    },
+    {
+      "date": "2014-07-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「street Jack」白石麻衣、西野七瀬、橋本奈々未",
+      "member_uids": [
+        "268",
+        "273"
+      ],
+      "id": "27931"
+    },
+    {
+      "date": "2014-07-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「月刊Ｂ.Ｌ.Ｔ.」[連載]",
+      "member_uids": [],
+      "id": "27929"
+    },
+    {
+      "date": "2014-07-25",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「特捜警察ジャンポリス」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "27934"
+    },
+    {
+      "date": "2014-07-25",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「月刊シティ情報おおいた」[連載]",
+      "member_uids": [],
+      "id": "27932"
+    },
+    {
+      "date": "2014-07-25",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:26～25:41 MBS「みゅ～じキュン」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "27935"
+    },
+    {
+      "date": "2014-07-25",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "FM-FUJI「沈黙の金曜日」永島聖羅",
+      "member_uids": [],
+      "id": "27933"
+    },
+    {
+      "date": "2014-07-25",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "アンダーライブ(追加公演)＠渋谷AiiAシアター",
+      "member_uids": [],
+      "id": "27936"
+    },
+    {
+      "date": "2014-07-26",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "27937"
+    },
+    {
+      "date": "2014-07-26",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "アンダーライブ(追加公演)＠渋谷AiiAシアター",
+      "member_uids": [],
+      "id": "27938"
+    },
+    {
+      "date": "2014-07-26",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "山下 美月",
+      "member_uids": [
+        "36758"
+      ],
+      "id": "100054"
+    },
+    {
+      "date": "2014-07-27",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "27939"
+    },
+    {
+      "date": "2014-07-27",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "27940"
+    },
+    {
+      "date": "2014-07-27",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "23:00～23:15 スペースシャワーＴＶ「みゅ～じキュン」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "27941"
+    },
+    {
+      "date": "2014-07-28",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "27942"
+    },
+    {
+      "date": "2014-07-30",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「ブブカ」",
+      "member_uids": [],
+      "id": "27944"
+    },
+    {
+      "date": "2014-07-30",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「月刊エンタメ」斉藤優里、衛藤美彩",
+      "member_uids": [
+        "260",
+        "266"
+      ],
+      "id": "27943"
+    },
+    {
+      "date": "2014-08-01",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「特捜警察ジャンポリス」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "27802"
+    },
+    {
+      "date": "2014-08-01",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:26～25:41 MBS「みゅ～じキュン」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "27803"
+    },
+    {
+      "date": "2014-08-01",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "FM-FUJI「沈黙の金曜日」永島聖羅",
+      "member_uids": [],
+      "id": "27801"
+    },
+    {
+      "date": "2014-08-01",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "YouTubeチャンネル「ソニレコ！暇つぶしTV」高山一実、深川麻衣",
+      "member_uids": [
+        "269"
+      ],
+      "id": "27800"
+    },
+    {
+      "date": "2014-08-01",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "楽天SHOWTIME「のぎ天」",
+      "member_uids": [],
+      "id": "27799"
+    },
+    {
+      "date": "2014-08-01",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "清宮 レイ",
+      "member_uids": [
+        "48014"
+      ],
+      "id": "100063"
+    },
+    {
+      "date": "2014-08-02",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "14:00～29:00 TBS系「音楽の日」",
+      "member_uids": [],
+      "id": "27806"
+    },
+    {
+      "date": "2014-08-02",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "23:30～24:00 NHKBSプレミアム「乃木坂46SHOW!」",
+      "member_uids": [],
+      "id": "27805"
+    },
+    {
+      "date": "2014-08-02",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "27807"
+    },
+    {
+      "date": "2014-08-02",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "27804"
+    },
+    {
+      "date": "2014-08-02",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "9thシングル 『夏のFree＆Easy』個握＠東京ビッグサイト",
+      "member_uids": [],
+      "id": "27808"
+    },
+    {
+      "date": "2014-08-03",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "27809"
+    },
+    {
+      "date": "2014-08-03",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "13:00～14:00 フジテレビ系「マカフシ」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "27810"
+    },
+    {
+      "date": "2014-08-03",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "27811"
+    },
+    {
+      "date": "2014-08-03",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "23:00～23:15 スペースシャワーＴＶ「みゅ～じキュン」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "27812"
+    },
+    {
+      "date": "2014-08-04",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "27813"
+    },
+    {
+      "date": "2014-08-08",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「特捜警察ジャンポリス」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "27817"
+    },
+    {
+      "date": "2014-08-08",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:26～25:41 MBS「みゅ～じキュン」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "27818"
+    },
+    {
+      "date": "2014-08-08",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "FM-FUJI「沈黙の金曜日」永島聖羅",
+      "member_uids": [],
+      "id": "27816"
+    },
+    {
+      "date": "2014-08-08",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "YouTubeチャンネル「ソニレコ！暇つぶしTV」高山一実、深川麻衣",
+      "member_uids": [
+        "269"
+      ],
+      "id": "27815"
+    },
+    {
+      "date": "2014-08-08",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "北川 悠理",
+      "member_uids": [
+        "48012"
+      ],
+      "id": "100061"
+    },
+    {
+      "date": "2014-08-08",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "楽天SHOWTIME「のぎ天」",
+      "member_uids": [],
+      "id": "27814"
+    },
+    {
+      "date": "2014-08-08",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "賀喜 遥香",
+      "member_uids": [
+        "48008"
+      ],
+      "id": "100058"
+    },
+    {
+      "date": "2014-08-09",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "27820"
+    },
+    {
+      "date": "2014-08-09",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "27819"
+    },
+    {
+      "date": "2014-08-09",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "佐藤 璃果",
+      "member_uids": [
+        "55384"
+      ],
+      "id": "100069"
+    },
+    {
+      "date": "2014-08-10",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "27821"
+    },
+    {
+      "date": "2014-08-10",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "27822"
+    },
+    {
+      "date": "2014-08-10",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "23:00～23:15 スペースシャワーＴＶ「みゅ～じキュン」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "27823"
+    },
+    {
+      "date": "2014-08-10",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "ヒャダインpresents\"ガルポプ！\"夏の大感謝祭 公開収録",
+      "member_uids": [],
+      "id": "27824"
+    },
+    {
+      "date": "2014-08-10",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "齋藤 飛鳥",
+      "member_uids": [
+        "264"
+      ],
+      "id": "100010"
+    },
+    {
+      "date": "2014-08-11",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "27825"
+    },
+    {
+      "date": "2014-08-13",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "19:00～23:08 フジテレビ系「FNSうたの夏まつり2014」",
+      "member_uids": [],
+      "id": "27826"
+    },
+    {
+      "date": "2014-08-14",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "矢久保 美緒",
+      "member_uids": [
+        "48019"
+      ],
+      "id": "100067"
+    },
+    {
+      "date": "2014-08-15",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「特捜警察ジャンポリス」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "27830"
+    },
+    {
+      "date": "2014-08-15",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:26～25:41 MBS「みゅ～じキュン」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "27831"
+    },
+    {
+      "date": "2014-08-15",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "FM-FUJI「沈黙の金曜日」永島聖羅",
+      "member_uids": [],
+      "id": "27829"
+    },
+    {
+      "date": "2014-08-15",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "YouTubeチャンネル「ソニレコ！暇つぶしTV」高山一実、深川麻衣",
+      "member_uids": [
+        "269"
+      ],
+      "id": "27828"
+    },
+    {
+      "date": "2014-08-15",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "楽天SHOWTIME「のぎ天」",
+      "member_uids": [],
+      "id": "27827"
+    },
+    {
+      "date": "2014-08-16",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "20:00～20:55 BSフジ「将棋ウォーズカップ～芸能界最強決定戦～」伊藤かりん",
+      "member_uids": [
+        "17375"
+      ],
+      "id": "27833"
+    },
+    {
+      "date": "2014-08-16",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "27834"
+    },
+    {
+      "date": "2014-08-16",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "27832"
+    },
+    {
+      "date": "2014-08-16",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "真夏の全国ツアー2014＠大阪市中央体育館",
+      "member_uids": [],
+      "id": "27835"
+    },
+    {
+      "date": "2014-08-17",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "27836"
+    },
+    {
+      "date": "2014-08-17",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "27837"
+    },
+    {
+      "date": "2014-08-17",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "23:00～23:15 スペースシャワーＴＶ「みゅ～じキュン」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "27838"
+    },
+    {
+      "date": "2014-08-18",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "27839"
+    },
+    {
+      "date": "2014-08-18",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "21:00～21:54 テレビ朝日系「ここがポイント!!池上彰解説塾」松村沙友理",
+      "member_uids": [
+        "280"
+      ],
+      "id": "27840"
+    },
+    {
+      "date": "2014-08-20",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "秋元 真夏",
+      "member_uids": [
+        "7639"
+      ],
+      "id": "100030"
+    },
+    {
+      "date": "2014-08-21",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "真夏の全国ツアー2014＠福岡国際ｾﾝﾀｰ",
+      "member_uids": [],
+      "id": "27841"
+    },
+    {
+      "date": "2014-08-22",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「特捜警察ジャンポリス」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "27845"
+    },
+    {
+      "date": "2014-08-22",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "21:10～23:00 NHK-FM「ヒャダインの\"ガルポプ！\"夏休みスペシャル」",
+      "member_uids": [],
+      "id": "27847"
+    },
+    {
+      "date": "2014-08-22",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:26～25:41 MBS「みゅ～じキュン」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "27846"
+    },
+    {
+      "date": "2014-08-22",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "FM-FUJI「沈黙の金曜日」永島聖羅",
+      "member_uids": [],
+      "id": "27844"
+    },
+    {
+      "date": "2014-08-22",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "YouTubeチャンネル「ソニレコ！暇つぶしTV」高山一実、深川麻衣",
+      "member_uids": [
+        "269"
+      ],
+      "id": "27843"
+    },
+    {
+      "date": "2014-08-22",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "楽天SHOWTIME「のぎ天」",
+      "member_uids": [],
+      "id": "27842"
+    },
+    {
+      "date": "2014-08-23",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "27849"
+    },
+    {
+      "date": "2014-08-23",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "27848"
+    },
+    {
+      "date": "2014-08-23",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "向井 葉月",
+      "member_uids": [
+        "36757"
+      ],
+      "id": "100053"
+    },
+    {
+      "date": "2014-08-24",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "27850"
+    },
+    {
+      "date": "2014-08-24",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "27851"
+    },
+    {
+      "date": "2014-08-24",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "23:00～23:15 スペースシャワーＴＶ「みゅ～じキュン」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "27852"
+    },
+    {
+      "date": "2014-08-24",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "早川 聖来",
+      "member_uids": [
+        "48018"
+      ],
+      "id": "100066"
+    },
+    {
+      "date": "2014-08-24",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "真夏の全国ツアー2014＠仙台ｾﾞﾋﾞｵｱﾘｰﾅ",
+      "member_uids": [],
+      "id": "27853"
+    },
+    {
+      "date": "2014-08-25",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "27854"
+    },
+    {
+      "date": "2014-08-26",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "真夏の全国ツアー2014＠日本ｶﾞｲｼﾎｰﾙ",
+      "member_uids": [],
+      "id": "27855"
+    },
+    {
+      "date": "2014-08-27",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "松村 沙友理",
+      "member_uids": [
+        "280"
+      ],
+      "id": "100025"
+    },
+    {
+      "date": "2014-08-28",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "19:25～19:55 NHKEテレ1「オトナへのトビラTV」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "27856"
+    },
+    {
+      "date": "2014-08-29",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「特捜警察ジャンポリス」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "27860"
+    },
+    {
+      "date": "2014-08-29",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "24:10～25:10 NHK総合「ガールズポップス最前線!〜今いちばんアツいアイドルたち2014・夏～」",
+      "member_uids": [],
+      "id": "27862"
+    },
+    {
+      "date": "2014-08-29",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:26～25:41 MBS「みゅ～じキュン」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "27861"
+    },
+    {
+      "date": "2014-08-29",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "FM-FUJI「沈黙の金曜日」永島聖羅",
+      "member_uids": [],
+      "id": "27859"
+    },
+    {
+      "date": "2014-08-29",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "YouTubeチャンネル「ソニレコ！暇つぶしTV」高山一実、深川麻衣",
+      "member_uids": [
+        "269"
+      ],
+      "id": "27858"
+    },
+    {
+      "date": "2014-08-29",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "楽天SHOWTIME「のぎ天」",
+      "member_uids": [],
+      "id": "27857"
+    },
+    {
+      "date": "2014-08-30",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "27866"
+    },
+    {
+      "date": "2014-08-30",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "27865"
+    },
+    {
+      "date": "2014-08-30",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "真夏の全国ツアー2014＠明治神宮野球場",
+      "member_uids": [],
+      "id": "27864"
+    },
+    {
+      "date": "2014-08-31",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "27867"
+    },
+    {
+      "date": "2014-08-31",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "23:00～23:15 スペースシャワーＴＶ「みゅ～じキュン」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "27868"
+    },
+    {
+      "date": "2014-09-01",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「セブンティーン」",
+      "member_uids": [],
+      "id": "27732"
+    },
+    {
+      "date": "2014-09-01",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "27733"
+    },
+    {
+      "date": "2014-09-04",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「日経エンタテインメント!」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "27734"
+    },
+    {
+      "date": "2014-09-05",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「特捜警察ジャンポリス」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "27738"
+    },
+    {
+      "date": "2014-09-05",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:26～25:41 MBS「みゅ～じキュン」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "27739"
+    },
+    {
+      "date": "2014-09-05",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "FM-FUJI「沈黙の金曜日」永島聖羅",
+      "member_uids": [],
+      "id": "27737"
+    },
+    {
+      "date": "2014-09-05",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "YouTubeチャンネル「ソニレコ！暇つぶしTV」高山一実、深川麻衣",
+      "member_uids": [
+        "269"
+      ],
+      "id": "27736"
+    },
+    {
+      "date": "2014-09-05",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "楽天SHOWTIME「のぎ天」",
+      "member_uids": [],
+      "id": "27735"
+    },
+    {
+      "date": "2014-09-06",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "21:05～23:00 NHKラジオ「シゲゴリのwktkラヂオ学園」松村沙友理",
+      "member_uids": [
+        "280"
+      ],
+      "id": "27742"
+    },
+    {
+      "date": "2014-09-06",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "27741"
+    },
+    {
+      "date": "2014-09-06",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "27740"
+    },
+    {
+      "date": "2014-09-06",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "吉田 綾乃クリスティー",
+      "member_uids": [
+        "36759"
+      ],
+      "id": "100055"
+    },
+    {
+      "date": "2014-09-07",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "27744"
+    },
+    {
+      "date": "2014-09-07",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "27745"
+    },
+    {
+      "date": "2014-09-07",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "23:00～23:15 スペースシャワーＴＶ「みゅ～じキュン」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "27743"
+    },
+    {
+      "date": "2014-09-08",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "27746"
+    },
+    {
+      "date": "2014-09-12",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「特捜警察ジャンポリス」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "27750"
+    },
+    {
+      "date": "2014-09-12",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:26～25:41 MBS「みゅ～じキュン」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "27751"
+    },
+    {
+      "date": "2014-09-12",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "FM-FUJI「沈黙の金曜日」永島聖羅",
+      "member_uids": [],
+      "id": "27749"
+    },
+    {
+      "date": "2014-09-12",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "YouTubeチャンネル「ソニレコ！暇つぶしTV」高山一実、深川麻衣",
+      "member_uids": [
+        "269"
+      ],
+      "id": "27748"
+    },
+    {
+      "date": "2014-09-12",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "楽天SHOWTIME「のぎ天」",
+      "member_uids": [],
+      "id": "27747"
+    },
+    {
+      "date": "2014-09-13",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "27753"
+    },
+    {
+      "date": "2014-09-13",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "27752"
+    },
+    {
+      "date": "2014-09-13",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "9thシングル「夏のFree＆Easy」個握＠京都パルスプラザ",
+      "member_uids": [],
+      "id": "27754"
+    },
+    {
+      "date": "2014-09-13",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "大園 桃子",
+      "member_uids": [
+        "36752"
+      ],
+      "id": "100048"
+    },
+    {
+      "date": "2014-09-14",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "27755"
+    },
+    {
+      "date": "2014-09-14",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "27756"
+    },
+    {
+      "date": "2014-09-14",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "23:00～23:15 スペースシャワーＴＶ「みゅ～じキュン」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "27757"
+    },
+    {
+      "date": "2014-09-15",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「EX大衆」",
+      "member_uids": [],
+      "id": "27758"
+    },
+    {
+      "date": "2014-09-15",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "「ソニレコ！暇つぶしTV IN 富士急ハイランド」公開収録",
+      "member_uids": [],
+      "id": "27760"
+    },
+    {
+      "date": "2014-09-15",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "27759"
+    },
+    {
+      "date": "2014-09-19",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「特捜警察ジャンポリス」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "27766"
+    },
+    {
+      "date": "2014-09-19",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「AKB新聞」",
+      "member_uids": [],
+      "id": "27761"
+    },
+    {
+      "date": "2014-09-19",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「mina」[連載]",
+      "member_uids": [],
+      "id": "27762"
+    },
+    {
+      "date": "2014-09-19",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:26～25:41 MBS「みゅ～じキュン」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "27764"
+    },
+    {
+      "date": "2014-09-19",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "FM-FUJI「沈黙の金曜日」永島聖羅",
+      "member_uids": [],
+      "id": "27765"
+    },
+    {
+      "date": "2014-09-19",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "楽天SHOWTIME「のぎ天」",
+      "member_uids": [],
+      "id": "27763"
+    },
+    {
+      "date": "2014-09-20",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "27768"
+    },
+    {
+      "date": "2014-09-20",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "27767"
+    },
+    {
+      "date": "2014-09-20",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "9thシングル「夏のFree＆Easy」全握＠ﾎﾟｰﾄﾒｯｾ名古屋",
+      "member_uids": [],
+      "id": "27769"
+    },
+    {
+      "date": "2014-09-21",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "27770"
+    },
+    {
+      "date": "2014-09-21",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "27771"
+    },
+    {
+      "date": "2014-09-21",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "23:00～23:15 スペースシャワーＴＶ「みゅ～じキュン」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "27772"
+    },
+    {
+      "date": "2014-09-21",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "9thシングル 『夏のFree＆Easy』個握＠ﾎﾟｰﾄﾒｯｾ名古屋",
+      "member_uids": [],
+      "id": "27773"
+    },
+    {
+      "date": "2014-09-22",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "27774"
+    },
+    {
+      "date": "2014-09-22",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "NHK「MUSIC JAPAN」",
+      "member_uids": [],
+      "id": "27775"
+    },
+    {
+      "date": "2014-09-23",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「Ray」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "27778"
+    },
+    {
+      "date": "2014-09-23",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「アップトゥボーイ」",
+      "member_uids": [],
+      "id": "27777"
+    },
+    {
+      "date": "2014-09-23",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "『夏のFree&Easy』発売記念スペシャルプレゼント",
+      "member_uids": [],
+      "id": "27776"
+    },
+    {
+      "date": "2014-09-23",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "寺田 蘭世",
+      "member_uids": [
+        "17379"
+      ],
+      "id": "100038"
+    },
+    {
+      "date": "2014-09-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「SamuraiELO」",
+      "member_uids": [],
+      "id": "27780"
+    },
+    {
+      "date": "2014-09-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「月刊Ｂ.Ｌ.Ｔ.」[連載]",
+      "member_uids": [],
+      "id": "27779"
+    },
+    {
+      "date": "2014-09-25",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「月刊シティ情報おおいた」[連載]",
+      "member_uids": [],
+      "id": "27781"
+    },
+    {
+      "date": "2014-09-26",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「特捜警察ジャンポリス」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "27786"
+    },
+    {
+      "date": "2014-09-26",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「GiRLPOP 2014 AUTUMN」表紙",
+      "member_uids": [],
+      "id": "27782"
+    },
+    {
+      "date": "2014-09-26",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:26～25:41 MBS「みゅ～じキュン」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "27787"
+    },
+    {
+      "date": "2014-09-26",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "FM-FUJI「沈黙の金曜日」永島聖羅",
+      "member_uids": [],
+      "id": "27785"
+    },
+    {
+      "date": "2014-09-26",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "YouTubeチャンネル「ソニレコ！暇つぶしTV」高山一実、深川麻衣",
+      "member_uids": [
+        "269"
+      ],
+      "id": "27784"
+    },
+    {
+      "date": "2014-09-26",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "楽天SHOWTIME「のぎ天」",
+      "member_uids": [],
+      "id": "27783"
+    },
+    {
+      "date": "2014-09-27",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "27789"
+    },
+    {
+      "date": "2014-09-27",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "27788"
+    },
+    {
+      "date": "2014-09-27",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "9thｼﾝｸﾞﾙ「夏のFree＆Easy」全握@幕張ﾒｯｾ",
+      "member_uids": [],
+      "id": "27790"
+    },
+    {
+      "date": "2014-09-27",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "中村 麗乃",
+      "member_uids": [
+        "36756"
+      ],
+      "id": "100052"
+    },
+    {
+      "date": "2014-09-28",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "27791"
+    },
+    {
+      "date": "2014-09-28",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "27792"
+    },
+    {
+      "date": "2014-09-28",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "23:00～23:15 スペースシャワーＴＶ「みゅ～じキュン」橋本奈々未、松村沙友理、若月佑美",
+      "member_uids": [
+        "280",
+        "283"
+      ],
+      "id": "27793"
+    },
+    {
+      "date": "2014-09-28",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "9thシングル 『夏のFree＆Easy』個握＠幕張メッセ",
+      "member_uids": [],
+      "id": "27794"
+    },
+    {
+      "date": "2014-09-29",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "27795"
+    },
+    {
+      "date": "2014-09-30",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「ブブカ」表紙、[連載]西野七瀬、生田絵梨花、松村沙友理、生駒里奈、斎藤ちはる",
+      "member_uids": [
+        "253",
+        "254",
+        "265",
+        "273",
+        "280"
+      ],
+      "id": "27797"
+    },
+    {
+      "date": "2014-09-30",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「月刊エンタメ」",
+      "member_uids": [],
+      "id": "27796"
+    },
+    {
+      "date": "2014-10-01",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "「GirlsAward 2014 AUTUMN / WINTER」",
+      "member_uids": [],
+      "id": "27623"
+    },
+    {
+      "date": "2014-10-01",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「Popteen」高山一実、星野みなみ、堀未央奈",
+      "member_uids": [
+        "14470",
+        "269",
+        "279"
+      ],
+      "id": "27621"
+    },
+    {
+      "date": "2014-10-01",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「アイドルスポット」（フリーペーパー）深川麻衣",
+      "member_uids": [],
+      "id": "27622"
+    },
+    {
+      "date": "2014-10-01",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「セブンティーン」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "27620"
+    },
+    {
+      "date": "2014-10-01",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「週刊少年マガジン」白石麻衣、西野七瀬",
+      "member_uids": [
+        "268",
+        "273"
+      ],
+      "id": "27619"
+    },
+    {
+      "date": "2014-10-02",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "林 瑠奈",
+      "member_uids": [
+        "55385"
+      ],
+      "id": "100070"
+    },
+    {
+      "date": "2014-10-03",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「特捜警察ジャンポリス」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "27627"
+    },
+    {
+      "date": "2014-10-03",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「OVERTURE」",
+      "member_uids": [],
+      "id": "27624"
+    },
+    {
+      "date": "2014-10-03",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "20:54～22:48 テレビ東京「所さんの学校では教えてくれないそこんトコロ!スペシャル」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "27628"
+    },
+    {
+      "date": "2014-10-03",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "FM-FUJI「沈黙の金曜日」永島聖羅",
+      "member_uids": [],
+      "id": "27626"
+    },
+    {
+      "date": "2014-10-03",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "YouTubeチャンネル「ソニレコ！暇つぶしTV」高山一実、深川麻衣",
+      "member_uids": [
+        "269"
+      ],
+      "id": "27625"
+    },
+    {
+      "date": "2014-10-03",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "遠藤 さくら",
+      "member_uids": [
+        "48006"
+      ],
+      "id": "100057"
+    },
+    {
+      "date": "2014-10-04",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「日経エンタテインメント!」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "27629"
+    },
+    {
+      "date": "2014-10-04",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "27631"
+    },
+    {
+      "date": "2014-10-04",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "27630"
+    },
+    {
+      "date": "2014-10-05",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "27632"
+    },
+    {
+      "date": "2014-10-05",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "27633"
+    },
+    {
+      "date": "2014-10-05",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "ｱﾝﾀﾞｰﾗｲﾌﾞｾｶﾝﾄﾞｼｰｽﾞﾝ",
+      "member_uids": [],
+      "id": "27634"
+    },
+    {
+      "date": "2014-10-06",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「20±SWEET 2014 AUTUMN」若月佑美",
+      "member_uids": [
+        "283"
+      ],
+      "id": "27636"
+    },
+    {
+      "date": "2014-10-06",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「トップエール」",
+      "member_uids": [],
+      "id": "27638"
+    },
+    {
+      "date": "2014-10-06",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「ヤングマガジン」生田絵梨花、白石麻衣",
+      "member_uids": [
+        "253",
+        "268"
+      ],
+      "id": "27637"
+    },
+    {
+      "date": "2014-10-06",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "27639"
+    },
+    {
+      "date": "2014-10-06",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "ｱﾝﾀﾞｰﾗｲﾌﾞｾｶﾝﾄﾞｼｰｽﾞﾝ",
+      "member_uids": [],
+      "id": "27640"
+    },
+    {
+      "date": "2014-10-07",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "ｱﾝﾀﾞｰﾗｲﾌﾞｾｶﾝﾄﾞｼｰｽﾞﾝ",
+      "member_uids": [],
+      "id": "27642"
+    },
+    {
+      "date": "2014-10-07",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "楽天SHOWTIME「のぎ天」",
+      "member_uids": [],
+      "id": "27641"
+    },
+    {
+      "date": "2014-10-08",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「週刊少年サンデー」白石麻衣、西野七瀬、橋本奈々未、松村沙友理",
+      "member_uids": [],
+      "id": "27644"
+    },
+    {
+      "date": "2014-10-08",
+      "category_key": "release",
+      "category_name": "CD/音楽配信/映像商品",
+      "title": "10thシングル「何度目の青空か？」発売",
+      "member_uids": [],
+      "id": "27643"
+    },
+    {
+      "date": "2014-10-08",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "ｱﾝﾀﾞｰﾗｲﾌﾞｾｶﾝﾄﾞｼｰｽﾞﾝ",
+      "member_uids": [],
+      "id": "27645"
+    },
+    {
+      "date": "2014-10-08",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "伊藤 理々杏",
+      "member_uids": [
+        "36749"
+      ],
+      "id": "100045"
+    },
+    {
+      "date": "2014-10-09",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「BOMB!」",
+      "member_uids": [],
+      "id": "27647"
+    },
+    {
+      "date": "2014-10-09",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「MARQUEE」生田絵梨花、川後陽菜、中元日芽香",
+      "member_uids": [
+        "253",
+        "262",
+        "271"
+      ],
+      "id": "27649"
+    },
+    {
+      "date": "2014-10-09",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「UTB＋」",
+      "member_uids": [],
+      "id": "27646"
+    },
+    {
+      "date": "2014-10-09",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「ヤングジャンプ」西野七瀬、深川麻衣",
+      "member_uids": [
+        "273"
+      ],
+      "id": "27648"
+    },
+    {
+      "date": "2014-10-10",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「特捜警察ジャンポリス」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "27655"
+    },
+    {
+      "date": "2014-10-10",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「FINEBOYS」秋元真夏",
+      "member_uids": [
+        "7639"
+      ],
+      "id": "27650"
+    },
+    {
+      "date": "2014-10-10",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "18:58～20:50 テレビ東京「ウソのような本当の瞬間!30秒後に絶対見られるTV」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "27652"
+    },
+    {
+      "date": "2014-10-10",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "24:58～25:58 日本テレビ系「ミュージックドラゴン」",
+      "member_uids": [],
+      "id": "27651"
+    },
+    {
+      "date": "2014-10-10",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "FM-FUJI「沈黙の金曜日」永島聖羅",
+      "member_uids": [],
+      "id": "27654"
+    },
+    {
+      "date": "2014-10-10",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "YouTubeチャンネル「ソニレコ！暇つぶしTV」高山一実、深川麻衣",
+      "member_uids": [
+        "269"
+      ],
+      "id": "27653"
+    },
+    {
+      "date": "2014-10-10",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "ｱﾝﾀﾞｰﾗｲﾌﾞｾｶﾝﾄﾞｼｰｽﾞﾝ",
+      "member_uids": [],
+      "id": "27656"
+    },
+    {
+      "date": "2014-10-11",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「ヤングマガジン」桜井玲香、深川麻衣",
+      "member_uids": [
+        "267"
+      ],
+      "id": "27657"
+    },
+    {
+      "date": "2014-10-11",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "21:05～23:00 NHKラジオ「シゲゴリのwktkラヂオ学園」秋元真夏",
+      "member_uids": [
+        "7639"
+      ],
+      "id": "27658"
+    },
+    {
+      "date": "2014-10-11",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "27660"
+    },
+    {
+      "date": "2014-10-11",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "27659"
+    },
+    {
+      "date": "2014-10-11",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "ｱﾝﾀﾞｰﾗｲﾌﾞｾｶﾝﾄﾞｼｰｽﾞﾝ",
+      "member_uids": [],
+      "id": "27661"
+    },
+    {
+      "date": "2014-10-12",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "27663"
+    },
+    {
+      "date": "2014-10-12",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "27664"
+    },
+    {
+      "date": "2014-10-12",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "24:10～24:50 NHK総合「MUSIC　JAPAN」",
+      "member_uids": [],
+      "id": "27662"
+    },
+    {
+      "date": "2014-10-12",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "ｱﾝﾀﾞｰﾗｲﾌﾞｾｶﾝﾄﾞｼｰｽﾞﾝ",
+      "member_uids": [],
+      "id": "27665"
+    },
+    {
+      "date": "2014-10-13",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "27666"
+    },
+    {
+      "date": "2014-10-13",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "ｱﾝﾀﾞｰﾗｲﾌﾞｾｶﾝﾄﾞｼｰｽﾞﾝ",
+      "member_uids": [],
+      "id": "27667"
+    },
+    {
+      "date": "2014-10-14",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "楽天SHOWTIME「のぎ天」",
+      "member_uids": [],
+      "id": "27668"
+    },
+    {
+      "date": "2014-10-15",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「DANSTREET」川村真洋、若月佑美",
+      "member_uids": [
+        "263",
+        "283"
+      ],
+      "id": "27670"
+    },
+    {
+      "date": "2014-10-15",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「EX大衆」川後陽菜、白石麻衣、松村沙友理",
+      "member_uids": [
+        "262",
+        "268",
+        "280"
+      ],
+      "id": "27669"
+    },
+    {
+      "date": "2014-10-15",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "ｱﾝﾀﾞｰﾗｲﾌﾞｾｶﾝﾄﾞｼｰｽﾞﾝ",
+      "member_uids": [],
+      "id": "27671"
+    },
+    {
+      "date": "2014-10-15",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "堀 未央奈",
+      "member_uids": [
+        "14470"
+      ],
+      "id": "100031"
+    },
+    {
+      "date": "2014-10-16",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "ｱﾝﾀﾞｰﾗｲﾌﾞｾｶﾝﾄﾞｼｰｽﾞﾝ",
+      "member_uids": [],
+      "id": "27672"
+    },
+    {
+      "date": "2014-10-17",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「特捜警察ジャンポリス」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "27677"
+    },
+    {
+      "date": "2014-10-17",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「AKB新聞」",
+      "member_uids": [],
+      "id": "27674"
+    },
+    {
+      "date": "2014-10-17",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "20:00～20:54 テレビ朝日「ミュージックステーション」",
+      "member_uids": [],
+      "id": "27673"
+    },
+    {
+      "date": "2014-10-17",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "FM-FUJI「沈黙の金曜日」永島聖羅",
+      "member_uids": [],
+      "id": "27676"
+    },
+    {
+      "date": "2014-10-17",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "YouTubeチャンネル「ソニレコ！暇つぶしTV」高山一実、深川麻衣",
+      "member_uids": [
+        "269"
+      ],
+      "id": "27675"
+    },
+    {
+      "date": "2014-10-17",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "ｱﾝﾀﾞｰﾗｲﾌﾞｾｶﾝﾄﾞｼｰｽﾞﾝ",
+      "member_uids": [],
+      "id": "27678"
+    },
+    {
+      "date": "2014-10-18",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "27681"
+    },
+    {
+      "date": "2014-10-18",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "27680"
+    },
+    {
+      "date": "2014-10-18",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "9thシングル 『夏のFree＆Easy』発売記念個別握手会＠パシフィコ横浜",
+      "member_uids": [],
+      "id": "27682"
+    },
+    {
+      "date": "2014-10-19",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "27684"
+    },
+    {
+      "date": "2014-10-19",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "27685"
+    },
+    {
+      "date": "2014-10-19",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "VAMPS主宰「HALLOWEEN PARTY 2014」",
+      "member_uids": [],
+      "id": "27689"
+    },
+    {
+      "date": "2014-10-19",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "ｱﾝﾀﾞｰﾗｲﾌﾞｾｶﾝﾄﾞｼｰｽﾞﾝ",
+      "member_uids": [],
+      "id": "27686"
+    },
+    {
+      "date": "2014-10-20",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「mina」[連載]",
+      "member_uids": [],
+      "id": "27690"
+    },
+    {
+      "date": "2014-10-20",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "27691"
+    },
+    {
+      "date": "2014-10-21",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "楽天SHOWTIME「のぎ天」",
+      "member_uids": [],
+      "id": "27692"
+    },
+    {
+      "date": "2014-10-23",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「Ray」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "27693"
+    },
+    {
+      "date": "2014-10-23",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「アップ トゥ ボーイ」",
+      "member_uids": [],
+      "id": "27695"
+    },
+    {
+      "date": "2014-10-23",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:29～25:49 日本テレビ系「それゆけ!ゲームパンサー!」西野七瀬、松村沙友理",
+      "member_uids": [
+        "273",
+        "280"
+      ],
+      "id": "27694"
+    },
+    {
+      "date": "2014-10-24",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「特捜警察ジャンポリス」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "27701"
+    },
+    {
+      "date": "2014-10-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「SamuraiELO」",
+      "member_uids": [],
+      "id": "27697"
+    },
+    {
+      "date": "2014-10-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「月刊Ｂ.Ｌ.Ｔ.」[連載]",
+      "member_uids": [],
+      "id": "27696"
+    },
+    {
+      "date": "2014-10-24",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "14:20～14:40 JFN「FRIDAY GOES ON！～あっ、それいただき！」高山一実、堀未央奈",
+      "member_uids": [
+        "14470",
+        "269"
+      ],
+      "id": "27698"
+    },
+    {
+      "date": "2014-10-24",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "FM-FUJI「沈黙の金曜日」永島聖羅",
+      "member_uids": [],
+      "id": "27700"
+    },
+    {
+      "date": "2014-10-24",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "YouTubeチャンネル「ソニレコ！暇つぶしTV」高山一実、深川麻衣",
+      "member_uids": [
+        "269"
+      ],
+      "id": "27699"
+    },
+    {
+      "date": "2014-10-25",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "フジテレビ系「MUSIC　FAIR」",
+      "member_uids": [],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "27706"
+    },
+    {
+      "date": "2014-10-25",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「月刊シティ情報おおいた」[連載]",
+      "member_uids": [],
+      "id": "27702"
+    },
+    {
+      "date": "2014-10-25",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "18:00～ FM-FUJI「STADIUM ROCK!!」高山一実、深川麻衣",
+      "member_uids": [
+        "269"
+      ],
+      "id": "27705"
+    },
+    {
+      "date": "2014-10-25",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "27704"
+    },
+    {
+      "date": "2014-10-25",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "27703"
+    },
+    {
+      "date": "2014-10-26",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "27708"
+    },
+    {
+      "date": "2014-10-26",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "「めざましテレビ presents T-SPOOK ～TOKYO HALLOWEEN PARTY～」",
+      "member_uids": [],
+      "id": "27707"
+    },
+    {
+      "date": "2014-10-26",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "27709"
+    },
+    {
+      "date": "2014-10-27",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "27710"
+    },
+    {
+      "date": "2014-10-27",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "21:00～21:54 テレビ朝日「ここがポイント!!池上彰解説塾」橋本奈々未",
+      "member_uids": [],
+      "id": "27711"
+    },
+    {
+      "date": "2014-10-28",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "楽天SHOWTIME「のぎ天」",
+      "member_uids": [],
+      "id": "27712"
+    },
+    {
+      "date": "2014-10-30",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「ブブカ」表紙",
+      "member_uids": [],
+      "id": "27714"
+    },
+    {
+      "date": "2014-10-30",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「月刊エンタメ」",
+      "member_uids": [],
+      "id": "27713"
+    },
+    {
+      "date": "2014-10-31",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「特捜警察ジャンポリス」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "27717"
+    },
+    {
+      "date": "2014-10-31",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "FM-FUJI「沈黙の金曜日」永島聖羅",
+      "member_uids": [],
+      "id": "27716"
+    },
+    {
+      "date": "2014-10-31",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "YouTubeチャンネル「ソニレコ！暇つぶしTV」高山一実、深川麻衣",
+      "member_uids": [
+        "269"
+      ],
+      "id": "27715"
+    },
+    {
+      "date": "2014-10-31",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "金川 紗耶",
+      "member_uids": [
+        "48010"
+      ],
+      "id": "100060"
+    },
+    {
+      "date": "2014-11-01",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "23:30～24:00 NHKBSプレミアム「乃木坂46SHOW!」（AKB48SHOW「#48」）",
+      "member_uids": [],
+      "id": "27524"
+    },
+    {
+      "date": "2014-11-01",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "渡辺 みり愛",
+      "member_uids": [
+        "17383"
+      ],
+      "id": "100042"
+    },
+    {
+      "date": "2014-11-02",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "27526"
+    },
+    {
+      "date": "2014-11-02",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "10thｼﾝｸﾞﾙ『何度目の青空か？』個握＠横浜",
+      "member_uids": [],
+      "id": "27527"
+    },
+    {
+      "date": "2014-11-02",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "27525"
+    },
+    {
+      "date": "2014-11-03",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "日本テレビ系「NOGIBINGO!3」",
+      "member_uids": [],
+      "time_start": "25:29",
+      "time_end": "25:59",
+      "id": "27529"
+    },
+    {
+      "date": "2014-11-03",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "『何度目の青空か？』全国握手会@パシフィコ横浜",
+      "member_uids": [],
+      "id": "27530"
+    },
+    {
+      "date": "2014-11-03",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "27528"
+    },
+    {
+      "date": "2014-11-04",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「日経エンタテインメント!」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "27532"
+    },
+    {
+      "date": "2014-11-04",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "楽天SHOWTIME「のぎ天」",
+      "member_uids": [],
+      "id": "27533"
+    },
+    {
+      "date": "2014-11-06",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "22:00～23:00 日本テレビ「ダウンタウンDX」若月佑美",
+      "member_uids": [
+        "283"
+      ],
+      "id": "27534"
+    },
+    {
+      "date": "2014-11-07",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「特捜警察ジャンポリス」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "27538"
+    },
+    {
+      "date": "2014-11-07",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「愛をつなぐ！　白いごはんに合う絶品・カレおかず」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "27535"
+    },
+    {
+      "date": "2014-11-07",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "FM-FUJI「沈黙の金曜日」永島聖羅",
+      "member_uids": [],
+      "id": "27537"
+    },
+    {
+      "date": "2014-11-07",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "YouTubeチャンネル「ソニレコ！暇つぶしTV」高山一実、深川麻衣",
+      "member_uids": [
+        "269"
+      ],
+      "id": "27536"
+    },
+    {
+      "date": "2014-11-08",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "21:05～23:00 NHKラジオ「シゲゴリのwktkラヂオ学園」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "27539"
+    },
+    {
+      "date": "2014-11-08",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "23:00～23:50 NHKBS1「ワールドスポーツMLB」橋本奈々未",
+      "member_uids": [],
+      "id": "27540"
+    },
+    {
+      "date": "2014-11-08",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "23:10～23:55 フジテレビ系「ミレニアムズ」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "27541"
+    },
+    {
+      "date": "2014-11-08",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "27542"
+    },
+    {
+      "date": "2014-11-08",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "27543"
+    },
+    {
+      "date": "2014-11-09",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "27554"
+    },
+    {
+      "date": "2014-11-09",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「BOMB!」",
+      "member_uids": [],
+      "id": "27553"
+    },
+    {
+      "date": "2014-11-09",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "「超能力研究部の３人」完成披露試写会",
+      "member_uids": [],
+      "id": "27556"
+    },
+    {
+      "date": "2014-11-09",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "27555"
+    },
+    {
+      "date": "2014-11-10",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "日本テレビ系「NOGIBINGO!3」",
+      "member_uids": [],
+      "time_start": "25:29",
+      "time_end": "25:59",
+      "id": "27562"
+    },
+    {
+      "date": "2014-11-10",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「AKB48×週刊プレイボーイ2014」相楽伊織",
+      "member_uids": [
+        "19634"
+      ],
+      "id": "27558"
+    },
+    {
+      "date": "2014-11-10",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「FINEBOYS」秋元真夏、生田絵梨花、橋本奈々未",
+      "member_uids": [
+        "7639",
+        "253"
+      ],
+      "id": "27557"
+    },
+    {
+      "date": "2014-11-10",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「メンズノンノ」橋本奈々未",
+      "member_uids": [],
+      "id": "27560"
+    },
+    {
+      "date": "2014-11-10",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「週刊プレイボーイ」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "27559"
+    },
+    {
+      "date": "2014-11-10",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "27561"
+    },
+    {
+      "date": "2014-11-10",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "阪口 珠美",
+      "member_uids": [
+        "36754"
+      ],
+      "id": "100050"
+    },
+    {
+      "date": "2014-11-11",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "楽天SHOWTIME「のぎ天」",
+      "member_uids": [],
+      "id": "27563"
+    },
+    {
+      "date": "2014-11-13",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「グラビアザテレビジョン」秋元真夏、生田絵梨花、橋本奈々未",
+      "member_uids": [
+        "7639",
+        "253"
+      ],
+      "id": "27565"
+    },
+    {
+      "date": "2014-11-13",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "24:15～ 「しくじり先生　俺みたいになるな！！」高山一実",
+      "member_uids": [
+        "269"
+      ],
+      "id": "27564"
+    },
+    {
+      "date": "2014-11-14",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「特捜警察ジャンポリス」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "27567"
+    },
+    {
+      "date": "2014-11-14",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "FM-FUJI「沈黙の金曜日」永島聖羅",
+      "member_uids": [],
+      "id": "27568"
+    },
+    {
+      "date": "2014-11-14",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "YouTubeチャンネル「ソニレコ！暇つぶしTV」高山一実、深川麻衣",
+      "member_uids": [
+        "269"
+      ],
+      "id": "27566"
+    },
+    {
+      "date": "2014-11-15",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「EX大衆」川後陽菜、白石麻衣、松村沙友理",
+      "member_uids": [
+        "262",
+        "268",
+        "280"
+      ],
+      "id": "27569"
+    },
+    {
+      "date": "2014-11-15",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「T.」秋元真夏、生田絵梨花、橋本奈々未",
+      "member_uids": [
+        "7639",
+        "253"
+      ],
+      "id": "27570"
+    },
+    {
+      "date": "2014-11-15",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "27572"
+    },
+    {
+      "date": "2014-11-15",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "27571"
+    },
+    {
+      "date": "2014-11-16",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "27573"
+    },
+    {
+      "date": "2014-11-16",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "27574"
+    },
+    {
+      "date": "2014-11-17",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "日本テレビ系「NOGIBINGO!3」",
+      "member_uids": [],
+      "time_start": "25:29",
+      "time_end": "25:59",
+      "id": "27577"
+    },
+    {
+      "date": "2014-11-17",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「ラルム」",
+      "member_uids": [],
+      "id": "27575"
+    },
+    {
+      "date": "2014-11-17",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "『何度目の青空か？』初回仕様限定(CD＋DVD)盤 封入特典イベント＠なんばHatch",
+      "member_uids": [],
+      "id": "27578"
+    },
+    {
+      "date": "2014-11-17",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "27576"
+    },
+    {
+      "date": "2014-11-18",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "楽天SHOWTIME「のぎ天」",
+      "member_uids": [],
+      "id": "27579"
+    },
+    {
+      "date": "2014-11-19",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「MOVIEZ」秋元真夏、生田絵梨花、橋本奈々未",
+      "member_uids": [
+        "7639",
+        "253"
+      ],
+      "id": "27580"
+    },
+    {
+      "date": "2014-11-20",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "読売テレビ・日本テレビ系列「ベストヒット歌謡祭２０１４」",
+      "member_uids": [],
+      "time_start": "19:00",
+      "time_end": "20:54",
+      "id": "27584"
+    },
+    {
+      "date": "2014-11-20",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「ch FILES」秋元真夏、生田絵梨花、橋本奈々未",
+      "member_uids": [
+        "7639",
+        "253"
+      ],
+      "id": "27583"
+    },
+    {
+      "date": "2014-11-20",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「mina」[連載]",
+      "member_uids": [],
+      "id": "27581"
+    },
+    {
+      "date": "2014-11-20",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「エンタミクス」秋元真夏、生田絵梨花、橋本奈々未",
+      "member_uids": [
+        "7639",
+        "253"
+      ],
+      "id": "27582"
+    },
+    {
+      "date": "2014-11-20",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "掛橋 沙耶香",
+      "member_uids": [
+        "48009"
+      ],
+      "id": "100059"
+    },
+    {
+      "date": "2014-11-21",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「特捜警察ジャンポリス」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "27588"
+    },
+    {
+      "date": "2014-11-21",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「AKB新聞」",
+      "member_uids": [],
+      "id": "27585"
+    },
+    {
+      "date": "2014-11-21",
+      "category_key": "movie",
+      "category_name": "映画",
+      "title": "「超能力研究部の３人」全国プレミア先行上映会",
+      "member_uids": [],
+      "id": "27589"
+    },
+    {
+      "date": "2014-11-21",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "FM-FUJI「沈黙の金曜日」永島聖羅",
+      "member_uids": [],
+      "id": "27587"
+    },
+    {
+      "date": "2014-11-21",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "YouTubeチャンネル「ソニレコ！暇つぶしTV」高山一実、深川麻衣",
+      "member_uids": [
+        "269"
+      ],
+      "id": "27586"
+    },
+    {
+      "date": "2014-11-22",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「Cool-up Girls」堀未央奈",
+      "member_uids": [
+        "14470"
+      ],
+      "id": "27591"
+    },
+    {
+      "date": "2014-11-22",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "20:00～ 「生のアイドルが好き」松村沙友理、中田花奈",
+      "member_uids": [
+        "270",
+        "280"
+      ],
+      "id": "27590"
+    },
+    {
+      "date": "2014-11-22",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "27592"
+    },
+    {
+      "date": "2014-11-22",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "27593"
+    },
+    {
+      "date": "2014-11-23",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "27597"
+    },
+    {
+      "date": "2014-11-23",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「Ray」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "27594"
+    },
+    {
+      "date": "2014-11-23",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「UTB」中元日芽香",
+      "member_uids": [
+        "271"
+      ],
+      "id": "27595"
+    },
+    {
+      "date": "2014-11-23",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "27598"
+    },
+    {
+      "date": "2014-11-23",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "FM-FUJI「沈黙の日曜日」in富士急ハイランド",
+      "member_uids": [],
+      "id": "27596"
+    },
+    {
+      "date": "2014-11-24",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "日本テレビ系「NOGIBINGO!3」",
+      "member_uids": [],
+      "time_start": "25:29",
+      "time_end": "25:59",
+      "id": "27604"
+    },
+    {
+      "date": "2014-11-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「CHOKiCHOKi」秋元真夏、生田絵梨花、橋本奈々未",
+      "member_uids": [
+        "7639",
+        "253"
+      ],
+      "id": "27602"
+    },
+    {
+      "date": "2014-11-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「SamuraiELO」",
+      "member_uids": [],
+      "id": "27600"
+    },
+    {
+      "date": "2014-11-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「ストリートジャック」秋元真夏、生田絵梨花、橋本奈々未",
+      "member_uids": [
+        "7639",
+        "253"
+      ],
+      "id": "27601"
+    },
+    {
+      "date": "2014-11-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「月刊Ｂ.Ｌ.Ｔ.」[連載]",
+      "member_uids": [],
+      "id": "27599"
+    },
+    {
+      "date": "2014-11-24",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "10thｼﾝｸﾞﾙ『何度目の青空か？』個握＠幕張",
+      "member_uids": [],
+      "id": "27605"
+    },
+    {
+      "date": "2014-11-24",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "27603"
+    },
+    {
+      "date": "2014-11-25",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「BIG ONE GIRLS」秋元真夏、生田絵梨花、橋本奈々未",
+      "member_uids": [
+        "7639",
+        "253"
+      ],
+      "id": "27607"
+    },
+    {
+      "date": "2014-11-25",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「月刊シティ情報おおいた」[連載]",
+      "member_uids": [],
+      "id": "27606"
+    },
+    {
+      "date": "2014-11-25",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "楽天SHOWTIME「のぎ天」",
+      "member_uids": [],
+      "id": "27608"
+    },
+    {
+      "date": "2014-11-27",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "『何度目の青空か？』初回仕様限定(CD＋DVD)盤 封入特典イベント＠Zepp Nagoya",
+      "member_uids": [],
+      "id": "27609"
+    },
+    {
+      "date": "2014-11-28",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「特捜警察ジャンポリス」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "27611"
+    },
+    {
+      "date": "2014-11-28",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "FM-FUJI「沈黙の金曜日」永島聖羅",
+      "member_uids": [],
+      "id": "27612"
+    },
+    {
+      "date": "2014-11-28",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "YouTubeチャンネル「ソニレコ！暇つぶしTV」高山一実、深川麻衣",
+      "member_uids": [
+        "269"
+      ],
+      "id": "27610"
+    },
+    {
+      "date": "2014-11-29",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "27613"
+    },
+    {
+      "date": "2014-11-29",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "27614"
+    },
+    {
+      "date": "2014-11-30",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "27617"
+    },
+    {
+      "date": "2014-11-30",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「ブブカ表紙」",
+      "member_uids": [],
+      "id": "27616"
+    },
+    {
+      "date": "2014-11-30",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「月刊エンタメ」",
+      "member_uids": [],
+      "id": "27615"
+    },
+    {
+      "date": "2014-11-30",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "27618"
+    },
+    {
+      "date": "2014-11-30",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "伊藤 純奈",
+      "member_uids": [
+        "17376"
+      ],
+      "id": "100035"
+    },
+    {
+      "date": "2014-12-01",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "日本テレビ系「NOGIBINGO!3」",
+      "member_uids": [],
+      "time_start": "25:29",
+      "time_end": "25:59",
+      "id": "27432"
+    },
+    {
+      "date": "2014-12-01",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「Audition」秋元真夏、生田絵梨花、橋本奈々未",
+      "member_uids": [
+        "7639",
+        "253"
+      ],
+      "id": "27429"
+    },
+    {
+      "date": "2014-12-01",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「Men's JOKER Watch」生田絵梨花",
+      "member_uids": [
+        "253"
+      ],
+      "id": "27430"
+    },
+    {
+      "date": "2014-12-01",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「Popteen」斎藤ちはる、白石麻衣、西野七瀬",
+      "member_uids": [
+        "265",
+        "268",
+        "273"
+      ],
+      "id": "27427"
+    },
+    {
+      "date": "2014-12-01",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「デ☆ビュー」秋元真夏、生田絵梨花、橋本奈々未",
+      "member_uids": [
+        "7639",
+        "253"
+      ],
+      "id": "27428"
+    },
+    {
+      "date": "2014-12-01",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "27431"
+    },
+    {
+      "date": "2014-12-02",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「日経エンタテインメント! アイドルSpecial2015」",
+      "member_uids": [],
+      "id": "27433"
+    },
+    {
+      "date": "2014-12-02",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "楽天SHOWTIME「のぎ天」",
+      "member_uids": [],
+      "id": "27434"
+    },
+    {
+      "date": "2014-12-03",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "19:00～ フジテレビ年末恒例特番「2014FNS歌謡祭」",
+      "member_uids": [],
+      "id": "27435"
+    },
+    {
+      "date": "2014-12-04",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "TBS系「プレバト!!」若月佑美",
+      "member_uids": [
+        "283"
+      ],
+      "time_start": "19:00",
+      "time_end": "20:54",
+      "id": "27439"
+    },
+    {
+      "date": "2014-12-04",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「日経エンタテインメント!」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "27437"
+    },
+    {
+      "date": "2014-12-04",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「週刊少年チャンピオン」生田絵梨花",
+      "member_uids": [
+        "253"
+      ],
+      "id": "27436"
+    },
+    {
+      "date": "2014-12-04",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "24:15～24:45 テレビ朝日系「しくじり先生 俺みたいになるな!!」高山一実",
+      "member_uids": [
+        "269"
+      ],
+      "id": "27438"
+    },
+    {
+      "date": "2014-12-05",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「特捜警察ジャンポリス」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "27446"
+    },
+    {
+      "date": "2014-12-05",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「ヤングガンガン」松村沙友理",
+      "member_uids": [
+        "280"
+      ],
+      "id": "27441"
+    },
+    {
+      "date": "2014-12-05",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「映画 超能力研究部の3人 公式ブック」秋元真夏、生田絵梨花、橋本奈々未",
+      "member_uids": [
+        "7639",
+        "253"
+      ],
+      "id": "27440"
+    },
+    {
+      "date": "2014-12-05",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "19:00～19:56 日本テレビ系「笑神様は突然に...」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "27442"
+    },
+    {
+      "date": "2014-12-05",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "FM-FUJI「沈黙の金曜日」永島聖羅",
+      "member_uids": [],
+      "id": "27445"
+    },
+    {
+      "date": "2014-12-05",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "YouTubeチャンネル「ソニレコ！暇つぶしTV」高山一実、深川麻衣",
+      "member_uids": [
+        "269"
+      ],
+      "id": "27444"
+    },
+    {
+      "date": "2014-12-06",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「Top Yell」秋元真夏、衛藤美彩",
+      "member_uids": [
+        "7639",
+        "260"
+      ],
+      "id": "27447"
+    },
+    {
+      "date": "2014-12-06",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "「超能力研究部の３人」舞台挨拶 秋元真夏、生田絵梨花、橋本奈々未",
+      "member_uids": [
+        "7639",
+        "253"
+      ],
+      "id": "27450"
+    },
+    {
+      "date": "2014-12-06",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "27449"
+    },
+    {
+      "date": "2014-12-06",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "27448"
+    },
+    {
+      "date": "2014-12-07",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "27453"
+    },
+    {
+      "date": "2014-12-07",
+      "category_key": "musical",
+      "category_name": "舞台/ミュージカル",
+      "title": "「超能力研究部の３人」舞台挨拶 秋元真夏、生田絵梨花、橋本奈々未",
+      "member_uids": [
+        "7639",
+        "253"
+      ],
+      "id": "27452"
+    },
+    {
+      "date": "2014-12-07",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "27454"
+    },
+    {
+      "date": "2014-12-07",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "ニコニコ生放送「ゲーム「フォトカノ Kiss」実況/舞台『ヴァンパイア騎士』特番」若月佑美",
+      "member_uids": [
+        "283"
+      ],
+      "id": "27451"
+    },
+    {
+      "date": "2014-12-08",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "日本テレビ系「NOGIBINGO!3」",
+      "member_uids": [],
+      "time_start": "25:29",
+      "time_end": "25:59",
+      "id": "27456"
+    },
+    {
+      "date": "2014-12-08",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "27455"
+    },
+    {
+      "date": "2014-12-09",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「BOMB!」桜井玲香、西野七瀬、橋本奈々未、若月佑美",
+      "member_uids": [
+        "267",
+        "273",
+        "283"
+      ],
+      "id": "27458"
+    },
+    {
+      "date": "2014-12-09",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「UTB+」表紙：衛藤美彩、白石麻衣、橋本奈々未、深川麻衣、西野七瀬　中面：相楽伊織、佐々木琴子、斎藤ちはる、生駒里奈、斉藤優里、星野みなみ、若月佑美",
+      "member_uids": [
+        "17377",
+        "19634",
+        "254",
+        "260",
+        "265",
+        "266",
+        "268",
+        "273",
+        "279",
+        "283"
+      ],
+      "id": "27457"
+    },
+    {
+      "date": "2014-12-09",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "楽天SHOWTIME「のぎ天」",
+      "member_uids": [],
+      "id": "27459"
+    },
+    {
+      "date": "2014-12-10",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「FINEBOYS」秋元真夏",
+      "member_uids": [
+        "7639"
+      ],
+      "id": "27461"
+    },
+    {
+      "date": "2014-12-10",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "13:10～13:30 フジテレビTWO「男おばさんL」秋元真夏、橋本奈々未",
+      "member_uids": [
+        "7639"
+      ],
+      "id": "27462"
+    },
+    {
+      "date": "2014-12-10",
+      "category_key": "photo_book",
+      "category_name": "写真集",
+      "title": "写真集『清純な大人 白石麻衣』幻冬舎",
+      "member_uids": [
+        "268"
+      ],
+      "id": "27460"
+    },
+    {
+      "date": "2014-12-12",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「特捜警察ジャンポリス」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "27465"
+    },
+    {
+      "date": "2014-12-12",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "FM-FUJI「沈黙の金曜日」永島聖羅",
+      "member_uids": [],
+      "id": "27464"
+    },
+    {
+      "date": "2014-12-12",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "YouTubeチャンネル「ソニレコ！暇つぶしTV」高山一実、深川麻衣",
+      "member_uids": [
+        "269"
+      ],
+      "id": "27463"
+    },
+    {
+      "date": "2014-12-12",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "ｱﾝﾀﾞｰﾗｲﾌﾞ ｾｶﾝﾄﾞ･ｼｰｽﾞﾝ FINAL！～Merry X'mas \"ｲｳﾞ\" Show 2014～",
+      "member_uids": [],
+      "id": "27466"
+    },
+    {
+      "date": "2014-12-13",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「WHAT'ｓ IN？」秋元真夏、生田絵梨花、橋本奈々未",
+      "member_uids": [
+        "7639",
+        "253"
+      ],
+      "id": "27467"
+    },
+    {
+      "date": "2014-12-13",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "27468"
+    },
+    {
+      "date": "2014-12-13",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "27469"
+    },
+    {
+      "date": "2014-12-13",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "Merry X'mas Show 2014",
+      "member_uids": [],
+      "id": "27470"
+    },
+    {
+      "date": "2014-12-14",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "27472"
+    },
+    {
+      "date": "2014-12-14",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "27473"
+    },
+    {
+      "date": "2014-12-14",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "Merry X'mas Show 2014",
+      "member_uids": [],
+      "id": "27471"
+    },
+    {
+      "date": "2014-12-15",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "日本テレビ系「NOGIBINGO!3」",
+      "member_uids": [],
+      "time_start": "25:29",
+      "time_end": "25:59",
+      "id": "27478"
+    },
+    {
+      "date": "2014-12-15",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「CD&DLでーた別冊　My Girl」斎藤ちはる",
+      "member_uids": [
+        "265"
+      ],
+      "id": "27475"
+    },
+    {
+      "date": "2014-12-15",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「EX大衆」",
+      "member_uids": [],
+      "id": "27476"
+    },
+    {
+      "date": "2014-12-15",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "27477"
+    },
+    {
+      "date": "2014-12-15",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "21:00～21:54 日本テレビ系「人生が変わる1分間の深イイ話」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "27474"
+    },
+    {
+      "date": "2014-12-16",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "楽天SHOWTIME「のぎ天」",
+      "member_uids": [],
+      "id": "27479"
+    },
+    {
+      "date": "2014-12-19",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「特捜警察ジャンポリス」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "27485"
+    },
+    {
+      "date": "2014-12-19",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「AKB新聞」",
+      "member_uids": [],
+      "id": "27482"
+    },
+    {
+      "date": "2014-12-19",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「GiRLPOP 2015 WINTER」選抜",
+      "member_uids": [],
+      "id": "27481"
+    },
+    {
+      "date": "2014-12-19",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「ヤングガンガン」秋元真夏、桜井玲香",
+      "member_uids": [
+        "7639",
+        "267"
+      ],
+      "id": "27480"
+    },
+    {
+      "date": "2014-12-19",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "FM-FUJI「沈黙の金曜日」永島聖羅",
+      "member_uids": [],
+      "id": "27484"
+    },
+    {
+      "date": "2014-12-19",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "YouTubeチャンネル「ソニレコ！暇つぶしTV」高山一実、深川麻衣",
+      "member_uids": [
+        "269"
+      ],
+      "id": "27483"
+    },
+    {
+      "date": "2014-12-20",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「mina」[連載]",
+      "member_uids": [],
+      "id": "27486"
+    },
+    {
+      "date": "2014-12-20",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「non-no」桜井玲香、西野七瀬",
+      "member_uids": [
+        "267",
+        "273"
+      ],
+      "id": "27487"
+    },
+    {
+      "date": "2014-12-20",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "18:55～20:54 TBS系「第47回　日本有線大賞」",
+      "member_uids": [],
+      "id": "27488"
+    },
+    {
+      "date": "2014-12-20",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "27489"
+    },
+    {
+      "date": "2014-12-20",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "27490"
+    },
+    {
+      "date": "2014-12-21",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「乃木坂って、どこ?」",
+      "member_uids": [],
+      "time_start": "24:00",
+      "time_end": "24:30",
+      "id": "27491"
+    },
+    {
+      "date": "2014-12-21",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "27492"
+    },
+    {
+      "date": "2014-12-21",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "MUSIC FOR ALL",
+      "member_uids": [],
+      "id": "27493"
+    },
+    {
+      "date": "2014-12-22",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "日本テレビ系「NOGIBINGO!3」",
+      "member_uids": [],
+      "time_start": "25:29",
+      "time_end": "25:59",
+      "id": "27498"
+    },
+    {
+      "date": "2014-12-22",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「CanCam」橋本奈々未、松村沙友理",
+      "member_uids": [
+        "280"
+      ],
+      "id": "27494"
+    },
+    {
+      "date": "2014-12-22",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「Ray」白石麻衣、高山一実、星野みなみ、堀未央奈、深川麻衣",
+      "member_uids": [
+        "14470",
+        "268",
+        "269",
+        "279"
+      ],
+      "id": "27495"
+    },
+    {
+      "date": "2014-12-22",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「UTB」表紙：白石麻衣、生駒里奈　中面：桜井玲香、高山一実、橋本奈々未、堀未央奈",
+      "member_uids": [
+        "14470",
+        "254",
+        "267",
+        "268",
+        "269"
+      ],
+      "id": "27496"
+    },
+    {
+      "date": "2014-12-22",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "27497"
+    },
+    {
+      "date": "2014-12-23",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "10thｼﾝｸﾞﾙ『何度目の青空か？』個握＠名古屋",
+      "member_uids": [],
+      "id": "27500"
+    },
+    {
+      "date": "2014-12-23",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "楽天SHOWTIME「のぎ天」",
+      "member_uids": [],
+      "id": "27499"
+    },
+    {
+      "date": "2014-12-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「SamuraiELO」伊藤万理華、衛藤美彩、佐々木琴子、橋本奈々未、深川麻衣",
+      "member_uids": [
+        "17377",
+        "257",
+        "260"
+      ],
+      "id": "27502"
+    },
+    {
+      "date": "2014-12-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「STREETJACK」生田絵梨花、伊藤万理華、井上小百合、衛藤美彩、桜井玲香、白石麻衣、西野七瀬",
+      "member_uids": [
+        "253",
+        "257",
+        "258",
+        "260",
+        "267",
+        "268",
+        "273"
+      ],
+      "id": "27503"
+    },
+    {
+      "date": "2014-12-24",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「月刊Ｂ.Ｌ.Ｔ.」[連載]",
+      "member_uids": [],
+      "id": "27501"
+    },
+    {
+      "date": "2014-12-24",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "18:30～21:54 テレビ朝日系「ナニコレ珍百景　テレ朝系列投稿日本一決定戦SP」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "id": "27504"
+    },
+    {
+      "date": "2014-12-25",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「月刊シティ情報おおいた」[連載]",
+      "member_uids": [],
+      "id": "27505"
+    },
+    {
+      "date": "2014-12-26",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「特捜警察ジャンポリス」生駒里奈",
+      "member_uids": [
+        "254"
+      ],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "27508"
+    },
+    {
+      "date": "2014-12-26",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「FLASHスペシャルグラビアBEST新春号」白石麻衣、西野七瀬",
+      "member_uids": [
+        "268",
+        "273"
+      ],
+      "id": "27506"
+    },
+    {
+      "date": "2014-12-26",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "19:00～23:10 テレビ朝日系「ミュージックステーション SUPER LIVE 2014」",
+      "member_uids": [],
+      "id": "27510"
+    },
+    {
+      "date": "2014-12-26",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "FM-FUJI「沈黙の金曜日」永島聖羅",
+      "member_uids": [],
+      "id": "27509"
+    },
+    {
+      "date": "2014-12-26",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "YouTubeチャンネル「ソニレコ！暇つぶしTV」高山一実、深川麻衣",
+      "member_uids": [
+        "269"
+      ],
+      "id": "27507"
+    },
+    {
+      "date": "2014-12-27",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "25:05～25:35 フジテレビ系「うまズキッ！」白石麻衣",
+      "member_uids": [
+        "268"
+      ],
+      "id": "27511"
+    },
+    {
+      "date": "2014-12-27",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "4:28～4:58 TBS「開運音楽堂」（コーナー出演）衛藤美彩",
+      "member_uids": [
+        "260"
+      ],
+      "id": "27512"
+    },
+    {
+      "date": "2014-12-28",
+      "category_key": "meet",
+      "category_name": "握手会",
+      "title": "10thｼﾝｸﾞﾙ『何度目の青空か？』個握＠京都",
+      "member_uids": [],
+      "id": "27514"
+    },
+    {
+      "date": "2014-12-28",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:30～21:00 文化放送「乃木坂46の『の』」",
+      "member_uids": [],
+      "id": "27513"
+    },
+    {
+      "date": "2014-12-29",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「EYESCREAM」伊藤万理華、堀未央奈、松村沙友理",
+      "member_uids": [
+        "14470",
+        "257",
+        "280"
+      ],
+      "id": "27516"
+    },
+    {
+      "date": "2014-12-29",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「Mac Fan」西野七瀬、橋本奈々未",
+      "member_uids": [
+        "273"
+      ],
+      "id": "27517"
+    },
+    {
+      "date": "2014-12-29",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「ブブカ表紙」",
+      "member_uids": [],
+      "id": "27519"
+    },
+    {
+      "date": "2014-12-29",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「将棋世界」伊藤かりん",
+      "member_uids": [
+        "17375"
+      ],
+      "id": "27515"
+    },
+    {
+      "date": "2014-12-29",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「月刊エンタメ」",
+      "member_uids": [],
+      "id": "27518"
+    },
+    {
+      "date": "2014-12-29",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "20:00～23:00 NACK5「The Nutty Radio Show おに魂」斉藤優里",
+      "member_uids": [
+        "266"
+      ],
+      "id": "27520"
+    },
+    {
+      "date": "2014-12-30",
+      "category_key": "live",
+      "category_name": "ライブ/イベント",
+      "title": "乃木坂46 大感謝祭2014",
+      "member_uids": [],
+      "id": "27521"
+    },
+    {
+      "date": "2014-12-30",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "楽天SHOWTIME「のぎ天」",
+      "member_uids": [],
+      "id": "27522"
+    },
+    {
+      "date": "2014-12-31",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "23:45～29:00 TBS系「CDTVスペシャル！年越しプレミアライブ２０１４→２０１５」",
+      "member_uids": [],
+      "id": "27523"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "count": 995,
+  "count": 996,
   "events": [
     {
       "date": "2026-08-01",
@@ -11145,6 +11145,17 @@
         "55396"
       ],
       "id": "107834"
+    },
+    {
+      "date": "2026-12-22",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "SHOWROOM「のぎおび」菅原咲月",
+      "member_uids": [
+        "55391"
+      ],
+      "time_start": "18:30",
+      "id": "107892"
     },
     {
       "date": "2026-12-22",

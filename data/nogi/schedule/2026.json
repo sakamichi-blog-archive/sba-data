@@ -1,5 +1,5 @@
 {
-  "count": 992,
+  "count": 995,
   "events": [
     {
       "date": "2026-08-01",
@@ -11071,6 +11071,17 @@
     },
     {
       "date": "2026-12-21",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "YouTube「週刊乃木坂ニュース」菅原咲月",
+      "member_uids": [
+        "55391"
+      ],
+      "time_start": "22:00",
+      "id": "107889"
+    },
+    {
+      "date": "2026-12-21",
       "category_key": "radio",
       "category_name": "ラジオ",
       "title": "文化放送「レコメン！」長嶋凛桜",
@@ -11114,6 +11125,16 @@
       "time_start": "25:29",
       "time_end": "25:59",
       "id": "107519"
+    },
+    {
+      "date": "2026-12-21",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "「マイナビニュース」川﨑桜",
+      "member_uids": [
+        "55400"
+      ],
+      "id": "107890"
     },
     {
       "date": "2026-12-21",
@@ -11812,6 +11833,16 @@
       "time_start": "22:00",
       "time_end": "23:55",
       "id": "107812"
+    },
+    {
+      "date": "2026-12-31",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "TBS系『CDTVライブ！ライブ！年越しカウントダウンFes.2026→2027』",
+      "member_uids": [],
+      "time_start": "23:00",
+      "time_end": "05:00",
+      "id": "107891"
     }
   ]
 }

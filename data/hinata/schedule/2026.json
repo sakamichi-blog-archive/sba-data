@@ -1,5 +1,5 @@
 {
-  "count": 452,
+  "count": 453,
   "events": [
     {
       "date": "2026-08-01",
@@ -4753,6 +4753,15 @@
       ],
       "time_start": "24:00",
       "id": "10858"
+    },
+    {
+      "date": "2026-12-31",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「CDTVライブ！ライブ！年越しカウントダウンFes.２０２５→２０２６」",
+      "member_uids": [],
+      "time_start": "23:45",
+      "id": "12517"
     },
     {
       "date": "2026-12-31",

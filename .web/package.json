@@ -9,7 +9,7 @@
     "preview": "wrangler dev",
     "deploy": "wrangler deploy",
     "test": "vitest run",
-    "typecheck": "tsc --noEmit --runExternalCode"
+    "typecheck": "astro sync && tsc --noEmit --runExternalCode"
   },
   "dependencies": {
     "@astrojs/react": "^7.1.10",

@@ -1,5 +1,5 @@
 {
-  "count": 996,
+  "count": 1000,
   "events": [
     {
       "date": "2026-08-01",
@@ -11150,6 +11150,18 @@
       "date": "2026-12-22",
       "category_key": "web",
       "category_name": "WEB",
+      "title": "フラクタル生配信 「佑捺の部屋」鈴木佑捺、冨里奈央",
+      "member_uids": [
+        "55393",
+        "63106"
+      ],
+      "time_start": "17:45",
+      "id": "107893"
+    },
+    {
+      "date": "2026-12-22",
+      "category_key": "web",
+      "category_name": "WEB",
       "title": "SHOWROOM「のぎおび」菅原咲月",
       "member_uids": [
         "55391"
@@ -11161,7 +11173,7 @@
       "date": "2026-12-22",
       "category_key": "tv",
       "category_name": "テレビ",
-      "title": "日本テレビ系「踊る！さんま御殿!!」五百城茉央",
+      "title": "日本テレビ系「踊る！さんま御殿!! 年末爆笑4時間SP」五百城茉央",
       "member_uids": [
         "55396"
       ],
@@ -11248,6 +11260,16 @@
         "55385"
       ],
       "id": "107494"
+    },
+    {
+      "date": "2026-12-22",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "日刊スポーツ「坂道の火曜日」菅原咲月",
+      "member_uids": [
+        "55391"
+      ],
+      "id": "107894"
     },
     {
       "date": "2026-12-23",
@@ -11553,6 +11575,16 @@
     },
     {
       "date": "2026-12-25",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「千葉県フリーマガジン『チーマガ』」菅原咲月",
+      "member_uids": [
+        "55391"
+      ],
+      "id": "107896"
+    },
+    {
+      "date": "2026-12-25",
       "category_key": "musical",
       "category_name": "舞台/ミュージカル",
       "title": "ミュージカル『FOUR MINUTES -4分間のピアニスト-』林瑠奈",
@@ -11635,6 +11667,18 @@
         "55385"
       ],
       "id": "107494"
+    },
+    {
+      "date": "2026-12-27",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "LuckyFM茨城放送「レバレジーズ presents MUSIC COUNTDOWN 10&10」川﨑桜",
+      "member_uids": [
+        "55400"
+      ],
+      "time_start": "15:00",
+      "time_end": "17:00",
+      "id": "107895"
     },
     {
       "date": "2026-12-27",

@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "@astrojs/react": "^7.1.10",
-    "@sakamichi-blog-archive/utils": "^0.11.0",
+    "@sakamichi-blog-archive/utils": "^0.12.0",
     "astro": "^7.5.2",
     "dayjs": "^1.11.23",
     "react": "^19.3.1",

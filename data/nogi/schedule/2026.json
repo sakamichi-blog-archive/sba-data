@@ -1,5 +1,5 @@
 {
-  "count": 1000,
+  "count": 1001,
   "events": [
     {
       "date": "2026-08-01",
@@ -11275,11 +11275,25 @@
       "date": "2026-12-23",
       "category_key": "web",
       "category_name": "WEB",
-      "title": "SHOWROOM「猫舌SHOWROOM」",
-      "member_uids": [],
+      "title": "SHOWROOM「のぎおび」増田三莉音",
+      "member_uids": [
+        "63109"
+      ],
+      "time_start": "17:15",
+      "id": "107909"
+    },
+    {
+      "date": "2026-12-23",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "SHOWROOM「猫舌SHOWROOM」岩本蓮加、遠藤さくら、田村真佑",
+      "member_uids": [
+        "36750",
+        "48006",
+        "48015"
+      ],
       "time_start": "19:00",
-      "time_end": "21:00",
-      "id": "107117"
+      "id": "107910"
     },
     {
       "date": "2026-12-23",
@@ -11721,9 +11735,9 @@
       "category_name": "テレビ",
       "title": "テレビ東京系「乃木坂工事中」",
       "member_uids": [],
-      "time_start": "24:15",
-      "time_end": "24:45",
-      "id": "107783"
+      "time_start": "25:15",
+      "time_end": "25:45",
+      "id": "107914"
     },
     {
       "date": "2026-12-27",

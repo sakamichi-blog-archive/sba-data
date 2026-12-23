@@ -1,5 +1,5 @@
 {
-  "count": 453,
+  "count": 455,
   "events": [
     {
       "date": "2026-08-01",
@@ -4742,6 +4742,28 @@
       "member_uids": [],
       "time_start": "25:50",
       "id": "11666"
+    },
+    {
+      "date": "2026-12-28",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "NHK Eテレ「理科チューバーズ」",
+      "member_uids": [
+        "34"
+      ],
+      "time_start": "15:55",
+      "id": "12541"
+    },
+    {
+      "date": "2026-12-28",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "フジテレビ「国民的ヒットの祭典2026」",
+      "member_uids": [
+        "12"
+      ],
+      "time_start": "18:00",
+      "id": "12540"
     },
     {
       "date": "2026-12-28",

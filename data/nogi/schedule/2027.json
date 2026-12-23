@@ -1,5 +1,5 @@
 {
-  "count": 27,
+  "count": 29,
   "events": [
     {
       "date": "2027-01-04",
@@ -179,6 +179,16 @@
     },
     {
       "date": "2027-01-22",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「アップトゥボーイ」森平麗心",
+      "member_uids": [
+        "63110"
+      ],
+      "id": "107912"
+    },
+    {
+      "date": "2027-01-22",
       "category_key": "musical",
       "category_name": "舞台/ミュージカル",
       "title": "「ミュージカル『JUMP』〜ヨルがオちてくるそのマエに〜」五百城 茉央",
@@ -186,6 +196,14 @@
         "55396"
       ],
       "id": "107725"
+    },
+    {
+      "date": "2027-01-22",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「日経エンタテインメント！乃木坂46 Special 2027」",
+      "member_uids": [],
+      "id": "107911"
     },
     {
       "date": "2027-01-23",

@@ -1,6 +1,6790 @@
 {
-  "count": 467,
+  "count": 1123,
   "events": [
+    {
+      "date": "2026-01-01",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「THE TIME,」",
+      "member_uids": [
+        "48"
+      ],
+      "time_start": "05:20",
+      "id": "9477"
+    },
+    {
+      "date": "2026-01-01",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「ゴチャ・まぜっ天国!」",
+      "member_uids": [],
+      "time_start": "25:00",
+      "id": "10663"
+    },
+    {
+      "date": "2026-01-01",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「サクラミーツ」",
+      "member_uids": [
+        "55",
+        "57",
+        "62",
+        "63",
+        "64"
+      ],
+      "time_start": "25:56",
+      "id": "10371"
+    },
+    {
+      "date": "2026-01-02",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「FRIDAY」",
+      "member_uids": [],
+      "id": "8817"
+    },
+    {
+      "date": "2026-01-02",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "守屋 麗奈の誕生日",
+      "member_uids": [
+        "58"
+      ],
+      "id": "3784"
+    },
+    {
+      "date": "2026-01-02",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-01-03",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "TBSラジオ「TALK ABOUT」",
+      "member_uids": [],
+      "time_start": "22:00",
+      "id": "10472"
+    },
+    {
+      "date": "2026-01-04",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「バナナマンのせっかくグルメ！！」",
+      "member_uids": [
+        "48"
+      ],
+      "time_start": "17:00",
+      "id": "11165"
+    },
+    {
+      "date": "2026-01-04",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「櫻坂46の『さ』」",
+      "member_uids": [
+        "64"
+      ],
+      "time_start": "19:00",
+      "id": "10824"
+    },
+    {
+      "date": "2026-01-04",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "ニッポン放送「櫻坂46 こちら有楽町星空放送局」",
+      "member_uids": [
+        "62"
+      ],
+      "time_start": "23:00",
+      "time_end": "23:30",
+      "id": "4570"
+    },
+    {
+      "date": "2026-01-04",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「そこ曲がったら、櫻坂？」",
+      "member_uids": [],
+      "time_start": "24:50",
+      "id": "8762"
+    },
+    {
+      "date": "2026-01-04",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「そこ曲がったら、櫻坂？」見逃し配信",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8785"
+    },
+    {
+      "date": "2026-01-04",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「ちょこさく」",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8793"
+    },
+    {
+      "date": "2026-01-05",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「ラヴィット！」",
+      "member_uids": [
+        "62",
+        "70"
+      ],
+      "time_start": "08:00",
+      "id": "11166"
+    },
+    {
+      "date": "2026-01-06",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-01-08",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「THE TIME,」",
+      "member_uids": [
+        "48"
+      ],
+      "time_start": "05:20",
+      "id": "9477"
+    },
+    {
+      "date": "2026-01-08",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「あざとくて何が悪いの？」",
+      "member_uids": [
+        "46"
+      ],
+      "time_start": "24:51",
+      "id": "11171"
+    },
+    {
+      "date": "2026-01-08",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「ゴチャ・まぜっ天国!」",
+      "member_uids": [],
+      "time_start": "25:00",
+      "id": "10663"
+    },
+    {
+      "date": "2026-01-08",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「サクラミーツ」",
+      "member_uids": [
+        "55",
+        "57",
+        "62",
+        "63",
+        "64"
+      ],
+      "time_start": "25:56",
+      "id": "10371"
+    },
+    {
+      "date": "2026-01-09",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "VOCE公式Instagram「インスタライブ」",
+      "member_uids": [
+        "46"
+      ],
+      "time_start": "16:30",
+      "id": "11173"
+    },
+    {
+      "date": "2026-01-09",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「FRIDAY」",
+      "member_uids": [],
+      "id": "8817"
+    },
+    {
+      "date": "2026-01-09",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-01-09",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "遠藤 理子の誕生日",
+      "member_uids": [
+        "60"
+      ],
+      "id": "7589"
+    },
+    {
+      "date": "2026-01-10",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "TBSラジオ「TALK ABOUT」",
+      "member_uids": [],
+      "time_start": "22:00",
+      "id": "10472"
+    },
+    {
+      "date": "2026-01-10",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "NHK「ザ・グレイテスト・ヒッツ」",
+      "member_uids": [
+        "51"
+      ],
+      "time_start": "23:00",
+      "id": "11172"
+    },
+    {
+      "date": "2026-01-10",
+      "category_key": "shakehands",
+      "category_name": "イベント",
+      "title": "購入者応募抽選企画！13th Single『Unhappy birthday構文』発売記念オンラインミート＆グリート（個別トーク会）",
+      "member_uids": [],
+      "id": "11070"
+    },
+    {
+      "date": "2026-01-11",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「櫻坂46の『さ』」",
+      "member_uids": [
+        "64"
+      ],
+      "time_start": "19:00",
+      "id": "10824"
+    },
+    {
+      "date": "2026-01-11",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "ニッポン放送「櫻坂46 こちら有楽町星空放送局」",
+      "member_uids": [
+        "62"
+      ],
+      "time_start": "23:00",
+      "time_end": "23:30",
+      "id": "4570"
+    },
+    {
+      "date": "2026-01-11",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「そこ曲がったら、櫻坂？」",
+      "member_uids": [],
+      "time_start": "24:50",
+      "id": "8762"
+    },
+    {
+      "date": "2026-01-11",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「そこ曲がったら、櫻坂？」見逃し配信",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8785"
+    },
+    {
+      "date": "2026-01-11",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「ちょこさく」",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8793"
+    },
+    {
+      "date": "2026-01-12",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「炎のチャレンジャー」",
+      "member_uids": [
+        "54",
+        "58",
+        "66"
+      ],
+      "time_start": "18:30",
+      "id": "11143"
+    },
+    {
+      "date": "2026-01-12",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "増本 綺良の誕生日",
+      "member_uids": [
+        "57"
+      ],
+      "id": "3778"
+    },
+    {
+      "date": "2026-01-13",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-01-13",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "石森 璃花の誕生日",
+      "member_uids": [
+        "59"
+      ],
+      "id": "7588"
+    },
+    {
+      "date": "2026-01-15",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「THE TIME,」",
+      "member_uids": [
+        "48"
+      ],
+      "time_start": "05:20",
+      "id": "9477"
+    },
+    {
+      "date": "2026-01-15",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "SHOWROOM配信(石森璃花)",
+      "member_uids": [
+        "59"
+      ],
+      "time_start": "21:00",
+      "id": "11180"
+    },
+    {
+      "date": "2026-01-15",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「ゴチャ・まぜっ天国!」",
+      "member_uids": [],
+      "time_start": "25:00",
+      "id": "10663"
+    },
+    {
+      "date": "2026-01-15",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「サクラミーツ」",
+      "member_uids": [
+        "55",
+        "57",
+        "62",
+        "63",
+        "64"
+      ],
+      "time_start": "25:56",
+      "id": "10371"
+    },
+    {
+      "date": "2026-01-16",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "13th Single『Unhappy birthday構文』配信ミニライブ・アーカイブ配信 メンバー解説付き",
+      "member_uids": [],
+      "time_start": "20:00",
+      "id": "11069"
+    },
+    {
+      "date": "2026-01-16",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「FRIDAY」",
+      "member_uids": [],
+      "id": "8817"
+    },
+    {
+      "date": "2026-01-16",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "「朝日新聞デジタル」",
+      "member_uids": [
+        "72"
+      ],
+      "id": "11194"
+    },
+    {
+      "date": "2026-01-16",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-01-17",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "TBSラジオ「TALK ABOUT」",
+      "member_uids": [],
+      "time_start": "22:00",
+      "id": "10472"
+    },
+    {
+      "date": "2026-01-17",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「CURRY HOUSE CoCo壱番屋 FAN BOOK やっぱりココイチ!」",
+      "member_uids": [],
+      "id": "11195"
+    },
+    {
+      "date": "2026-01-18",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「櫻坂46の『さ』」",
+      "member_uids": [
+        "64"
+      ],
+      "time_start": "19:00",
+      "id": "10824"
+    },
+    {
+      "date": "2026-01-18",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "ニッポン放送「櫻坂46 こちら有楽町星空放送局」",
+      "member_uids": [
+        "62"
+      ],
+      "time_start": "23:00",
+      "time_end": "23:30",
+      "id": "4570"
+    },
+    {
+      "date": "2026-01-18",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「そこ曲がったら、櫻坂？」",
+      "member_uids": [],
+      "time_start": "24:50",
+      "id": "8762"
+    },
+    {
+      "date": "2026-01-18",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「そこ曲がったら、櫻坂？」見逃し配信",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8785"
+    },
+    {
+      "date": "2026-01-18",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「ちょこさく」",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8793"
+    },
+    {
+      "date": "2026-01-19",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「ラヴィット！」",
+      "member_uids": [
+        "64",
+        "77"
+      ],
+      "time_start": "08:00",
+      "id": "11196"
+    },
+    {
+      "date": "2026-01-20",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「ヒューマングルメンタリー オモウマい店」",
+      "member_uids": [
+        "58",
+        "65"
+      ],
+      "time_start": "19:00",
+      "id": "11197"
+    },
+    {
+      "date": "2026-01-20",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "櫻坂チャンネル「松田里奈1st写真集『まつりの時間』発売記念生配信」",
+      "member_uids": [
+        "48"
+      ],
+      "time_start": "20:00",
+      "id": "11205"
+    },
+    {
+      "date": "2026-01-20",
+      "category_key": "media",
+      "category_name": "写真集",
+      "title": "「松田里奈1st写真集『まつりの時間』」",
+      "member_uids": [
+        "48"
+      ],
+      "id": "11030"
+    },
+    {
+      "date": "2026-01-20",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-01-22",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「THE TIME,」",
+      "member_uids": [
+        "48"
+      ],
+      "time_start": "05:20",
+      "id": "9477"
+    },
+    {
+      "date": "2026-01-22",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「有吉の深掘り大調査」",
+      "member_uids": [
+        "48",
+        "64"
+      ],
+      "time_start": "18:25",
+      "id": "11201"
+    },
+    {
+      "date": "2026-01-22",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「あざとくて何が悪いの？」",
+      "member_uids": [
+        "46"
+      ],
+      "time_start": "24:45",
+      "id": "11200"
+    },
+    {
+      "date": "2026-01-22",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「ゴチャ・まぜっ天国!」",
+      "member_uids": [],
+      "time_start": "25:00",
+      "id": "10663"
+    },
+    {
+      "date": "2026-01-22",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「サクラミーツ」",
+      "member_uids": [
+        "55",
+        "57",
+        "62",
+        "63",
+        "64"
+      ],
+      "time_start": "25:56",
+      "id": "10371"
+    },
+    {
+      "date": "2026-01-22",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「VOCE」3月号",
+      "member_uids": [
+        "46",
+        "50"
+      ],
+      "id": "11202"
+    },
+    {
+      "date": "2026-01-22",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「美的」3月号",
+      "member_uids": [
+        "58"
+      ],
+      "id": "11223"
+    },
+    {
+      "date": "2026-01-22",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "山下 瞳月の誕生日",
+      "member_uids": [
+        "69"
+      ],
+      "id": "7598"
+    },
+    {
+      "date": "2026-01-23",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "UNI'S ON AIR公式YouTubeチャンネル「【期間限定公開】UNI'S ON AIR 櫻坂46 四期生登場直前スペシャル！」",
+      "member_uids": [
+        "71",
+        "72",
+        "74",
+        "78"
+      ],
+      "time_start": "19:00",
+      "id": "11206"
+    },
+    {
+      "date": "2026-01-23",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「FRIDAY」",
+      "member_uids": [],
+      "id": "8817"
+    },
+    {
+      "date": "2026-01-23",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-01-24",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "TBSラジオ「TALK ABOUT」",
+      "member_uids": [],
+      "time_start": "22:00",
+      "id": "10472"
+    },
+    {
+      "date": "2026-01-24",
+      "category_key": "event",
+      "category_name": "イベント",
+      "title": "「FUKUOKA MUSIC FES.2026」",
+      "member_uids": [],
+      "id": "10846"
+    },
+    {
+      "date": "2026-01-24",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "勝又 春の誕生日",
+      "member_uids": [
+        "72"
+      ],
+      "id": "10465"
+    },
+    {
+      "date": "2026-01-24",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "目黒 陽色の誕生日",
+      "member_uids": [
+        "76"
+      ],
+      "id": "10469"
+    },
+    {
+      "date": "2026-01-25",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「櫻坂46の『さ』」",
+      "member_uids": [
+        "64"
+      ],
+      "time_start": "19:00",
+      "id": "10824"
+    },
+    {
+      "date": "2026-01-25",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "ニッポン放送「櫻坂46 こちら有楽町星空放送局」",
+      "member_uids": [
+        "62"
+      ],
+      "time_start": "23:00",
+      "time_end": "23:30",
+      "id": "4570"
+    },
+    {
+      "date": "2026-01-25",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「そこ曲がったら、櫻坂？」",
+      "member_uids": [],
+      "time_start": "24:50",
+      "id": "8762"
+    },
+    {
+      "date": "2026-01-25",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「そこ曲がったら、櫻坂？」見逃し配信",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8785"
+    },
+    {
+      "date": "2026-01-25",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「ちょこさく」",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8793"
+    },
+    {
+      "date": "2026-01-25",
+      "category_key": "event",
+      "category_name": "ライブ",
+      "title": "「LAWSON 50th Anniversary presents Special LIVE ～ 櫻坂46 / 日向坂46 ～」",
+      "member_uids": [],
+      "id": "10764"
+    },
+    {
+      "date": "2026-01-27",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-01-28",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「装苑」3月号",
+      "member_uids": [
+        "77"
+      ],
+      "id": "11229"
+    },
+    {
+      "date": "2026-01-29",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「THE TIME,」",
+      "member_uids": [
+        "48"
+      ],
+      "time_start": "05:20",
+      "id": "9477"
+    },
+    {
+      "date": "2026-01-29",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "フジテレビ「この世界は1ダフル」",
+      "member_uids": [
+        "62"
+      ],
+      "time_start": "20:00",
+      "id": "11231"
+    },
+    {
+      "date": "2026-01-29",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "NHK BS「熱血バスケ」",
+      "member_uids": [
+        "54",
+        "59"
+      ],
+      "time_start": "23:45",
+      "id": "11230"
+    },
+    {
+      "date": "2026-01-29",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「ゴチャ・まぜっ天国!」",
+      "member_uids": [],
+      "time_start": "25:00",
+      "id": "10663"
+    },
+    {
+      "date": "2026-01-29",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「サクラミーツ」",
+      "member_uids": [
+        "55",
+        "57",
+        "62",
+        "63",
+        "64"
+      ],
+      "time_start": "25:56",
+      "id": "10371"
+    },
+    {
+      "date": "2026-01-30",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「FRIDAY」",
+      "member_uids": [],
+      "id": "8817"
+    },
+    {
+      "date": "2026-01-30",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「IDOL AND READ 045」",
+      "member_uids": [
+        "73"
+      ],
+      "id": "11232"
+    },
+    {
+      "date": "2026-01-30",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「グラビアチャンピオン」VOL.11",
+      "member_uids": [
+        "63",
+        "67"
+      ],
+      "id": "11238"
+    },
+    {
+      "date": "2026-01-30",
+      "category_key": "event",
+      "category_name": "イベント",
+      "title": "櫻坂46「SAKURAZAKA46 SPORTS FESTIVAL supported by AEON CARD」",
+      "member_uids": [],
+      "id": "11109"
+    },
+    {
+      "date": "2026-01-30",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-01-31",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "TBSラジオ「TALK ABOUT」",
+      "member_uids": [],
+      "time_start": "22:00",
+      "id": "10472"
+    },
+    {
+      "date": "2026-01-31",
+      "category_key": "shakehands",
+      "category_name": "イベント",
+      "title": "13th Single『Unhappy birthday構文』発売記念リアルミート＆グリート（個別トーク会）",
+      "member_uids": [],
+      "id": "11064"
+    },
+    {
+      "date": "2026-01-31",
+      "category_key": "shakehands",
+      "category_name": "イベント",
+      "title": "13th Single『Unhappy birthday構文』購入者応募抽選スペシャルイベント！リアルサイン会",
+      "member_uids": [],
+      "id": "11066"
+    },
+    {
+      "date": "2026-02-01",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「櫻坂46の『さ』」",
+      "member_uids": [
+        "64"
+      ],
+      "time_start": "19:00",
+      "id": "10824"
+    },
+    {
+      "date": "2026-02-01",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "ニッポン放送「櫻坂46 こちら有楽町星空放送局」",
+      "member_uids": [
+        "62"
+      ],
+      "time_start": "23:00",
+      "time_end": "23:30",
+      "id": "4570"
+    },
+    {
+      "date": "2026-02-01",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「そこ曲がったら、櫻坂？」",
+      "member_uids": [],
+      "time_start": "24:50",
+      "id": "8762"
+    },
+    {
+      "date": "2026-02-01",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「そこ曲がったら、櫻坂？」見逃し配信",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8785"
+    },
+    {
+      "date": "2026-02-01",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「ちょこさく」",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8793"
+    },
+    {
+      "date": "2026-02-03",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "櫻坂チャンネル「櫻坂46写真集　櫻撮VOL.01発売記念生配信」",
+      "member_uids": [
+        "58",
+        "51"
+      ],
+      "time_start": "21:00",
+      "id": "11247"
+    },
+    {
+      "date": "2026-02-03",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-02-05",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「THE TIME,」",
+      "member_uids": [
+        "48"
+      ],
+      "time_start": "05:20",
+      "id": "9477"
+    },
+    {
+      "date": "2026-02-05",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「あざとくて何が悪いの？」",
+      "member_uids": [
+        "46"
+      ],
+      "time_start": "24:45",
+      "id": "11248"
+    },
+    {
+      "date": "2026-02-05",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「ゴチャ・まぜっ天国!」",
+      "member_uids": [],
+      "time_start": "25:00",
+      "id": "10663"
+    },
+    {
+      "date": "2026-02-05",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「サクラミーツ」",
+      "member_uids": [
+        "55",
+        "57",
+        "62",
+        "63",
+        "64"
+      ],
+      "time_start": "25:56",
+      "id": "10371"
+    },
+    {
+      "date": "2026-02-06",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「FRIDAY」",
+      "member_uids": [],
+      "id": "8817"
+    },
+    {
+      "date": "2026-02-06",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "松本 和子の誕生日",
+      "member_uids": [
+        "75"
+      ],
+      "id": "10468"
+    },
+    {
+      "date": "2026-02-06",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-02-07",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「いくらかわかる金？」",
+      "member_uids": [
+        "62"
+      ],
+      "time_start": "20:54",
+      "id": "11276"
+    },
+    {
+      "date": "2026-02-07",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "TBSラジオ「TALK ABOUT」",
+      "member_uids": [],
+      "time_start": "22:00",
+      "id": "10472"
+    },
+    {
+      "date": "2026-02-08",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「櫻坂46の『さ』」",
+      "member_uids": [
+        "64"
+      ],
+      "time_start": "19:00",
+      "id": "10824"
+    },
+    {
+      "date": "2026-02-08",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "ニッポン放送「櫻坂46 こちら有楽町星空放送局」",
+      "member_uids": [
+        "62"
+      ],
+      "time_start": "23:00",
+      "time_end": "23:30",
+      "id": "4570"
+    },
+    {
+      "date": "2026-02-08",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "ABCテレビ「山里＆バカリのクイズ！絶滅危惧職人図鑑」",
+      "member_uids": [],
+      "time_start": "24:10",
+      "id": "11277"
+    },
+    {
+      "date": "2026-02-08",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「そこ曲がったら、櫻坂？」",
+      "member_uids": [],
+      "time_start": "24:50",
+      "id": "8762"
+    },
+    {
+      "date": "2026-02-08",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「そこ曲がったら、櫻坂？」見逃し配信",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8785"
+    },
+    {
+      "date": "2026-02-08",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「ちょこさく」",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8793"
+    },
+    {
+      "date": "2026-02-10",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-02-12",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「THE TIME,」",
+      "member_uids": [
+        "48"
+      ],
+      "time_start": "05:20",
+      "id": "9477"
+    },
+    {
+      "date": "2026-02-12",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「あざとくて何が悪いの？」",
+      "member_uids": [
+        "46"
+      ],
+      "time_start": "24:55",
+      "id": "11282"
+    },
+    {
+      "date": "2026-02-12",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「ゴチャ・まぜっ天国!」",
+      "member_uids": [],
+      "time_start": "25:00",
+      "id": "10663"
+    },
+    {
+      "date": "2026-02-12",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「サクラミーツ」",
+      "member_uids": [
+        "55",
+        "57",
+        "62",
+        "63",
+        "64"
+      ],
+      "time_start": "25:56",
+      "id": "10371"
+    },
+    {
+      "date": "2026-02-12",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「ar」3月号",
+      "member_uids": [
+        "50"
+      ],
+      "id": "11283"
+    },
+    {
+      "date": "2026-02-13",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「FRIDAY」",
+      "member_uids": [],
+      "id": "8817"
+    },
+    {
+      "date": "2026-02-13",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-02-14",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "TBSラジオ「TALK ABOUT」",
+      "member_uids": [],
+      "time_start": "22:00",
+      "id": "10472"
+    },
+    {
+      "date": "2026-02-15",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS系「全国ボロいい宿」",
+      "member_uids": [
+        "65",
+        "69"
+      ],
+      "time_start": "15:00",
+      "id": "11284"
+    },
+    {
+      "date": "2026-02-15",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「櫻坂46の『さ』」",
+      "member_uids": [
+        "64"
+      ],
+      "time_start": "19:00",
+      "id": "10824"
+    },
+    {
+      "date": "2026-02-15",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "ニッポン放送「櫻坂46 こちら有楽町星空放送局」",
+      "member_uids": [
+        "62"
+      ],
+      "time_start": "23:00",
+      "time_end": "23:30",
+      "id": "4570"
+    },
+    {
+      "date": "2026-02-15",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「そこ曲がったら、櫻坂？」",
+      "member_uids": [],
+      "time_start": "24:50",
+      "id": "8762"
+    },
+    {
+      "date": "2026-02-15",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「そこ曲がったら、櫻坂？」見逃し配信",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8785"
+    },
+    {
+      "date": "2026-02-15",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「ちょこさく」",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8793"
+    },
+    {
+      "date": "2026-02-15",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "村山 美羽の誕生日",
+      "member_uids": [
+        "68"
+      ],
+      "id": "7597"
+    },
+    {
+      "date": "2026-02-16",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "ABCテレビ「山里＆バカリのクイズ！絶滅危惧職人図鑑」",
+      "member_uids": [],
+      "time_start": "24:10",
+      "id": "11290"
+    },
+    {
+      "date": "2026-02-17",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「ザ！世界仰天ニュース」",
+      "member_uids": [
+        "51"
+      ],
+      "time_start": "21:00",
+      "id": "11291"
+    },
+    {
+      "date": "2026-02-17",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "中嶋 優月の誕生日",
+      "member_uids": [
+        "64"
+      ],
+      "id": "7593"
+    },
+    {
+      "date": "2026-02-17",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-02-18",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「ホリケンのみんなともだち」",
+      "member_uids": [],
+      "time_start": "24:25",
+      "id": "11307"
+    },
+    {
+      "date": "2026-02-18",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「堂前×川北がゆく！大喜利道中膝栗毛」",
+      "member_uids": [],
+      "time_start": "27:05",
+      "id": "11292"
+    },
+    {
+      "date": "2026-02-19",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「THE TIME,」",
+      "member_uids": [
+        "48"
+      ],
+      "time_start": "05:20",
+      "id": "9477"
+    },
+    {
+      "date": "2026-02-19",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「有吉の深掘り大調査」",
+      "member_uids": [
+        "64"
+      ],
+      "time_start": "18:25",
+      "id": "11314"
+    },
+    {
+      "date": "2026-02-19",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「あざとくて何が悪いの？」",
+      "member_uids": [
+        "46"
+      ],
+      "time_start": "24:55",
+      "id": "11312"
+    },
+    {
+      "date": "2026-02-19",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「ゴチャ・まぜっ天国!」",
+      "member_uids": [],
+      "time_start": "25:00",
+      "id": "10663"
+    },
+    {
+      "date": "2026-02-19",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「サクラミーツ」",
+      "member_uids": [
+        "55",
+        "57",
+        "62",
+        "63",
+        "64"
+      ],
+      "time_start": "25:56",
+      "id": "10371"
+    },
+    {
+      "date": "2026-02-20",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「BRODY」4月号",
+      "member_uids": [
+        "54",
+        "57",
+        "48",
+        "69"
+      ],
+      "id": "11293"
+    },
+    {
+      "date": "2026-02-20",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「FRIDAY」",
+      "member_uids": [],
+      "id": "8817"
+    },
+    {
+      "date": "2026-02-20",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-02-21",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "TBSラジオ「TALK ABOUT」",
+      "member_uids": [],
+      "time_start": "22:00",
+      "id": "10472"
+    },
+    {
+      "date": "2026-02-21",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS系「サンデージャポン」",
+      "member_uids": [
+        "72"
+      ],
+      "id": "11321"
+    },
+    {
+      "date": "2026-02-22",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「櫻坂46の『さ』」",
+      "member_uids": [
+        "64"
+      ],
+      "time_start": "19:00",
+      "id": "10824"
+    },
+    {
+      "date": "2026-02-22",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「有吉ぃぃeeeee!そうだ!今からお前んチでゲームしない？」",
+      "member_uids": [
+        "65"
+      ],
+      "time_start": "22:00",
+      "id": "11306"
+    },
+    {
+      "date": "2026-02-22",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "ニッポン放送「櫻坂46 こちら有楽町星空放送局」",
+      "member_uids": [
+        "62"
+      ],
+      "time_start": "23:00",
+      "time_end": "23:30",
+      "id": "4570"
+    },
+    {
+      "date": "2026-02-22",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「そこ曲がったら、櫻坂？」",
+      "member_uids": [],
+      "time_start": "24:50",
+      "id": "8762"
+    },
+    {
+      "date": "2026-02-22",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「そこ曲がったら、櫻坂？」見逃し配信",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8785"
+    },
+    {
+      "date": "2026-02-22",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「ちょこさく」",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8793"
+    },
+    {
+      "date": "2026-02-23",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「ラヴィット！」",
+      "member_uids": [
+        "64"
+      ],
+      "time_start": "08:00",
+      "id": "11245"
+    },
+    {
+      "date": "2026-02-24",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "Spotify「櫻坂46×ビルディバイド -ブライト- トレーディングカードゲーム 応援大使アニメトーク！①」",
+      "member_uids": [
+        "63",
+        "65"
+      ],
+      "id": "11345"
+    },
+    {
+      "date": "2026-02-24",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-02-25",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "櫻坂チャンネル「櫻坂46写真集　櫻撮VOL.01発売記念生配信」",
+      "member_uids": [
+        "65",
+        "69"
+      ],
+      "time_start": "21:00",
+      "id": "11323"
+    },
+    {
+      "date": "2026-02-25",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「堂前×川北がゆく！大喜利道中膝栗毛」",
+      "member_uids": [],
+      "time_start": "26:55",
+      "id": "11354"
+    },
+    {
+      "date": "2026-02-25",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "「京都新聞デジタル」",
+      "member_uids": [
+        "72"
+      ],
+      "id": "11355"
+    },
+    {
+      "date": "2026-02-26",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「THE TIME,」",
+      "member_uids": [
+        "48"
+      ],
+      "time_start": "05:20",
+      "id": "9477"
+    },
+    {
+      "date": "2026-02-26",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "フジテレビ「この世界は1ダフル」",
+      "member_uids": [
+        "62"
+      ],
+      "time_start": "21:00",
+      "id": "11341"
+    },
+    {
+      "date": "2026-02-26",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「あざとくて何が悪いの？」",
+      "member_uids": [
+        "46"
+      ],
+      "time_start": "24:45",
+      "id": "11342"
+    },
+    {
+      "date": "2026-02-26",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「ゴチャ・まぜっ天国!」",
+      "member_uids": [],
+      "time_start": "25:00",
+      "id": "10663"
+    },
+    {
+      "date": "2026-02-26",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「サクラミーツ」",
+      "member_uids": [
+        "55",
+        "57",
+        "62",
+        "63",
+        "64"
+      ],
+      "time_start": "25:56",
+      "id": "10371"
+    },
+    {
+      "date": "2026-02-27",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「FRIDAY」",
+      "member_uids": [],
+      "id": "8817"
+    },
+    {
+      "date": "2026-02-27",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-02-28",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "フジテレビ系「新しいカギ」",
+      "member_uids": [],
+      "time_start": "19:00",
+      "id": "11364"
+    },
+    {
+      "date": "2026-02-28",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "TBSラジオ「TALK ABOUT」",
+      "member_uids": [],
+      "time_start": "22:00",
+      "id": "10472"
+    },
+    {
+      "date": "2026-02-28",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「B.L.T.」4月号",
+      "member_uids": [
+        "47",
+        "66",
+        "70"
+      ],
+      "id": "11361"
+    },
+    {
+      "date": "2026-03-01",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「バナナマンのせっかくグルメ！！」",
+      "member_uids": [
+        "48"
+      ],
+      "time_start": "19:00",
+      "id": "11366"
+    },
+    {
+      "date": "2026-03-01",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「櫻坂46の『さ』」",
+      "member_uids": [
+        "64"
+      ],
+      "time_start": "19:00",
+      "id": "10824"
+    },
+    {
+      "date": "2026-03-01",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「有吉ぃぃeeeee!そうだ!今からお前んチでゲームしない？」",
+      "member_uids": [
+        "63",
+        "64"
+      ],
+      "time_start": "22:00",
+      "id": "11362"
+    },
+    {
+      "date": "2026-03-01",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "ニッポン放送「櫻坂46 こちら有楽町星空放送局」",
+      "member_uids": [
+        "62"
+      ],
+      "time_start": "23:00",
+      "time_end": "23:30",
+      "id": "4570"
+    },
+    {
+      "date": "2026-03-01",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「そこ曲がったら、櫻坂？」",
+      "member_uids": [],
+      "time_start": "24:50",
+      "id": "8762"
+    },
+    {
+      "date": "2026-03-01",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「そこ曲がったら、櫻坂？」見逃し配信",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8785"
+    },
+    {
+      "date": "2026-03-01",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「ちょこさく」",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8793"
+    },
+    {
+      "date": "2026-03-02",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「クイズプレゼンバラエティー Qさま!!」",
+      "member_uids": [
+        "72"
+      ],
+      "time_start": "19:00",
+      "id": "11363"
+    },
+    {
+      "date": "2026-03-03",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "アニプレックスYouTubeチャンネル「 発売直前生配信！櫻坂46×ビルディバイド -ブライト- トレーディングカードゲーム　最新情報一挙公開！ 」",
+      "member_uids": [
+        "48",
+        "50",
+        "59",
+        "62",
+        "63",
+        "65"
+      ],
+      "time_start": "19:00",
+      "id": "11344"
+    },
+    {
+      "date": "2026-03-03",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「りぼん」4月号",
+      "member_uids": [
+        "46"
+      ],
+      "id": "11373"
+    },
+    {
+      "date": "2026-03-03",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-03-04",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「くりぃむクイズ ミラクル9」",
+      "member_uids": [
+        "72"
+      ],
+      "time_start": "19:00",
+      "id": "11371"
+    },
+    {
+      "date": "2026-03-05",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「THE TIME,」",
+      "member_uids": [
+        "48"
+      ],
+      "time_start": "05:20",
+      "id": "9477"
+    },
+    {
+      "date": "2026-03-05",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「有吉の深掘り大調査」",
+      "member_uids": [
+        "65"
+      ],
+      "time_start": "18:25",
+      "id": "11372"
+    },
+    {
+      "date": "2026-03-05",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「ゴチャ・まぜっ天国!」",
+      "member_uids": [],
+      "time_start": "25:00",
+      "id": "10663"
+    },
+    {
+      "date": "2026-03-05",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「サクラミーツ」",
+      "member_uids": [
+        "55",
+        "57",
+        "62",
+        "63",
+        "64"
+      ],
+      "time_start": "25:56",
+      "id": "10371"
+    },
+    {
+      "date": "2026-03-06",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「FRIDAY」",
+      "member_uids": [],
+      "id": "8817"
+    },
+    {
+      "date": "2026-03-06",
+      "category_key": "media",
+      "category_name": "映画",
+      "title": "「GEMNIBUS vol.2『ソニックビート』」",
+      "member_uids": [
+        "51"
+      ],
+      "id": "11387"
+    },
+    {
+      "date": "2026-03-06",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「路地裏ホテル」",
+      "member_uids": [
+        "59",
+        "60",
+        "61",
+        "62",
+        "63",
+        "64",
+        "65",
+        "66",
+        "67",
+        "68",
+        "69"
+      ],
+      "id": "11347"
+    },
+    {
+      "date": "2026-03-06",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-03-07",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS系「王様のブランチ」",
+      "member_uids": [
+        "46",
+        "47",
+        "48",
+        "65",
+        "70",
+        "73"
+      ],
+      "time_start": "09:30",
+      "id": "11392"
+    },
+    {
+      "date": "2026-03-07",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "TBSラジオ「TALK ABOUT」",
+      "member_uids": [],
+      "time_start": "22:00",
+      "id": "10472"
+    },
+    {
+      "date": "2026-03-08",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ『WBC詳報「日本×韓国」』",
+      "member_uids": [],
+      "time_start": "09:25",
+      "id": "11400"
+    },
+    {
+      "date": "2026-03-08",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS系「サンデージャポン」",
+      "member_uids": [
+        "72"
+      ],
+      "time_start": "09:54",
+      "id": "11397"
+    },
+    {
+      "date": "2026-03-08",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "FMヨコハマ「Sunday ride with ken」",
+      "member_uids": [
+        "54",
+        "46"
+      ],
+      "time_start": "12:00",
+      "id": "11385"
+    },
+    {
+      "date": "2026-03-08",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「櫻坂46の『さ』」",
+      "member_uids": [
+        "64"
+      ],
+      "time_start": "19:00",
+      "id": "10824"
+    },
+    {
+      "date": "2026-03-08",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "ニッポン放送「櫻坂46 こちら有楽町星空放送局」",
+      "member_uids": [
+        "62"
+      ],
+      "time_start": "23:00",
+      "time_end": "23:30",
+      "id": "4570"
+    },
+    {
+      "date": "2026-03-08",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「そこ曲がったら、櫻坂？」",
+      "member_uids": [],
+      "time_start": "24:50",
+      "id": "8762"
+    },
+    {
+      "date": "2026-03-08",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「そこ曲がったら、櫻坂？」見逃し配信",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8785"
+    },
+    {
+      "date": "2026-03-08",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「ちょこさく」",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8793"
+    },
+    {
+      "date": "2026-03-09",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「ラヴィット！」",
+      "member_uids": [
+        "58",
+        "62",
+        "72"
+      ],
+      "time_start": "08:00",
+      "id": "11398"
+    },
+    {
+      "date": "2026-03-09",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "稲熊 ひなの誕生日",
+      "member_uids": [
+        "71"
+      ],
+      "id": "10464"
+    },
+    {
+      "date": "2026-03-10",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "NHK総合「うたコン」",
+      "member_uids": [],
+      "time_start": "19:57",
+      "id": "11393"
+    },
+    {
+      "date": "2026-03-10",
+      "category_key": "media",
+      "category_name": "WEB",
+      "title": "WEBメディア「AERA DIGITAL」",
+      "member_uids": [
+        "72"
+      ],
+      "id": "11409"
+    },
+    {
+      "date": "2026-03-10",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「5th YEAR ANNIVERSARY LIVE」COUNTDOWN MOVIE",
+      "member_uids": [],
+      "id": "11415"
+    },
+    {
+      "date": "2026-03-10",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-03-11",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「ラヴィット！」",
+      "member_uids": [
+        "54",
+        "62"
+      ],
+      "time_start": "08:00",
+      "id": "11408"
+    },
+    {
+      "date": "2026-03-11",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "14th Single 『The growing up train』リリースパーティー",
+      "member_uids": [
+        "46",
+        "47",
+        "65",
+        "68",
+        "70",
+        "72"
+      ],
+      "time_start": "21:00",
+      "id": "11405"
+    },
+    {
+      "date": "2026-03-11",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊少年マガジン」15号",
+      "member_uids": [
+        "47"
+      ],
+      "id": "11399"
+    },
+    {
+      "date": "2026-03-11",
+      "category_key": "release",
+      "category_name": "リリース",
+      "title": "14th Single『The growing up train』",
+      "member_uids": [],
+      "id": "11234"
+    },
+    {
+      "date": "2026-03-11",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「5th YEAR ANNIVERSARY LIVE」COUNTDOWN MOVIE",
+      "member_uids": [],
+      "id": "11415"
+    },
+    {
+      "date": "2026-03-12",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「THE TIME,」",
+      "member_uids": [
+        "48"
+      ],
+      "time_start": "05:20",
+      "id": "9477"
+    },
+    {
+      "date": "2026-03-12",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "TOKYO FM「SCHOOL OF LOCK!」",
+      "member_uids": [
+        "47",
+        "51"
+      ],
+      "time_start": "22:00",
+      "id": "11417"
+    },
+    {
+      "date": "2026-03-12",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「ゴチャ・まぜっ天国!」",
+      "member_uids": [],
+      "time_start": "25:00",
+      "id": "10663"
+    },
+    {
+      "date": "2026-03-12",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「サクラミーツ」",
+      "member_uids": [
+        "55",
+        "57",
+        "62",
+        "63",
+        "64"
+      ],
+      "time_start": "25:56",
+      "id": "10371"
+    },
+    {
+      "date": "2026-03-12",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「5th YEAR ANNIVERSARY LIVE」COUNTDOWN MOVIE",
+      "member_uids": [],
+      "id": "11415"
+    },
+    {
+      "date": "2026-03-13",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日系「MUSIC STATION」",
+      "member_uids": [],
+      "time_start": "21:00",
+      "id": "11407"
+    },
+    {
+      "date": "2026-03-13",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「FRIDAY」",
+      "member_uids": [],
+      "id": "8817"
+    },
+    {
+      "date": "2026-03-13",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「5th YEAR ANNIVERSARY LIVE」COUNTDOWN MOVIE",
+      "member_uids": [],
+      "id": "11415"
+    },
+    {
+      "date": "2026-03-13",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-03-14",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "櫻坂チャンネル「櫻坂46写真集　櫻撮VOL.01発売記念生配信 出演・大園玲／森田ひかる」",
+      "member_uids": [
+        "54",
+        "50"
+      ],
+      "time_start": "21:00",
+      "id": "11419"
+    },
+    {
+      "date": "2026-03-14",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "TBSラジオ「TALK ABOUT」",
+      "member_uids": [],
+      "time_start": "22:00",
+      "id": "10472"
+    },
+    {
+      "date": "2026-03-14",
+      "category_key": "event",
+      "category_name": "イベント",
+      "title": "「第42回 マイナビ 東京ガールズコレクション 2026 SPRING/SUMMER」",
+      "member_uids": [
+        "46",
+        "47",
+        "58",
+        "51",
+        "65"
+      ],
+      "id": "11305"
+    },
+    {
+      "date": "2026-03-14",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「5th YEAR ANNIVERSARY LIVE」COUNTDOWN MOVIE",
+      "member_uids": [],
+      "id": "11415"
+    },
+    {
+      "date": "2026-03-15",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "FMヨコハマ「Sunday ride with ken」",
+      "member_uids": [
+        "54",
+        "46"
+      ],
+      "time_start": "12:00",
+      "id": "11386"
+    },
+    {
+      "date": "2026-03-15",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「櫻坂46の『さ』」",
+      "member_uids": [
+        "64"
+      ],
+      "time_start": "19:00",
+      "id": "10824"
+    },
+    {
+      "date": "2026-03-15",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "ニッポン放送「櫻坂46 こちら有楽町星空放送局」",
+      "member_uids": [
+        "62"
+      ],
+      "time_start": "23:00",
+      "time_end": "23:30",
+      "id": "4570"
+    },
+    {
+      "date": "2026-03-15",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「そこ曲がったら、櫻坂？」",
+      "member_uids": [],
+      "time_start": "24:50",
+      "id": "8762"
+    },
+    {
+      "date": "2026-03-15",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「そこ曲がったら、櫻坂？」見逃し配信",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8785"
+    },
+    {
+      "date": "2026-03-15",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「ちょこさく」",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8793"
+    },
+    {
+      "date": "2026-03-15",
+      "category_key": "shakehands",
+      "category_name": "イベント",
+      "title": "14thシングル『The growing up train』発売記念 オンラインミート＆グリート（個別トーク会）",
+      "member_uids": [],
+      "id": "11294"
+    },
+    {
+      "date": "2026-03-15",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「5th YEAR ANNIVERSARY LIVE」COUNTDOWN MOVIE",
+      "member_uids": [],
+      "id": "11415"
+    },
+    {
+      "date": "2026-03-16",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「ラヴィット！」",
+      "member_uids": [
+        "62"
+      ],
+      "time_start": "08:00",
+      "id": "11426"
+    },
+    {
+      "date": "2026-03-16",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS系「CDTVライブ！ライブ！」",
+      "member_uids": [],
+      "time_start": "19:00",
+      "id": "11406"
+    },
+    {
+      "date": "2026-03-16",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「EX大衆」4月号",
+      "member_uids": [
+        "54",
+        "63",
+        "64",
+        "70",
+        "73",
+        "74"
+      ],
+      "id": "11435"
+    },
+    {
+      "date": "2026-03-16",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「5th YEAR ANNIVERSARY LIVE」COUNTDOWN MOVIE",
+      "member_uids": [],
+      "id": "11415"
+    },
+    {
+      "date": "2026-03-17",
+      "category_key": "media",
+      "category_name": "写真集",
+      "title": "「櫻撮VOL.01」",
+      "member_uids": [],
+      "id": "11222"
+    },
+    {
+      "date": "2026-03-17",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「5th YEAR ANNIVERSARY LIVE」COUNTDOWN MOVIE",
+      "member_uids": [],
+      "id": "11415"
+    },
+    {
+      "date": "2026-03-17",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-03-18",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "SPACE SHOWER  TV「独占放送！FUKUOKA MUSIC FES.2026 supported by Olive」",
+      "member_uids": [],
+      "time_start": "22:00",
+      "id": "11436"
+    },
+    {
+      "date": "2026-03-18",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "「京都新聞デジタル」",
+      "member_uids": [
+        "72"
+      ],
+      "id": "11451"
+    },
+    {
+      "date": "2026-03-18",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「5th YEAR ANNIVERSARY LIVE」COUNTDOWN MOVIE",
+      "member_uids": [],
+      "id": "11415"
+    },
+    {
+      "date": "2026-03-19",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「THE TIME,」",
+      "member_uids": [
+        "48"
+      ],
+      "time_start": "05:20",
+      "id": "9477"
+    },
+    {
+      "date": "2026-03-19",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「プレバト！！」",
+      "member_uids": [
+        "72"
+      ],
+      "time_start": "19:00",
+      "id": "11437"
+    },
+    {
+      "date": "2026-03-19",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "フジテレビ「この世界は1ダフル」",
+      "member_uids": [
+        "60"
+      ],
+      "time_start": "21:00",
+      "id": "11452"
+    },
+    {
+      "date": "2026-03-19",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「あざとくて何が悪いの？」",
+      "member_uids": [
+        "46"
+      ],
+      "time_start": "24:45",
+      "id": "11439"
+    },
+    {
+      "date": "2026-03-19",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「ゴチャ・まぜっ天国!」",
+      "member_uids": [],
+      "time_start": "25:00",
+      "id": "10663"
+    },
+    {
+      "date": "2026-03-19",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「サクラミーツ」",
+      "member_uids": [
+        "55",
+        "57",
+        "62",
+        "63",
+        "64"
+      ],
+      "time_start": "25:56",
+      "id": "10371"
+    },
+    {
+      "date": "2026-03-19",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊少年チャンピオン」16号",
+      "member_uids": [
+        "65"
+      ],
+      "id": "11438"
+    },
+    {
+      "date": "2026-03-19",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「5th YEAR ANNIVERSARY LIVE」COUNTDOWN MOVIE",
+      "member_uids": [],
+      "id": "11415"
+    },
+    {
+      "date": "2026-03-20",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「FRIDAY」",
+      "member_uids": [],
+      "id": "8817"
+    },
+    {
+      "date": "2026-03-20",
+      "category_key": "goods",
+      "category_name": "グッズ",
+      "title": "「櫻坂46×ビルディバイド -ブライト-」トレーディングカードゲーム",
+      "member_uids": [],
+      "id": "10887"
+    },
+    {
+      "date": "2026-03-20",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「5th YEAR ANNIVERSARY LIVE」COUNTDOWN MOVIE",
+      "member_uids": [],
+      "id": "11415"
+    },
+    {
+      "date": "2026-03-20",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-03-21",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "TBSラジオ「TALK ABOUT」",
+      "member_uids": [],
+      "time_start": "22:00",
+      "id": "10472"
+    },
+    {
+      "date": "2026-03-21",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「MAQUIA」5月号",
+      "member_uids": [
+        "58"
+      ],
+      "id": "11453"
+    },
+    {
+      "date": "2026-03-21",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「5th YEAR ANNIVERSARY LIVE」COUNTDOWN MOVIE",
+      "member_uids": [],
+      "id": "11415"
+    },
+    {
+      "date": "2026-03-22",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「櫻坂46の『さ』」",
+      "member_uids": [
+        "64"
+      ],
+      "time_start": "19:00",
+      "id": "10824"
+    },
+    {
+      "date": "2026-03-22",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "ニッポン放送「櫻坂46 こちら有楽町星空放送局」",
+      "member_uids": [
+        "62"
+      ],
+      "time_start": "23:00",
+      "time_end": "23:30",
+      "id": "4570"
+    },
+    {
+      "date": "2026-03-22",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「そこ曲がったら、櫻坂？」",
+      "member_uids": [],
+      "time_start": "24:50",
+      "id": "8762"
+    },
+    {
+      "date": "2026-03-22",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「そこ曲がったら、櫻坂？」見逃し配信",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8785"
+    },
+    {
+      "date": "2026-03-22",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「ちょこさく」",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8793"
+    },
+    {
+      "date": "2026-03-22",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「5th YEAR ANNIVERSARY LIVE」COUNTDOWN MOVIE",
+      "member_uids": [],
+      "id": "11415"
+    },
+    {
+      "date": "2026-03-23",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「ViVi」5月号",
+      "member_uids": [
+        "47",
+        "51"
+      ],
+      "id": "11454"
+    },
+    {
+      "date": "2026-03-23",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「5th YEAR ANNIVERSARY LIVE」COUNTDOWN MOVIE",
+      "member_uids": [],
+      "id": "11415"
+    },
+    {
+      "date": "2026-03-24",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「ヒューマングルメンタリー オモウマい店」",
+      "member_uids": [
+        "48",
+        "70"
+      ],
+      "time_start": "19:00",
+      "id": "11460"
+    },
+    {
+      "date": "2026-03-24",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「B.L.T.graduation2026中学・高校卒業」",
+      "member_uids": [
+        "74"
+      ],
+      "id": "11461"
+    },
+    {
+      "date": "2026-03-24",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「5th YEAR ANNIVERSARY LIVE」COUNTDOWN MOVIE",
+      "member_uids": [],
+      "id": "11415"
+    },
+    {
+      "date": "2026-03-24",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-03-25",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊少年サンデー」17号",
+      "member_uids": [
+        "69"
+      ],
+      "id": "11473"
+    },
+    {
+      "date": "2026-03-25",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「5th YEAR ANNIVERSARY LIVE」COUNTDOWN MOVIE",
+      "member_uids": [],
+      "id": "11415"
+    },
+    {
+      "date": "2026-03-26",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「THE TIME,」",
+      "member_uids": [
+        "48"
+      ],
+      "time_start": "05:20",
+      "id": "9477"
+    },
+    {
+      "date": "2026-03-26",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ系「秘密のケンミンSHOW極」",
+      "member_uids": [
+        "48"
+      ],
+      "time_start": "19:00",
+      "id": "11474"
+    },
+    {
+      "date": "2026-03-26",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「あざとくて何が悪いの？」",
+      "member_uids": [
+        "46"
+      ],
+      "time_start": "24:45",
+      "id": "11477"
+    },
+    {
+      "date": "2026-03-26",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「ゴチャ・まぜっ天国!」",
+      "member_uids": [],
+      "time_start": "25:00",
+      "id": "10663"
+    },
+    {
+      "date": "2026-03-26",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「サクラミーツ」",
+      "member_uids": [
+        "55",
+        "57",
+        "62",
+        "63",
+        "64"
+      ],
+      "time_start": "25:56",
+      "id": "10371"
+    },
+    {
+      "date": "2026-03-26",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「5th YEAR ANNIVERSARY LIVE」COUNTDOWN MOVIE",
+      "member_uids": [],
+      "id": "11415"
+    },
+    {
+      "date": "2026-03-27",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「FRIDAY」",
+      "member_uids": [],
+      "id": "8817"
+    },
+    {
+      "date": "2026-03-27",
+      "category_key": "other",
+      "category_name": "その他",
+      "title": "「サクラミーツカフェin SHIBUYA109」",
+      "member_uids": [],
+      "id": "11394"
+    },
+    {
+      "date": "2026-03-27",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「5th YEAR ANNIVERSARY LIVE」COUNTDOWN MOVIE",
+      "member_uids": [],
+      "id": "11415"
+    },
+    {
+      "date": "2026-03-27",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-03-28",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「いくらかわかる金？」",
+      "member_uids": [
+        "48"
+      ],
+      "time_start": "20:54",
+      "id": "11475"
+    },
+    {
+      "date": "2026-03-28",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "TBSラジオ「TALK ABOUT」",
+      "member_uids": [],
+      "time_start": "22:00",
+      "id": "10472"
+    },
+    {
+      "date": "2026-03-28",
+      "category_key": "event",
+      "category_name": "イベント",
+      "title": "「AnimeJapan2026」",
+      "member_uids": [
+        "48",
+        "50",
+        "59",
+        "62",
+        "63",
+        "64",
+        "65"
+      ],
+      "id": "11384"
+    },
+    {
+      "date": "2026-03-28",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「5th YEAR ANNIVERSARY LIVE」COUNTDOWN MOVIE",
+      "member_uids": [],
+      "id": "11415"
+    },
+    {
+      "date": "2026-03-29",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "文化放送「櫻坂46の『さ』」",
+      "member_uids": [
+        "64"
+      ],
+      "time_start": "19:00",
+      "id": "10824"
+    },
+    {
+      "date": "2026-03-29",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「有吉ぃぃeeeee!そうだ!今からお前んチでゲームしない？」",
+      "member_uids": [
+        "63",
+        "64"
+      ],
+      "time_start": "22:00",
+      "id": "11476"
+    },
+    {
+      "date": "2026-03-29",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "ニッポン放送「櫻坂46 こちら有楽町星空放送局」",
+      "member_uids": [
+        "62"
+      ],
+      "time_start": "23:00",
+      "time_end": "23:30",
+      "id": "4570"
+    },
+    {
+      "date": "2026-03-29",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「そこ曲がったら、櫻坂？」",
+      "member_uids": [],
+      "time_start": "24:50",
+      "id": "8762"
+    },
+    {
+      "date": "2026-03-29",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「そこ曲がったら、櫻坂？」見逃し配信",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8785"
+    },
+    {
+      "date": "2026-03-29",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「ちょこさく」",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8793"
+    },
+    {
+      "date": "2026-03-29",
+      "category_key": "shakehands",
+      "category_name": "イベント",
+      "title": "14thシングル『The growing up train』発売記念 オンラインミート＆グリート（個別トーク会）",
+      "member_uids": [],
+      "id": "11294"
+    },
+    {
+      "date": "2026-03-29",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「5th YEAR ANNIVERSARY LIVE」COUNTDOWN MOVIE",
+      "member_uids": [],
+      "id": "11415"
+    },
+    {
+      "date": "2026-03-30",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「5th YEAR ANNIVERSARY LIVE」COUNTDOWN MOVIE",
+      "member_uids": [],
+      "id": "11415"
+    },
+    {
+      "date": "2026-03-31",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「Top Yell NEO 2026 SPRING」",
+      "member_uids": [
+        "71",
+        "72",
+        "78"
+      ],
+      "id": "11478"
+    },
+    {
+      "date": "2026-03-31",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「5th YEAR ANNIVERSARY LIVE」COUNTDOWN MOVIE",
+      "member_uids": [],
+      "id": "11415"
+    },
+    {
+      "date": "2026-03-31",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-04-01",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "MRT宮崎放送「わけもん！！」",
+      "member_uids": [
+        "48"
+      ],
+      "time_start": "19:00",
+      "id": "11517"
+    },
+    {
+      "date": "2026-04-01",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「5th YEAR ANNIVERSARY LIVE」COUNTDOWN MOVIE",
+      "member_uids": [],
+      "id": "11416"
+    },
+    {
+      "date": "2026-04-02",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「THE TIME,」",
+      "member_uids": [
+        "48"
+      ],
+      "time_start": "05:20",
+      "id": "9477"
+    },
+    {
+      "date": "2026-04-02",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「ゴチャ・まぜっ天国!」",
+      "member_uids": [],
+      "time_start": "25:00",
+      "id": "10663"
+    },
+    {
+      "date": "2026-04-02",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「サクラミーツ」",
+      "member_uids": [
+        "55",
+        "57",
+        "62",
+        "63",
+        "64"
+      ],
+      "time_start": "25:56",
+      "id": "10371"
+    },
+    {
+      "date": "2026-04-02",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「5th YEAR ANNIVERSARY LIVE」COUNTDOWN MOVIE",
+      "member_uids": [],
+      "id": "11416"
+    },
+    {
+      "date": "2026-04-03",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "SHOWROOM配信(遠藤理子、小田倉麗奈)",
+      "member_uids": [
+        "60",
+        "61"
+      ],
+      "time_start": "20:00",
+      "id": "11527"
+    },
+    {
+      "date": "2026-04-03",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「FRIDAY」",
+      "member_uids": [],
+      "id": "8817"
+    },
+    {
+      "date": "2026-04-03",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「5th YEAR ANNIVERSARY LIVE」COUNTDOWN MOVIE",
+      "member_uids": [],
+      "id": "11416"
+    },
+    {
+      "date": "2026-04-03",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-04-04",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "フジテレビ「MUSIC FAIR」",
+      "member_uids": [],
+      "time_start": "18:00",
+      "id": "11498"
+    },
+    {
+      "date": "2026-04-04",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「池上彰のニュース そうだったのか!!」",
+      "member_uids": [
+        "61"
+      ],
+      "time_start": "18:30",
+      "id": "11512"
+    },
+    {
+      "date": "2026-04-04",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "TBSラジオ「TALK ABOUT」",
+      "member_uids": [],
+      "time_start": "22:00",
+      "id": "10472"
+    },
+    {
+      "date": "2026-04-04",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "NHK総合「Venue101」",
+      "member_uids": [],
+      "time_start": "23:00",
+      "id": "11499"
+    },
+    {
+      "date": "2026-04-04",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「大丸愛は選択する」",
+      "member_uids": [
+        "58"
+      ],
+      "time_start": "24:30",
+      "id": "11513"
+    },
+    {
+      "date": "2026-04-04",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「日経エンタテインメント！」",
+      "member_uids": [
+        "54"
+      ],
+      "id": "11514"
+    },
+    {
+      "date": "2026-04-04",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「5th YEAR ANNIVERSARY LIVE」COUNTDOWN MOVIE",
+      "member_uids": [],
+      "id": "11416"
+    },
+    {
+      "date": "2026-04-05",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "MBS/TBS系「『夜桜さんちの大作戦』第2期直前スペシャルさくら満開ミッション（仮）」",
+      "member_uids": [
+        "48",
+        "50",
+        "63",
+        "65"
+      ],
+      "time_start": "17:00",
+      "id": "11396"
+    },
+    {
+      "date": "2026-04-05",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「有吉ぃぃeeeee!そうだ!今からお前んチでゲームしない？」",
+      "member_uids": [
+        "62"
+      ],
+      "time_start": "22:00",
+      "id": "11515"
+    },
+    {
+      "date": "2026-04-05",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "ニッポン放送「櫻坂46 こちら有楽町星空放送局」",
+      "member_uids": [
+        "62"
+      ],
+      "time_start": "23:00",
+      "time_end": "23:30",
+      "id": "4570"
+    },
+    {
+      "date": "2026-04-05",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「そこ曲がったら、櫻坂？」",
+      "member_uids": [],
+      "time_start": "24:50",
+      "id": "8762"
+    },
+    {
+      "date": "2026-04-05",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「そこ曲がったら、櫻坂？」見逃し配信",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8785"
+    },
+    {
+      "date": "2026-04-05",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「ちょこさく」",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8793"
+    },
+    {
+      "date": "2026-04-05",
+      "category_key": "shakehands",
+      "category_name": "イベント",
+      "title": "14thシングル『The growing up train』発売記念 オンラインミート＆グリート（個別トーク会）",
+      "member_uids": [],
+      "id": "11295"
+    },
+    {
+      "date": "2026-04-05",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「5th YEAR ANNIVERSARY LIVE」COUNTDOWN MOVIE",
+      "member_uids": [],
+      "id": "11416"
+    },
+    {
+      "date": "2026-04-06",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「ラヴィット！」",
+      "member_uids": [
+        "64"
+      ],
+      "time_start": "08:00",
+      "id": "11528"
+    },
+    {
+      "date": "2026-04-06",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「5th YEAR ANNIVERSARY LIVE」COUNTDOWN MOVIE",
+      "member_uids": [],
+      "id": "11416"
+    },
+    {
+      "date": "2026-04-07",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "櫻坂46 LIVE Blu-ray & DVD『5th TOUR 2025 “Addiction” TOUR FINAL at KYOCERA DOME OSAKA』発売記念リリースパーティー",
+      "member_uids": [],
+      "time_start": "19:00",
+      "id": "11518"
+    },
+    {
+      "date": "2026-04-07",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「林修の今知りたいでしょ！」",
+      "member_uids": [
+        "72"
+      ],
+      "time_start": "20:10",
+      "id": "11516"
+    },
+    {
+      "date": "2026-04-07",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「5th YEAR ANNIVERSARY LIVE」COUNTDOWN MOVIE",
+      "member_uids": [],
+      "id": "11416"
+    },
+    {
+      "date": "2026-04-07",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-04-08",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「ラヴィット！」",
+      "member_uids": [
+        "62"
+      ],
+      "time_start": "08:00",
+      "id": "11537"
+    },
+    {
+      "date": "2026-04-08",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "スペースシャワーTV「櫻坂46『5th YEAR ANNIVERSARY LIVE』開催直前！福フェスSPECIAL EDITION」",
+      "member_uids": [],
+      "time_start": "22:00",
+      "id": "11480"
+    },
+    {
+      "date": "2026-04-08",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「anan」No.2491",
+      "member_uids": [
+        "53",
+        "54",
+        "55",
+        "56",
+        "46",
+        "47",
+        "57",
+        "48",
+        "50",
+        "58",
+        "51",
+        "59",
+        "60",
+        "61",
+        "62",
+        "63",
+        "64",
+        "65",
+        "66",
+        "67",
+        "68",
+        "69",
+        "70",
+        "71",
+        "72",
+        "73",
+        "74",
+        "75",
+        "76",
+        "77",
+        "78"
+      ],
+      "id": "11519"
+    },
+    {
+      "date": "2026-04-08",
+      "category_key": "release",
+      "category_name": "リリース",
+      "title": "LIVE Blu-ray＆DVD『5th TOUR 2025 “Addiction” TOUR FINAL at KYOCERA DOME OSAKA』",
+      "member_uids": [],
+      "id": "11346"
+    },
+    {
+      "date": "2026-04-08",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「5th YEAR ANNIVERSARY LIVE」COUNTDOWN MOVIE",
+      "member_uids": [],
+      "id": "11416"
+    },
+    {
+      "date": "2026-04-09",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「THE TIME,」",
+      "member_uids": [
+        "48"
+      ],
+      "time_start": "05:20",
+      "id": "9477"
+    },
+    {
+      "date": "2026-04-09",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「ゴチャ・まぜっ天国!」",
+      "member_uids": [],
+      "time_start": "25:00",
+      "id": "10663"
+    },
+    {
+      "date": "2026-04-09",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「サクラミーツ」",
+      "member_uids": [
+        "55",
+        "57",
+        "62",
+        "63",
+        "64"
+      ],
+      "time_start": "25:56",
+      "id": "10371"
+    },
+    {
+      "date": "2026-04-09",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「BOMB」5月号",
+      "member_uids": [
+        "66",
+        "67"
+      ],
+      "id": "11538"
+    },
+    {
+      "date": "2026-04-09",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「日経エンタテインメント！櫻坂46 Special 2026」",
+      "member_uids": [],
+      "id": "11539"
+    },
+    {
+      "date": "2026-04-09",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「5th YEAR ANNIVERSARY LIVE」COUNTDOWN MOVIE",
+      "member_uids": [],
+      "id": "11416"
+    },
+    {
+      "date": "2026-04-10",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「FRIDAY」",
+      "member_uids": [],
+      "id": "8817"
+    },
+    {
+      "date": "2026-04-10",
+      "category_key": "media",
+      "category_name": "新聞",
+      "title": "「スポーツ報知」",
+      "member_uids": [],
+      "id": "11550"
+    },
+    {
+      "date": "2026-04-10",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「5th YEAR ANNIVERSARY LIVE」COUNTDOWN MOVIE",
+      "member_uids": [],
+      "id": "11416"
+    },
+    {
+      "date": "2026-04-10",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-04-11",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "NHK Eテレ「沼にハマってきいてみた」",
+      "member_uids": [
+        "46"
+      ],
+      "time_start": "20:00",
+      "id": "11542"
+    },
+    {
+      "date": "2026-04-11",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「いくらかわかる金？」",
+      "member_uids": [
+        "48"
+      ],
+      "time_start": "20:54",
+      "id": "11543"
+    },
+    {
+      "date": "2026-04-11",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "TBSラジオ「TALK ABOUT」",
+      "member_uids": [],
+      "time_start": "22:00",
+      "id": "10472"
+    },
+    {
+      "date": "2026-04-11",
+      "category_key": "event",
+      "category_name": "イベント",
+      "title": "「5th YEAR ANNIVERSARY LIVE」",
+      "member_uids": [
+        "53",
+        "54",
+        "55",
+        "56",
+        "46",
+        "47",
+        "57",
+        "48",
+        "50",
+        "58",
+        "51",
+        "59",
+        "60",
+        "61",
+        "62",
+        "63",
+        "64",
+        "65",
+        "66",
+        "67",
+        "68",
+        "69",
+        "70",
+        "71",
+        "72",
+        "73",
+        "74",
+        "75",
+        "76",
+        "77",
+        "78"
+      ],
+      "id": "10963"
+    },
+    {
+      "date": "2026-04-11",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「ar」5月号",
+      "member_uids": [
+        "50"
+      ],
+      "id": "11544"
+    },
+    {
+      "date": "2026-04-11",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「sweet」5月号",
+      "member_uids": [
+        "58"
+      ],
+      "id": "11540"
+    },
+    {
+      "date": "2026-04-11",
+      "category_key": "media",
+      "category_name": "新聞",
+      "title": "「スポーツ報知 櫻坂46 特別一面新聞」",
+      "member_uids": [
+        "46",
+        "47"
+      ],
+      "id": "11541"
+    },
+    {
+      "date": "2026-04-12",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "MBS/TBS系『夜桜さんちの大作戦』第2期",
+      "member_uids": [],
+      "time_start": "17:00",
+      "id": "11395"
+    },
+    {
+      "date": "2026-04-12",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「有吉ぃぃeeeee！そうだ!今からお前んチでゲームしない？」",
+      "member_uids": [
+        "64"
+      ],
+      "time_start": "22:00",
+      "id": "11545"
+    },
+    {
+      "date": "2026-04-12",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "ニッポン放送「櫻坂46 こちら有楽町星空放送局」",
+      "member_uids": [
+        "62"
+      ],
+      "time_start": "23:00",
+      "time_end": "23:30",
+      "id": "4570"
+    },
+    {
+      "date": "2026-04-12",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「そこ曲がったら、櫻坂？」",
+      "member_uids": [],
+      "time_start": "24:50",
+      "id": "8762"
+    },
+    {
+      "date": "2026-04-12",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「そこ曲がったら、櫻坂？」見逃し配信",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8785"
+    },
+    {
+      "date": "2026-04-12",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「ちょこさく」",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8793"
+    },
+    {
+      "date": "2026-04-12",
+      "category_key": "event",
+      "category_name": "イベント",
+      "title": "「5th YEAR ANNIVERSARY LIVE」",
+      "member_uids": [
+        "53",
+        "54",
+        "55",
+        "56",
+        "46",
+        "47",
+        "57",
+        "48",
+        "50",
+        "58",
+        "51",
+        "59",
+        "60",
+        "61",
+        "62",
+        "63",
+        "64",
+        "65",
+        "66",
+        "67",
+        "68",
+        "69",
+        "70",
+        "71",
+        "72",
+        "73",
+        "74",
+        "75",
+        "76",
+        "77",
+        "78"
+      ],
+      "id": "10963"
+    },
+    {
+      "date": "2026-04-12",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "谷口 愛季の誕生日",
+      "member_uids": [
+        "63"
+      ],
+      "id": "7592"
+    },
+    {
+      "date": "2026-04-13",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「くりぃむナンタラ」",
+      "member_uids": [],
+      "time_start": "23:45",
+      "id": "11546"
+    },
+    {
+      "date": "2026-04-14",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-04-15",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊少年マガジン」20号",
+      "member_uids": [
+        "58",
+        "63",
+        "70"
+      ],
+      "id": "11547"
+    },
+    {
+      "date": "2026-04-16",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「THE TIME,」",
+      "member_uids": [
+        "48"
+      ],
+      "time_start": "05:20",
+      "id": "9477"
+    },
+    {
+      "date": "2026-04-16",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「ゴチャ・まぜっ天国!」",
+      "member_uids": [],
+      "time_start": "25:00",
+      "id": "10663"
+    },
+    {
+      "date": "2026-04-16",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「サクラミーツ」",
+      "member_uids": [
+        "55",
+        "57",
+        "62",
+        "63",
+        "64"
+      ],
+      "time_start": "25:56",
+      "id": "10371"
+    },
+    {
+      "date": "2026-04-17",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「FRIDAY」",
+      "member_uids": [],
+      "id": "8817"
+    },
+    {
+      "date": "2026-04-17",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-04-17",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "遠藤 光莉の誕生日",
+      "member_uids": [
+        "53"
+      ],
+      "id": "3788"
+    },
+    {
+      "date": "2026-04-18",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "SHOWROOM配信(大園玲)",
+      "member_uids": [
+        "54"
+      ],
+      "time_start": "20:00",
+      "id": "11582"
+    },
+    {
+      "date": "2026-04-18",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "TBSラジオ「TALK ABOUT」",
+      "member_uids": [],
+      "time_start": "22:00",
+      "id": "10472"
+    },
+    {
+      "date": "2026-04-18",
+      "category_key": "event",
+      "category_name": "イベント",
+      "title": "「Rakuten GirlsAward 2026 SPRING/SUMMER」",
+      "member_uids": [
+        "46",
+        "47",
+        "58",
+        "51",
+        "65"
+      ],
+      "id": "11458"
+    },
+    {
+      "date": "2026-04-18",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "大園 玲の誕生日",
+      "member_uids": [
+        "54"
+      ],
+      "id": "3783"
+    },
+    {
+      "date": "2026-04-19",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「有吉ぃぃeeeee！そうだ!今からお前んチでゲームしない？」",
+      "member_uids": [
+        "50"
+      ],
+      "time_start": "22:00",
+      "id": "11569"
+    },
+    {
+      "date": "2026-04-19",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "ニッポン放送「櫻坂46 こちら有楽町星空放送局」",
+      "member_uids": [
+        "62"
+      ],
+      "time_start": "23:00",
+      "time_end": "23:30",
+      "id": "4570"
+    },
+    {
+      "date": "2026-04-19",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「そこ曲がったら、櫻坂？」",
+      "member_uids": [],
+      "time_start": "24:50",
+      "id": "8762"
+    },
+    {
+      "date": "2026-04-19",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「そこ曲がったら、櫻坂？」見逃し配信",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8785"
+    },
+    {
+      "date": "2026-04-19",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「ちょこさく」",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8793"
+    },
+    {
+      "date": "2026-04-19",
+      "category_key": "shakehands",
+      "category_name": "イベント",
+      "title": "14thシングル『The growing up train』発売記念 オンラインミート＆グリート（個別トーク会）",
+      "member_uids": [],
+      "id": "11295"
+    },
+    {
+      "date": "2026-04-20",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「ラヴィット！」",
+      "member_uids": [],
+      "time_start": "08:00",
+      "id": "11585"
+    },
+    {
+      "date": "2026-04-20",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS系「CDTVライブ！ライブ！」",
+      "member_uids": [],
+      "time_start": "19:00",
+      "id": "11548"
+    },
+    {
+      "date": "2026-04-21",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "NHK BS「熱血バスケ」",
+      "member_uids": [
+        "59"
+      ],
+      "time_start": "24:25",
+      "id": "11691"
+    },
+    {
+      "date": "2026-04-21",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-04-22",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「MAQUIA」6月号",
+      "member_uids": [
+        "70"
+      ],
+      "id": "11593"
+    },
+    {
+      "date": "2026-04-22",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「VOCE」6月号",
+      "member_uids": [
+        "46"
+      ],
+      "id": "11594"
+    },
+    {
+      "date": "2026-04-22",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊少年マガジン」21号",
+      "member_uids": [
+        "54",
+        "68",
+        "71"
+      ],
+      "id": "11595"
+    },
+    {
+      "date": "2026-04-23",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「THE TIME,」",
+      "member_uids": [
+        "48"
+      ],
+      "time_start": "05:20",
+      "id": "9477"
+    },
+    {
+      "date": "2026-04-23",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「ゴチャ・まぜっ天国!」",
+      "member_uids": [],
+      "time_start": "25:00",
+      "id": "10663"
+    },
+    {
+      "date": "2026-04-23",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「サクラミーツ」",
+      "member_uids": [
+        "55",
+        "57",
+        "62",
+        "63",
+        "64"
+      ],
+      "time_start": "25:56",
+      "id": "10371"
+    },
+    {
+      "date": "2026-04-23",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「ViVi」6月号",
+      "member_uids": [
+        "51"
+      ],
+      "id": "11596"
+    },
+    {
+      "date": "2026-04-23",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「ゼクシィ 国内リゾートウエディング 2026 Summer&Autumn」",
+      "member_uids": [
+        "46"
+      ],
+      "id": "11601"
+    },
+    {
+      "date": "2026-04-24",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「FRIDAY」",
+      "member_uids": [],
+      "id": "8817"
+    },
+    {
+      "date": "2026-04-24",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-04-25",
+      "category_key": "event",
+      "category_name": "イベント",
+      "title": "「5th YEAR ANNIVERSARY LIVE」リピート配信",
+      "member_uids": [
+        "53",
+        "54",
+        "55",
+        "56",
+        "46",
+        "47",
+        "57",
+        "48",
+        "50",
+        "58",
+        "51",
+        "59",
+        "60",
+        "61",
+        "62",
+        "63",
+        "64",
+        "65",
+        "66",
+        "67",
+        "68",
+        "69",
+        "70",
+        "71",
+        "72",
+        "73",
+        "74",
+        "75",
+        "76",
+        "77",
+        "78"
+      ],
+      "time_start": "18:30",
+      "id": "11598"
+    },
+    {
+      "date": "2026-04-25",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "TBSラジオ「TALK ABOUT」",
+      "member_uids": [],
+      "time_start": "22:00",
+      "id": "10472"
+    },
+    {
+      "date": "2026-04-25",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「大丸愛は選択する」",
+      "member_uids": [
+        "58"
+      ],
+      "time_start": "24:30",
+      "id": "11597"
+    },
+    {
+      "date": "2026-04-26",
+      "category_key": "event",
+      "category_name": "イベント",
+      "title": "「5th YEAR ANNIVERSARY LIVE」リピート配信",
+      "member_uids": [
+        "53",
+        "54",
+        "55",
+        "56",
+        "46",
+        "47",
+        "57",
+        "48",
+        "50",
+        "58",
+        "51",
+        "59",
+        "60",
+        "61",
+        "62",
+        "63",
+        "64",
+        "65",
+        "66",
+        "67",
+        "68",
+        "69",
+        "70",
+        "71",
+        "72",
+        "73",
+        "74",
+        "75",
+        "76",
+        "77",
+        "78"
+      ],
+      "time_start": "18:30",
+      "id": "11598"
+    },
+    {
+      "date": "2026-04-26",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「有吉ぃぃeeeee！そうだ!今からお前んチでゲームしない？」",
+      "member_uids": [
+        "50"
+      ],
+      "time_start": "22:00",
+      "id": "11599"
+    },
+    {
+      "date": "2026-04-26",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "ニッポン放送「櫻坂46 こちら有楽町星空放送局」",
+      "member_uids": [
+        "62"
+      ],
+      "time_start": "23:00",
+      "time_end": "23:30",
+      "id": "4570"
+    },
+    {
+      "date": "2026-04-26",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「そこ曲がったら、櫻坂？」",
+      "member_uids": [],
+      "time_start": "24:50",
+      "id": "8762"
+    },
+    {
+      "date": "2026-04-26",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「そこ曲がったら、櫻坂？」見逃し配信",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8785"
+    },
+    {
+      "date": "2026-04-26",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「ちょこさく」",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8793"
+    },
+    {
+      "date": "2026-04-28",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「B.L.T.」6月号",
+      "member_uids": [
+        "69"
+      ],
+      "id": "11624"
+    },
+    {
+      "date": "2026-04-28",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊少年マガジン」22・23合併号",
+      "member_uids": [
+        "46",
+        "69",
+        "77"
+      ],
+      "id": "11623"
+    },
+    {
+      "date": "2026-04-28",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-04-29",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "UNI'S ON AIR公式YouTubeチャンネル「6.5周年記念特番」",
+      "member_uids": [
+        "60",
+        "68",
+        "73",
+        "74"
+      ],
+      "time_start": "20:00",
+      "id": "11626"
+    },
+    {
+      "date": "2026-04-30",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「THE TIME,」",
+      "member_uids": [
+        "48"
+      ],
+      "time_start": "05:20",
+      "id": "9477"
+    },
+    {
+      "date": "2026-04-30",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "14th Single 『The growing up train』配信ミニライブ・アーカイブ配信",
+      "member_uids": [],
+      "time_start": "20:00",
+      "id": "11633"
+    },
+    {
+      "date": "2026-04-30",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「ゴチャ・まぜっ天国!」",
+      "member_uids": [],
+      "time_start": "25:00",
+      "id": "10663"
+    },
+    {
+      "date": "2026-04-30",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「サクラミーツ」",
+      "member_uids": [
+        "55",
+        "57",
+        "62",
+        "63",
+        "64"
+      ],
+      "time_start": "25:56",
+      "id": "10371"
+    },
+    {
+      "date": "2026-05-01",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「FRIDAY」",
+      "member_uids": [],
+      "id": "8817"
+    },
+    {
+      "date": "2026-05-01",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-05-02",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「池上彰のニュース そうだったのか!!」",
+      "member_uids": [
+        "60",
+        "61"
+      ],
+      "time_start": "18:56",
+      "id": "11627"
+    },
+    {
+      "date": "2026-05-02",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "TBSラジオ「TALK ABOUT」",
+      "member_uids": [],
+      "time_start": "22:00",
+      "id": "10472"
+    },
+    {
+      "date": "2026-05-03",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「サンデーPUSHスポーツ」",
+      "member_uids": [
+        "58"
+      ],
+      "time_start": "16:55",
+      "id": "11628"
+    },
+    {
+      "date": "2026-05-03",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "ニッポン放送「櫻坂46 こちら有楽町星空放送局」",
+      "member_uids": [
+        "62"
+      ],
+      "time_start": "23:00",
+      "time_end": "23:30",
+      "id": "4570"
+    },
+    {
+      "date": "2026-05-03",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「そこ曲がったら、櫻坂？」",
+      "member_uids": [],
+      "time_start": "24:50",
+      "id": "8762"
+    },
+    {
+      "date": "2026-05-03",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「そこ曲がったら、櫻坂？」見逃し配信",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8785"
+    },
+    {
+      "date": "2026-05-03",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「ちょこさく」",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8793"
+    },
+    {
+      "date": "2026-05-03",
+      "category_key": "shakehands",
+      "category_name": "ミート＆グリート",
+      "title": "14thシングル『The growing up train』発売記念「リアルミート＆グリート」",
+      "member_uids": [],
+      "id": "11629"
+    },
+    {
+      "date": "2026-05-04",
+      "category_key": "shakehands",
+      "category_name": "ミート＆グリート",
+      "title": "14thシングル『The growing up train』発売記念「リアルミート＆グリート」",
+      "member_uids": [],
+      "id": "11651"
+    },
+    {
+      "date": "2026-05-05",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-05-06",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「ラヴィット！」",
+      "member_uids": [
+        "58"
+      ],
+      "time_start": "08:00",
+      "id": "11652"
+    },
+    {
+      "date": "2026-05-06",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「くりぃむクイズ ミラクル9」",
+      "member_uids": [
+        "72"
+      ],
+      "time_start": "19:00",
+      "id": "11637"
+    },
+    {
+      "date": "2026-05-07",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「THE TIME,」",
+      "member_uids": [
+        "48"
+      ],
+      "time_start": "05:20",
+      "id": "9477"
+    },
+    {
+      "date": "2026-05-07",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「ラヴィット！」",
+      "member_uids": [
+        "72"
+      ],
+      "time_start": "08:00",
+      "id": "11653"
+    },
+    {
+      "date": "2026-05-07",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「ゴチャ・まぜっ天国!」",
+      "member_uids": [],
+      "time_start": "25:00",
+      "id": "10663"
+    },
+    {
+      "date": "2026-05-07",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「サクラミーツ」",
+      "member_uids": [
+        "55",
+        "57",
+        "62",
+        "63",
+        "64"
+      ],
+      "time_start": "25:56",
+      "id": "10371"
+    },
+    {
+      "date": "2026-05-08",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「FRIDAY」",
+      "member_uids": [],
+      "id": "8817"
+    },
+    {
+      "date": "2026-05-08",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-05-09",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「いくらかわかる金？」",
+      "member_uids": [
+        "62"
+      ],
+      "time_start": "20:54",
+      "id": "11638"
+    },
+    {
+      "date": "2026-05-09",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「いくらかわかる金？」",
+      "member_uids": [
+        "62"
+      ],
+      "time_start": "20:54",
+      "id": "11655"
+    },
+    {
+      "date": "2026-05-09",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "TBSラジオ「TALK ABOUT」",
+      "member_uids": [],
+      "time_start": "22:00",
+      "id": "10472"
+    },
+    {
+      "date": "2026-05-09",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "向井 純葉の誕生日",
+      "member_uids": [
+        "66"
+      ],
+      "id": "7595"
+    },
+    {
+      "date": "2026-05-10",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "ニッポン放送「櫻坂46 こちら有楽町星空放送局」",
+      "member_uids": [
+        "62"
+      ],
+      "time_start": "23:00",
+      "time_end": "23:30",
+      "id": "4570"
+    },
+    {
+      "date": "2026-05-10",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「そこ曲がったら、櫻坂？」",
+      "member_uids": [],
+      "time_start": "24:50",
+      "id": "8762"
+    },
+    {
+      "date": "2026-05-10",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「そこ曲がったら、櫻坂？」見逃し配信",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8785"
+    },
+    {
+      "date": "2026-05-10",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「ちょこさく」",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8793"
+    },
+    {
+      "date": "2026-05-12",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「sweet」6月号",
+      "member_uids": [
+        "58"
+      ],
+      "id": "11656"
+    },
+    {
+      "date": "2026-05-12",
+      "category_key": "event",
+      "category_name": "ライブ",
+      "title": "櫻坂46「14th Single BACKS LIVE!!」「武元唯衣 卒業セレモニー」",
+      "member_uids": [
+        "53",
+        "55",
+        "56",
+        "57",
+        "59",
+        "60",
+        "61",
+        "62",
+        "68",
+        "71",
+        "72",
+        "74",
+        "75",
+        "76",
+        "78"
+      ],
+      "id": "11414"
+    },
+    {
+      "date": "2026-05-12",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-05-13",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊少年マガジン」24号",
+      "member_uids": [
+        "51",
+        "62",
+        "73"
+      ],
+      "id": "11657"
+    },
+    {
+      "date": "2026-05-13",
+      "category_key": "event",
+      "category_name": "ライブ",
+      "title": "櫻坂46「14th Single BACKS LIVE!!」「武元唯衣 卒業セレモニー」",
+      "member_uids": [
+        "53",
+        "55",
+        "56",
+        "57",
+        "59",
+        "60",
+        "61",
+        "62",
+        "68",
+        "71",
+        "72",
+        "74",
+        "75",
+        "76",
+        "78"
+      ],
+      "id": "11414"
+    },
+    {
+      "date": "2026-05-14",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「THE TIME,」",
+      "member_uids": [
+        "48"
+      ],
+      "time_start": "05:20",
+      "id": "9477"
+    },
+    {
+      "date": "2026-05-14",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "14th Single 『The growing up train』配信ミニライブ・アーカイブ配信 メンバー解説付き",
+      "member_uids": [],
+      "time_start": "20:00",
+      "id": "11634"
+    },
+    {
+      "date": "2026-05-14",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「ゴチャ・まぜっ天国!」",
+      "member_uids": [],
+      "time_start": "25:00",
+      "id": "10663"
+    },
+    {
+      "date": "2026-05-14",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「サクラミーツ」",
+      "member_uids": [
+        "55",
+        "57",
+        "62",
+        "63",
+        "64"
+      ],
+      "time_start": "25:56",
+      "id": "10371"
+    },
+    {
+      "date": "2026-05-15",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「FRIDAY」",
+      "member_uids": [],
+      "id": "8817"
+    },
+    {
+      "date": "2026-05-15",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-05-16",
+      "category_key": "event",
+      "category_name": "イベント",
+      "title": "「マチ★アソビvol.30『櫻坂46×ビルディバイド -ブライト-』トレーディングカードゲームスペシャルトークステージ！」",
+      "member_uids": [
+        "48",
+        "65"
+      ],
+      "time_start": "11:00",
+      "id": "11650"
+    },
+    {
+      "date": "2026-05-16",
+      "category_key": "event",
+      "category_name": "イベント",
+      "title": "「『NHK仙台フェスティバル2026」 てれまさ スペシャルステージ『みんなで語ろう！未来へつなぎたい TOHOKU HEART』」",
+      "member_uids": [
+        "77"
+      ],
+      "time_start": "14:30",
+      "id": "11549"
+    },
+    {
+      "date": "2026-05-16",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "TBSラジオ「TALK ABOUT」",
+      "member_uids": [],
+      "time_start": "22:00",
+      "id": "10472"
+    },
+    {
+      "date": "2026-05-17",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "ニッポン放送「櫻坂46 こちら有楽町星空放送局」",
+      "member_uids": [
+        "62"
+      ],
+      "time_start": "23:00",
+      "time_end": "23:30",
+      "id": "4570"
+    },
+    {
+      "date": "2026-05-17",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「そこ曲がったら、櫻坂？」",
+      "member_uids": [],
+      "time_start": "24:50",
+      "id": "8762"
+    },
+    {
+      "date": "2026-05-17",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「そこ曲がったら、櫻坂？」見逃し配信",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8785"
+    },
+    {
+      "date": "2026-05-17",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「ちょこさく」",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8793"
+    },
+    {
+      "date": "2026-05-18",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「ラヴィット！」",
+      "member_uids": [
+        "58"
+      ],
+      "time_start": "08:00",
+      "id": "11685"
+    },
+    {
+      "date": "2026-05-19",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-05-20",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「ラヴィット！」",
+      "member_uids": [
+        "55"
+      ],
+      "time_start": "08:00",
+      "id": "11688"
+    },
+    {
+      "date": "2026-05-20",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「SWITCH」6月号",
+      "member_uids": [
+        "46",
+        "47",
+        "48",
+        "50",
+        "51",
+        "65",
+        "69",
+        "70",
+        "77"
+      ],
+      "id": "11689"
+    },
+    {
+      "date": "2026-05-21",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「THE TIME,」",
+      "member_uids": [
+        "48"
+      ],
+      "time_start": "05:20",
+      "id": "9477"
+    },
+    {
+      "date": "2026-05-21",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「ゴチャ・まぜっ天国!」",
+      "member_uids": [],
+      "time_start": "25:00",
+      "id": "10663"
+    },
+    {
+      "date": "2026-05-21",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「サクラミーツ」",
+      "member_uids": [
+        "55",
+        "57",
+        "62",
+        "63",
+        "64"
+      ],
+      "time_start": "25:56",
+      "id": "10371"
+    },
+    {
+      "date": "2026-05-21",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「VOCE」7月号",
+      "member_uids": [
+        "46"
+      ],
+      "id": "11690"
+    },
+    {
+      "date": "2026-05-22",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「FRIDAY」",
+      "member_uids": [],
+      "id": "8817"
+    },
+    {
+      "date": "2026-05-22",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-05-23",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "TBSラジオ「TALK ABOUT」",
+      "member_uids": [],
+      "time_start": "22:00",
+      "id": "10472"
+    },
+    {
+      "date": "2026-05-24",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "ニッポン放送「櫻坂46 こちら有楽町星空放送局」",
+      "member_uids": [
+        "62"
+      ],
+      "time_start": "23:00",
+      "time_end": "23:30",
+      "id": "4570"
+    },
+    {
+      "date": "2026-05-24",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「そこ曲がったら、櫻坂？」",
+      "member_uids": [],
+      "time_start": "24:50",
+      "id": "8762"
+    },
+    {
+      "date": "2026-05-24",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「そこ曲がったら、櫻坂？」見逃し配信",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8785"
+    },
+    {
+      "date": "2026-05-24",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「ちょこさく」",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8793"
+    },
+    {
+      "date": "2026-05-24",
+      "category_key": "shakehands",
+      "category_name": "イベント",
+      "title": "購入者応募抽選企画！14thシングル『The growing up train』発売記念オンラインミート＆グリート（個別トーク会）",
+      "member_uids": [],
+      "id": "11635"
+    },
+    {
+      "date": "2026-05-25",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「smart」7月号",
+      "member_uids": [
+        "58"
+      ],
+      "id": "11710"
+    },
+    {
+      "date": "2026-05-26",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-05-27",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「IDOL AND READ」046",
+      "member_uids": [],
+      "id": "11711"
+    },
+    {
+      "date": "2026-05-27",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「MARQUEE」Vol.162",
+      "member_uids": [
+        "71",
+        "78"
+      ],
+      "id": "11667"
+    },
+    {
+      "date": "2026-05-28",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「THE TIME,」",
+      "member_uids": [
+        "48"
+      ],
+      "time_start": "05:20",
+      "id": "9477"
+    },
+    {
+      "date": "2026-05-28",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "SHOWROOM配信(遠藤理子)",
+      "member_uids": [
+        "60"
+      ],
+      "time_start": "20:00",
+      "id": "11715"
+    },
+    {
+      "date": "2026-05-28",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「ゴチャ・まぜっ天国!」",
+      "member_uids": [],
+      "time_start": "25:00",
+      "id": "10663"
+    },
+    {
+      "date": "2026-05-28",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「サクラミーツ」",
+      "member_uids": [
+        "55",
+        "57",
+        "62",
+        "63",
+        "64"
+      ],
+      "time_start": "25:56",
+      "id": "10371"
+    },
+    {
+      "date": "2026-05-29",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「FRIDAY」",
+      "member_uids": [],
+      "id": "8817"
+    },
+    {
+      "date": "2026-05-29",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-05-30",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "TBSラジオ「TALK ABOUT」",
+      "member_uids": [],
+      "time_start": "22:00",
+      "id": "10472"
+    },
+    {
+      "date": "2026-05-30",
+      "category_key": "shakehands",
+      "category_name": "イベント",
+      "title": "14thシングル『The growing up train』発売記念 オンラインミート＆グリート（個別トーク会）",
+      "member_uids": [],
+      "id": "11296"
+    },
+    {
+      "date": "2026-05-31",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "ニッポン放送「櫻坂46 こちら有楽町星空放送局」",
+      "member_uids": [
+        "62"
+      ],
+      "time_start": "23:00",
+      "time_end": "23:30",
+      "id": "4570"
+    },
+    {
+      "date": "2026-05-31",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「そこ曲がったら、櫻坂？」",
+      "member_uids": [],
+      "time_start": "24:50",
+      "id": "8762"
+    },
+    {
+      "date": "2026-05-31",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「そこ曲がったら、櫻坂？」見逃し配信",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8785"
+    },
+    {
+      "date": "2026-05-31",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「ちょこさく」",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8793"
+    },
+    {
+      "date": "2026-05-31",
+      "category_key": "shakehands",
+      "category_name": "イベント",
+      "title": "14thシングル『The growing up train』発売記念 オンラインミート＆グリート（個別トーク会）",
+      "member_uids": [],
+      "id": "11296"
+    },
+    {
+      "date": "2026-06-01",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「ラヴィット！」",
+      "member_uids": [
+        "64"
+      ],
+      "time_start": "08:00",
+      "id": "11720"
+    },
+    {
+      "date": "2026-06-01",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS系「CDTVライブ！ライブ！」",
+      "member_uids": [],
+      "time_start": "19:00",
+      "id": "11721"
+    },
+    {
+      "date": "2026-06-01",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「クイズプレゼンバラエティー Qさま!!」",
+      "member_uids": [
+        "72"
+      ],
+      "time_start": "20:30",
+      "id": "11719"
+    },
+    {
+      "date": "2026-06-02",
+      "category_key": "event",
+      "category_name": "ライブ",
+      "title": "櫻坂46「四期生LIVE」",
+      "member_uids": [
+        "70",
+        "71",
+        "72",
+        "73",
+        "74",
+        "75",
+        "76",
+        "77",
+        "78"
+      ],
+      "id": "11413"
+    },
+    {
+      "date": "2026-06-02",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-06-03",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "TOKYO FM「山崎怜奈の誰かに話したかったこと。」",
+      "member_uids": [
+        "58"
+      ],
+      "time_start": "13:00",
+      "id": "11722"
+    },
+    {
+      "date": "2026-06-03",
+      "category_key": "event",
+      "category_name": "ライブ",
+      "title": "櫻坂46「四期生LIVE」",
+      "member_uids": [
+        "70",
+        "71",
+        "72",
+        "73",
+        "74",
+        "75",
+        "76",
+        "77",
+        "78"
+      ],
+      "id": "11413"
+    },
+    {
+      "date": "2026-06-04",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「THE TIME,」",
+      "member_uids": [
+        "48"
+      ],
+      "time_start": "05:20",
+      "id": "9477"
+    },
+    {
+      "date": "2026-06-04",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「サクラミーツ」",
+      "member_uids": [
+        "55",
+        "57",
+        "62",
+        "63",
+        "64"
+      ],
+      "time_start": "25:56",
+      "id": "10371"
+    },
+    {
+      "date": "2026-06-05",
+      "category_key": "event",
+      "category_name": "イベント",
+      "title": "「四期生LIVE」DAY1 リピート配信",
+      "member_uids": [],
+      "time_start": "20:00",
+      "id": "11723"
+    },
+    {
+      "date": "2026-06-05",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「FRIDAY」",
+      "member_uids": [],
+      "id": "8817"
+    },
+    {
+      "date": "2026-06-05",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-06-06",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "NHK東北「あの日、何をしていましたか？」",
+      "member_uids": [
+        "77"
+      ],
+      "time_start": "09:45",
+      "id": "11740"
+    },
+    {
+      "date": "2026-06-06",
+      "category_key": "event",
+      "category_name": "イベント",
+      "title": "「四期生LIVE」DAY2 リピート配信",
+      "member_uids": [],
+      "time_start": "18:00",
+      "id": "11724"
+    },
+    {
+      "date": "2026-06-06",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「いくらかわかる金？」",
+      "member_uids": [
+        "62"
+      ],
+      "time_start": "20:54",
+      "id": "11742"
+    },
+    {
+      "date": "2026-06-06",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "TBSラジオ「TALK ABOUT」",
+      "member_uids": [],
+      "time_start": "22:00",
+      "id": "10472"
+    },
+    {
+      "date": "2026-06-06",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "NHK総合「Venue101」",
+      "member_uids": [],
+      "time_start": "23:00",
+      "id": "11741"
+    },
+    {
+      "date": "2026-06-07",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "櫻坂46 OFFICIAL YouTube CHANNEL「櫻坂46 -Sakurazaka46 ANNIVERSARY LIVE Collection- | MUSIC AWARDS JAPAN 2026」",
+      "member_uids": [],
+      "time_start": "20:33",
+      "id": "11717"
+    },
+    {
+      "date": "2026-06-07",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "ニッポン放送「櫻坂46 こちら有楽町星空放送局」",
+      "member_uids": [
+        "62"
+      ],
+      "time_start": "23:00",
+      "time_end": "23:30",
+      "id": "4570"
+    },
+    {
+      "date": "2026-06-07",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "TOKYO FM「澤本・権八のすぐに終わりますから。」",
+      "member_uids": [
+        "47"
+      ],
+      "time_start": "24:00",
+      "id": "11743"
+    },
+    {
+      "date": "2026-06-07",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「そこ曲がったら、櫻坂？」",
+      "member_uids": [],
+      "time_start": "24:50",
+      "id": "8762"
+    },
+    {
+      "date": "2026-06-07",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「そこ曲がったら、櫻坂？」見逃し配信",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8785"
+    },
+    {
+      "date": "2026-06-07",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「ちょこさく」",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8793"
+    },
+    {
+      "date": "2026-06-08",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS系「CDTVライブ！ライブ！」",
+      "member_uids": [],
+      "time_start": "19:00",
+      "id": "11746"
+    },
+    {
+      "date": "2026-06-08",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "FM NACK5「FAV FOUR」",
+      "member_uids": [
+        "54",
+        "73"
+      ],
+      "time_start": "20:00",
+      "id": "11752"
+    },
+    {
+      "date": "2026-06-08",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊少年ジャンプ」28号",
+      "member_uids": [
+        "50",
+        "63"
+      ],
+      "id": "11753"
+    },
+    {
+      "date": "2026-06-09",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "MBSラジオ「Music Treasures」",
+      "member_uids": [
+        "65",
+        "69"
+      ],
+      "time_start": "26:30",
+      "id": "11754"
+    },
+    {
+      "date": "2026-06-09",
+      "category_key": "media",
+      "category_name": "新聞",
+      "title": "日刊スポーツ「坂道の火曜日」",
+      "member_uids": [
+        "50"
+      ],
+      "id": "11764"
+    },
+    {
+      "date": "2026-06-09",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-06-10",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "TOKYO FM「SCHOOL OF LOCK!」",
+      "member_uids": [
+        "50",
+        "51"
+      ],
+      "time_start": "22:00",
+      "id": "11759"
+    },
+    {
+      "date": "2026-06-10",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "朝日放送テレビ「これ余談なんですけど・・・」",
+      "member_uids": [
+        "54"
+      ],
+      "time_start": "23:10",
+      "id": "11757"
+    },
+    {
+      "date": "2026-06-10",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊少年マガジン」28号",
+      "member_uids": [
+        "50"
+      ],
+      "id": "11761"
+    },
+    {
+      "date": "2026-06-10",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "15th Double A－side Single『Lonesome rabbit / What's “KAZOKU”?』リリースパーティー",
+      "member_uids": [
+        "48",
+        "50",
+        "60",
+        "66",
+        "73",
+        "74"
+      ],
+      "id": "11755"
+    },
+    {
+      "date": "2026-06-10",
+      "category_key": "release",
+      "category_name": "リリース",
+      "title": "15thシングル『Lonesome rabbit / What's “KAZOKU”?』",
+      "member_uids": [],
+      "id": "11568"
+    },
+    {
+      "date": "2026-06-11",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「THE TIME,」",
+      "member_uids": [
+        "48"
+      ],
+      "time_start": "05:20",
+      "id": "9477"
+    },
+    {
+      "date": "2026-06-11",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "フジテレビ「STAR」",
+      "member_uids": [],
+      "time_start": "19:00",
+      "id": "11745"
+    },
+    {
+      "date": "2026-06-11",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "フジテレビ「この世界は1ダフル」",
+      "member_uids": [
+        "64"
+      ],
+      "time_start": "20:00",
+      "id": "11762"
+    },
+    {
+      "date": "2026-06-11",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「サクラミーツ」",
+      "member_uids": [
+        "55",
+        "57",
+        "62",
+        "63",
+        "64"
+      ],
+      "time_start": "25:56",
+      "id": "10371"
+    },
+    {
+      "date": "2026-06-12",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「ar」7月号",
+      "member_uids": [
+        "50"
+      ],
+      "id": "11763"
+    },
+    {
+      "date": "2026-06-12",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「FRIDAY」",
+      "member_uids": [],
+      "id": "8817"
+    },
+    {
+      "date": "2026-06-12",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-06-13",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "TOKYO FM「JA全農 COUNTDOWN JAPAN」",
+      "member_uids": [
+        "70"
+      ],
+      "time_start": "13:00",
+      "id": "11767"
+    },
+    {
+      "date": "2026-06-13",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "TBSラジオ「TALK ABOUT」",
+      "member_uids": [],
+      "time_start": "22:00",
+      "id": "10472"
+    },
+    {
+      "date": "2026-06-14",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "ニッポン放送「櫻坂46 こちら有楽町星空放送局」",
+      "member_uids": [
+        "62"
+      ],
+      "time_start": "23:00",
+      "time_end": "23:30",
+      "id": "4570"
+    },
+    {
+      "date": "2026-06-14",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "TOKYO FM「澤本・権八のすぐに終わりますから。」",
+      "member_uids": [
+        "47"
+      ],
+      "time_start": "24:00",
+      "id": "11768"
+    },
+    {
+      "date": "2026-06-14",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「そこ曲がったら、櫻坂？」",
+      "member_uids": [],
+      "time_start": "24:50",
+      "id": "8762"
+    },
+    {
+      "date": "2026-06-14",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「そこ曲がったら、櫻坂？」見逃し配信",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8785"
+    },
+    {
+      "date": "2026-06-14",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「ちょこさく」",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8793"
+    },
+    {
+      "date": "2026-06-14",
+      "category_key": "shakehands",
+      "category_name": "ミート＆グリート",
+      "title": "15th Double A-side Single『Lonesome rabbit / What's “KAZOKU”?』発売記念 オンラインミート＆グリート（個別トーク会）",
+      "member_uids": [],
+      "id": "11658"
+    },
+    {
+      "date": "2026-06-15",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「ラヴィット！」",
+      "member_uids": [
+        "54"
+      ],
+      "time_start": "08:00",
+      "id": "11774"
+    },
+    {
+      "date": "2026-06-16",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-06-17",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "朝日放送テレビ「これ余談なんですけど・・・」",
+      "member_uids": [
+        "54"
+      ],
+      "time_start": "23:10",
+      "id": "11785"
+    },
+    {
+      "date": "2026-06-18",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「THE TIME,」",
+      "member_uids": [
+        "48"
+      ],
+      "time_start": "05:20",
+      "id": "9477"
+    },
+    {
+      "date": "2026-06-18",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "フジテレビ「STAR」",
+      "member_uids": [],
+      "time_start": "19:00",
+      "id": "11772"
+    },
+    {
+      "date": "2026-06-18",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「サクラミーツ」",
+      "member_uids": [
+        "55",
+        "57",
+        "62",
+        "63",
+        "64"
+      ],
+      "time_start": "25:56",
+      "id": "10371"
+    },
+    {
+      "date": "2026-06-19",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「FRIDAY」",
+      "member_uids": [],
+      "id": "8817"
+    },
+    {
+      "date": "2026-06-19",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-06-20",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "TBSラジオ「TALK ABOUT」",
+      "member_uids": [],
+      "time_start": "22:00",
+      "id": "10472"
+    },
+    {
+      "date": "2026-06-21",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「バナナマンのせっかくグルメ！！」",
+      "member_uids": [
+        "48"
+      ],
+      "time_start": "19:00",
+      "id": "11795"
+    },
+    {
+      "date": "2026-06-21",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「有吉ぃぃeeeee！そうだ!今からお前んチでゲームしない？」",
+      "member_uids": [
+        "65"
+      ],
+      "time_start": "22:00",
+      "id": "11786"
+    },
+    {
+      "date": "2026-06-21",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "ニッポン放送「櫻坂46 こちら有楽町星空放送局」",
+      "member_uids": [
+        "62"
+      ],
+      "time_start": "23:00",
+      "time_end": "23:30",
+      "id": "4570"
+    },
+    {
+      "date": "2026-06-21",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「そこ曲がったら、櫻坂？」",
+      "member_uids": [],
+      "time_start": "24:50",
+      "id": "8762"
+    },
+    {
+      "date": "2026-06-21",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「そこ曲がったら、櫻坂？」見逃し配信",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8785"
+    },
+    {
+      "date": "2026-06-21",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「ちょこさく」",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8793"
+    },
+    {
+      "date": "2026-06-21",
+      "category_key": "shakehands",
+      "category_name": "ミート＆グリート",
+      "title": "15th Double A-side Single『Lonesome rabbit / What's “KAZOKU”?』発売記念 オンラインミート＆グリート（個別トーク会）",
+      "member_uids": [],
+      "id": "11658"
+    },
+    {
+      "date": "2026-06-22",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「ラヴィット！」",
+      "member_uids": [
+        "64"
+      ],
+      "time_start": "08:00",
+      "id": "11796"
+    },
+    {
+      "date": "2026-06-22",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「VOCE」8月号",
+      "member_uids": [
+        "46"
+      ],
+      "id": "11797"
+    },
+    {
+      "date": "2026-06-23",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-06-24",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "朝日放送テレビ「これ余談なんですけど・・・」",
+      "member_uids": [
+        "55"
+      ],
+      "time_start": "23:10",
+      "id": "11791"
+    },
+    {
+      "date": "2026-06-24",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「ホリケンのみんなともだち」",
+      "member_uids": [
+        "73"
+      ],
+      "time_start": "24:15",
+      "id": "11800"
+    },
+    {
+      "date": "2026-06-25",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「THE TIME,」",
+      "member_uids": [
+        "48"
+      ],
+      "time_start": "05:20",
+      "id": "9477"
+    },
+    {
+      "date": "2026-06-25",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "櫻坂チャンネル「5時間生配信！海底神殿・森の洋館・古代都市を攻略！【櫻坂マイクラ部】」",
+      "member_uids": [
+        "61",
+        "62",
+        "63",
+        "64",
+        "65"
+      ],
+      "time_start": "17:30",
+      "id": "11790"
+    },
+    {
+      "date": "2026-06-25",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「サクラミーツ」",
+      "member_uids": [
+        "55",
+        "57",
+        "62",
+        "63",
+        "64"
+      ],
+      "time_start": "25:56",
+      "id": "10371"
+    },
+    {
+      "date": "2026-06-25",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「せんだいタウン情報S-style」7月号",
+      "member_uids": [
+        "77"
+      ],
+      "id": "11792"
+    },
+    {
+      "date": "2026-06-25",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「タウン情報おかやま」7月号",
+      "member_uids": [
+        "78"
+      ],
+      "id": "11793"
+    },
+    {
+      "date": "2026-06-26",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「B.L.T.」8月号",
+      "member_uids": [
+        "62",
+        "64",
+        "68"
+      ],
+      "id": "11794"
+    },
+    {
+      "date": "2026-06-26",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「FRIDAY」",
+      "member_uids": [],
+      "id": "8817"
+    },
+    {
+      "date": "2026-06-26",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-06-27",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「満天☆青空レストラン」",
+      "member_uids": [
+        "54",
+        "46"
+      ],
+      "time_start": "18:30",
+      "id": "11807"
+    },
+    {
+      "date": "2026-06-27",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "TBSラジオ「TALK ABOUT」",
+      "member_uids": [],
+      "time_start": "22:00",
+      "id": "10472"
+    },
+    {
+      "date": "2026-06-27",
+      "category_key": "shakehands",
+      "category_name": "ミート＆グリート",
+      "title": "15th Double A-side Single『Lonesome rabbit / What's “KAZOKU”?』発売記念 オンラインミート＆グリート（個別トーク会）",
+      "member_uids": [],
+      "id": "11658"
+    },
+    {
+      "date": "2026-06-28",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "ニッポン放送「櫻坂46 こちら有楽町星空放送局」",
+      "member_uids": [
+        "62"
+      ],
+      "time_start": "23:00",
+      "time_end": "23:30",
+      "id": "4570"
+    },
+    {
+      "date": "2026-06-28",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「そこ曲がったら、櫻坂？」",
+      "member_uids": [],
+      "time_start": "24:50",
+      "id": "8762"
+    },
+    {
+      "date": "2026-06-28",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「そこ曲がったら、櫻坂？」見逃し配信",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8785"
+    },
+    {
+      "date": "2026-06-28",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「ちょこさく」",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8793"
+    },
+    {
+      "date": "2026-06-28",
+      "category_key": "shakehands",
+      "category_name": "イベント",
+      "title": "15th Double A-side Single『Lonesome rabbit / What’s “KAZOKU”?』購入者応募抽選スペシャルイベント！リアルサイン会",
+      "member_uids": [],
+      "id": "11844"
+    },
+    {
+      "date": "2026-06-28",
+      "category_key": "shakehands",
+      "category_name": "ミート&グリート",
+      "title": "15th Double A-side Single『Lonesome rabbit / What’s “KAZOKU”?』購入者応募抽選スペシャルイベント！リアルミート&グリート",
+      "member_uids": [],
+      "id": "11846"
+    },
+    {
+      "date": "2026-06-29",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "広島テレビ「おしゃべり唐あげ あげ太くん」",
+      "member_uids": [
+        "66"
+      ],
+      "time_start": "22:54",
+      "id": "11809"
+    },
+    {
+      "date": "2026-06-29",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "SPRIX受験応援プロジェクト「アゲコメNOTE」",
+      "member_uids": [
+        "63"
+      ],
+      "id": "11808"
+    },
+    {
+      "date": "2026-06-30",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "日本テレビ「ヒューマングルメンタリー オモウマい店」",
+      "member_uids": [
+        "54",
+        "73"
+      ],
+      "time_start": "19:00",
+      "id": "11810"
+    },
+    {
+      "date": "2026-06-30",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「blt graph.」vol.115",
+      "member_uids": [
+        "51",
+        "73"
+      ],
+      "id": "11811"
+    },
+    {
+      "date": "2026-06-30",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-07-01",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "朝日放送テレビ「これ余談なんですけど・・・」",
+      "member_uids": [
+        "55"
+      ],
+      "time_start": "23:10",
+      "id": "11820"
+    },
+    {
+      "date": "2026-07-02",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「THE TIME,」",
+      "member_uids": [
+        "48"
+      ],
+      "time_start": "05:20",
+      "id": "9477"
+    },
+    {
+      "date": "2026-07-02",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「サクラミーツ」",
+      "member_uids": [
+        "55",
+        "57",
+        "62",
+        "63",
+        "64"
+      ],
+      "time_start": "25:56",
+      "id": "10371"
+    },
+    {
+      "date": "2026-07-03",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「FRIDAY」",
+      "member_uids": [],
+      "id": "8817"
+    },
+    {
+      "date": "2026-07-03",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-07-04",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "TBSラジオ「TALK ABOUT」",
+      "member_uids": [],
+      "time_start": "22:00",
+      "id": "10472"
+    },
+    {
+      "date": "2026-07-04",
+      "category_key": "shakehands",
+      "category_name": "ミート＆グリート",
+      "title": "15th Double A-side Single『Lonesome rabbit / What's “KAZOKU”?』発売記念 オンラインミート＆グリート（個別トーク会）",
+      "member_uids": [],
+      "id": "11659"
+    },
+    {
+      "date": "2026-07-05",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS系「サンデージャポン」",
+      "member_uids": [
+        "72"
+      ],
+      "time_start": "09:54",
+      "id": "11834"
+    },
+    {
+      "date": "2026-07-05",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「有吉ぃぃeeeee！そうだ!今からお前んチでゲームしない？」",
+      "member_uids": [
+        "46"
+      ],
+      "time_start": "22:00",
+      "id": "11826"
+    },
+    {
+      "date": "2026-07-05",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "ニッポン放送「櫻坂46 こちら有楽町星空放送局」",
+      "member_uids": [
+        "62"
+      ],
+      "time_start": "23:00",
+      "time_end": "23:30",
+      "id": "4570"
+    },
+    {
+      "date": "2026-07-05",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「そこ曲がったら、櫻坂？」",
+      "member_uids": [],
+      "time_start": "24:50",
+      "id": "8762"
+    },
+    {
+      "date": "2026-07-05",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「そこ曲がったら、櫻坂？」見逃し配信",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8785"
+    },
+    {
+      "date": "2026-07-05",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「ちょこさく」",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8793"
+    },
+    {
+      "date": "2026-07-06",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「クイズプレゼンバラエティー Qさま!!」",
+      "member_uids": [
+        "59"
+      ],
+      "time_start": "20:30",
+      "id": "11827"
+    },
+    {
+      "date": "2026-07-07",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "小島 凪紗の誕生日",
+      "member_uids": [
+        "62"
+      ],
+      "id": "7591"
+    },
+    {
+      "date": "2026-07-07",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-07-09",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「THE TIME,」",
+      "member_uids": [
+        "48"
+      ],
+      "time_start": "05:20",
+      "id": "9477"
+    },
+    {
+      "date": "2026-07-09",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「サクラミーツ」",
+      "member_uids": [
+        "55",
+        "57",
+        "62",
+        "63",
+        "64"
+      ],
+      "time_start": "25:56",
+      "id": "10371"
+    },
+    {
+      "date": "2026-07-10",
+      "category_key": "event",
+      "category_name": "イベント",
+      "title": "「千葉ロッテマリーンズvsオリックス・バファローズ」始球式",
+      "member_uids": [
+        "51"
+      ],
+      "time_start": "17:55",
+      "id": "11712"
+    },
+    {
+      "date": "2026-07-10",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「伝説の社員」",
+      "member_uids": [
+        "54"
+      ],
+      "time_start": "23:15",
+      "id": "11837"
+    },
+    {
+      "date": "2026-07-10",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「FRIDAY」",
+      "member_uids": [],
+      "id": "8817"
+    },
+    {
+      "date": "2026-07-10",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "森田 ひかるの誕生日",
+      "member_uids": [
+        "50"
+      ],
+      "id": "3780"
+    },
+    {
+      "date": "2026-07-10",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-07-11",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "TBSラジオ「TALK ABOUT」",
+      "member_uids": [],
+      "time_start": "22:00",
+      "id": "10472"
+    },
+    {
+      "date": "2026-07-12",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "SHOWROOM配信(森田ひかる)",
+      "member_uids": [
+        "50"
+      ],
+      "time_start": "18:00",
+      "id": "11843"
+    },
+    {
+      "date": "2026-07-12",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「有吉ぃぃeeeee！そうだ!今からお前んチでゲームしない？」",
+      "member_uids": [
+        "46"
+      ],
+      "time_start": "22:00",
+      "id": "11840"
+    },
+    {
+      "date": "2026-07-12",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "ニッポン放送「櫻坂46 こちら有楽町星空放送局」",
+      "member_uids": [
+        "62"
+      ],
+      "time_start": "23:00",
+      "time_end": "23:30",
+      "id": "4570"
+    },
+    {
+      "date": "2026-07-12",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「そこ曲がったら、櫻坂？」",
+      "member_uids": [],
+      "time_start": "24:50",
+      "id": "8762"
+    },
+    {
+      "date": "2026-07-12",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「そこ曲がったら、櫻坂？」見逃し配信",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8785"
+    },
+    {
+      "date": "2026-07-12",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「ちょこさく」",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8793"
+    },
+    {
+      "date": "2026-07-12",
+      "category_key": "shakehands",
+      "category_name": "ミート&グリート",
+      "title": "15th Double A-side Single『Lonesome rabbit / What’s “KAZOKU”?』購入者応募抽選企画オンラインミート&グリート(個別トーク会)",
+      "member_uids": [],
+      "id": "11848"
+    },
+    {
+      "date": "2026-07-13",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「ラヴィット！」",
+      "member_uids": [
+        "77"
+      ],
+      "time_start": "08:00",
+      "id": "11860"
+    },
+    {
+      "date": "2026-07-13",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "広島テレビ「おしゃべり唐あげ あげ太くん」",
+      "member_uids": [
+        "66"
+      ],
+      "time_start": "21:54",
+      "id": "11852"
+    },
+    {
+      "date": "2026-07-14",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-07-15",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "櫻坂チャンネル「JR東日本×櫻坂46『櫻坂46と、鉄道で旅しよう。』コラボ記念生配信！」",
+      "member_uids": [
+        "54",
+        "47",
+        "66",
+        "67",
+        "70",
+        "75"
+      ],
+      "time_start": "21:30",
+      "id": "11839"
+    },
+    {
+      "date": "2026-07-15",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「コマーシャル・フォト」2026年8月号",
+      "member_uids": [
+        "51"
+      ],
+      "id": "11838"
+    },
+    {
+      "date": "2026-07-15",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「週刊少年サンデー」33号",
+      "member_uids": [
+        "50"
+      ],
+      "id": "11854"
+    },
+    {
+      "date": "2026-07-16",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「THE TIME,」",
+      "member_uids": [
+        "48"
+      ],
+      "time_start": "05:20",
+      "id": "9477"
+    },
+    {
+      "date": "2026-07-16",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「ラヴィット！」",
+      "member_uids": [
+        "72"
+      ],
+      "time_start": "08:00",
+      "id": "11889"
+    },
+    {
+      "date": "2026-07-16",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「林修の今知りたいでしょ！」",
+      "member_uids": [
+        "72"
+      ],
+      "time_start": "19:00",
+      "id": "11853"
+    },
+    {
+      "date": "2026-07-16",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "フジテレビ「STAR」",
+      "member_uids": [
+        "46",
+        "51",
+        "63"
+      ],
+      "time_start": "19:00",
+      "id": "11890"
+    },
+    {
+      "date": "2026-07-16",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「サクラミーツ」",
+      "member_uids": [
+        "55",
+        "57",
+        "62",
+        "63",
+        "64"
+      ],
+      "time_start": "25:56",
+      "id": "10371"
+    },
+    {
+      "date": "2026-07-16",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「自分の頭で考える 世界をもっとおもしろくする方法」",
+      "member_uids": [
+        "65"
+      ],
+      "id": "11718"
+    },
+    {
+      "date": "2026-07-17",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「FRIDAY」",
+      "member_uids": [],
+      "id": "8817"
+    },
+    {
+      "date": "2026-07-17",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-07-18",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「夜明けのラヴィット！」",
+      "member_uids": [
+        "72",
+        "77"
+      ],
+      "time_start": "05:45",
+      "id": "11901"
+    },
+    {
+      "date": "2026-07-18",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS系「音楽の日2026」",
+      "member_uids": [],
+      "time_start": "14:00",
+      "id": "11769"
+    },
+    {
+      "date": "2026-07-18",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "TBSラジオ「TALK ABOUT」",
+      "member_uids": [],
+      "time_start": "22:00",
+      "id": "10472"
+    },
+    {
+      "date": "2026-07-19",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "フジテレビ「PITARI」",
+      "member_uids": [
+        "48"
+      ],
+      "time_start": "16:00",
+      "id": "11902"
+    },
+    {
+      "date": "2026-07-19",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "ニッポン放送「櫻坂46 こちら有楽町星空放送局」",
+      "member_uids": [
+        "62"
+      ],
+      "time_start": "23:00",
+      "time_end": "23:30",
+      "id": "4570"
+    },
+    {
+      "date": "2026-07-19",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「そこ曲がったら、櫻坂？」",
+      "member_uids": [],
+      "time_start": "24:50",
+      "id": "8762"
+    },
+    {
+      "date": "2026-07-19",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「そこ曲がったら、櫻坂？」見逃し配信",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8785"
+    },
+    {
+      "date": "2026-07-19",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「ちょこさく」",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8793"
+    },
+    {
+      "date": "2026-07-20",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「クイズプレゼンバラエティー Qさま!!」",
+      "member_uids": [
+        "72"
+      ],
+      "time_start": "19:00",
+      "id": "11903"
+    },
+    {
+      "date": "2026-07-20",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "山田 桃実の誕生日",
+      "member_uids": [
+        "78"
+      ],
+      "id": "10471"
+    },
+    {
+      "date": "2026-07-21",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-07-22",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「MAQUIA」9月号",
+      "member_uids": [
+        "58"
+      ],
+      "id": "11909"
+    },
+    {
+      "date": "2026-07-22",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「VOCE」9月号",
+      "member_uids": [
+        "46"
+      ],
+      "id": "11910"
+    },
+    {
+      "date": "2026-07-23",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「THE TIME,」",
+      "member_uids": [
+        "48"
+      ],
+      "time_start": "05:20",
+      "id": "9477"
+    },
+    {
+      "date": "2026-07-23",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「サクラミーツ」",
+      "member_uids": [
+        "55",
+        "57",
+        "62",
+        "63",
+        "64"
+      ],
+      "time_start": "25:56",
+      "id": "10371"
+    },
+    {
+      "date": "2026-07-23",
+      "category_key": "event",
+      "category_name": "ライブ",
+      "title": "「Sakurazaka46 ARENA TOUR 2026 -What’s lonesome?-」",
+      "member_uids": [],
+      "id": "11566"
+    },
+    {
+      "date": "2026-07-23",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「ViVi」9月号",
+      "member_uids": [
+        "51"
+      ],
+      "id": "11911"
+    },
+    {
+      "date": "2026-07-24",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「FRIDAY」",
+      "member_uids": [],
+      "id": "8817"
+    },
+    {
+      "date": "2026-07-24",
+      "category_key": "event",
+      "category_name": "ライブ",
+      "title": "「Sakurazaka46 ARENA TOUR 2026 -What’s lonesome?-」",
+      "member_uids": [],
+      "id": "11566"
+    },
+    {
+      "date": "2026-07-24",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-07-25",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "サクコイYouTube「サクコイ3周年記念YouTube特番」",
+      "member_uids": [
+        "54",
+        "58",
+        "65",
+        "69",
+        "70",
+        "75"
+      ],
+      "time_start": "19:00",
+      "id": "11865"
+    },
+    {
+      "date": "2026-07-25",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「いくらかわかる金？」",
+      "member_uids": [
+        "48"
+      ],
+      "time_start": "20:10",
+      "id": "11912"
+    },
+    {
+      "date": "2026-07-25",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "TBSラジオ「TALK ABOUT」",
+      "member_uids": [],
+      "time_start": "22:00",
+      "id": "10472"
+    },
+    {
+      "date": "2026-07-25",
+      "category_key": "birthday",
+      "category_name": "誕生日",
+      "title": "小田倉 麗奈の誕生日",
+      "member_uids": [
+        "61"
+      ],
+      "id": "7590"
+    },
+    {
+      "date": "2026-07-26",
+      "category_key": "media",
+      "category_name": "ラジオ",
+      "title": "ニッポン放送「櫻坂46 こちら有楽町星空放送局」",
+      "member_uids": [
+        "62"
+      ],
+      "time_start": "23:00",
+      "time_end": "23:30",
+      "id": "4570"
+    },
+    {
+      "date": "2026-07-26",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京「そこ曲がったら、櫻坂？」",
+      "member_uids": [],
+      "time_start": "24:50",
+      "id": "8762"
+    },
+    {
+      "date": "2026-07-26",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「そこ曲がったら、櫻坂？」見逃し配信",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8785"
+    },
+    {
+      "date": "2026-07-26",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "Lemino「ちょこさく」",
+      "member_uids": [],
+      "time_start": "25:20",
+      "id": "8793"
+    },
+    {
+      "date": "2026-07-28",
+      "category_key": "event",
+      "category_name": "ライブ",
+      "title": "「Sakurazaka46 ARENA TOUR 2026 -What’s lonesome?-」",
+      "member_uids": [],
+      "id": "11566"
+    },
+    {
+      "date": "2026-07-28",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
+    {
+      "date": "2026-07-29",
+      "category_key": "event",
+      "category_name": "ライブ",
+      "title": "「Sakurazaka46 ARENA TOUR 2026 -What’s lonesome?-」",
+      "member_uids": [],
+      "id": "11566"
+    },
+    {
+      "date": "2026-07-30",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「THE TIME,」",
+      "member_uids": [
+        "48"
+      ],
+      "time_start": "05:20",
+      "id": "9477"
+    },
+    {
+      "date": "2026-07-30",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ朝日「サクラミーツ」",
+      "member_uids": [
+        "55",
+        "57",
+        "62",
+        "63",
+        "64"
+      ],
+      "time_start": "25:56",
+      "id": "10371"
+    },
+    {
+      "date": "2026-07-31",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「FRIDAY」",
+      "member_uids": [],
+      "id": "8817"
+    },
+    {
+      "date": "2026-07-31",
+      "category_key": "media",
+      "category_name": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "member_uids": [],
+      "id": "8110"
+    },
     {
       "date": "2026-08-01",
       "category_key": "media",

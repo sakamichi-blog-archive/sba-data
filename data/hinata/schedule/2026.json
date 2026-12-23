@@ -1,5 +1,5 @@
 {
-  "count": 1115,
+  "count": 1118,
   "events": [
     {
       "date": "2026-01-01",
@@ -12199,6 +12199,28 @@
     {
       "date": "2026-12-28",
       "category_key": "media",
+      "category_name": "テレビ",
+      "title": "NHK Eテレ「理科チューバーズ」",
+      "member_uids": [
+        "34"
+      ],
+      "time_start": "15:55",
+      "id": "12541"
+    },
+    {
+      "date": "2026-12-28",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "フジテレビ「国民的ヒットの祭典2026」",
+      "member_uids": [
+        "12"
+      ],
+      "time_start": "18:00",
+      "id": "12540"
+    },
+    {
+      "date": "2026-12-28",
+      "category_key": "media",
       "category_name": "ラジオ",
       "title": "bayfm「清水理央のCheer up！」",
       "member_uids": [
@@ -12206,6 +12228,15 @@
       ],
       "time_start": "24:00",
       "id": "10858"
+    },
+    {
+      "date": "2026-12-31",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「CDTVライブ！ライブ！年越しカウントダウンFes.２０２５→２０２６」",
+      "member_uids": [],
+      "time_start": "23:45",
+      "id": "12517"
     },
     {
       "date": "2026-12-31",

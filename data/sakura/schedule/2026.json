@@ -1,5 +1,5 @@
 {
-  "count": 1118,
+  "count": 1123,
   "events": [
     {
       "date": "2026-01-01",
@@ -11288,6 +11288,31 @@
     {
       "date": "2026-12-23",
       "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS「ラヴィット！」",
+      "member_uids": [
+        "72"
+      ],
+      "time_start": "08:00",
+      "id": "12532"
+    },
+    {
+      "date": "2026-12-23",
+      "category_key": "media",
+      "category_name": "生配信",
+      "title": "櫻坂チャンネル「チーム対抗！オリジナルお菓子の家作りに挑戦！【生配信】」",
+      "member_uids": [
+        "46",
+        "50",
+        "69",
+        "77"
+      ],
+      "time_start": "21:00",
+      "id": "12536"
+    },
+    {
+      "date": "2026-12-23",
+      "category_key": "media",
       "category_name": "雑誌",
       "title": "「ViVi」2/3月号",
       "member_uids": [
@@ -11381,6 +11406,18 @@
       "date": "2026-12-26",
       "category_key": "media",
       "category_name": "ラジオ",
+      "title": "bayfm「KEIYOGINKO GRAND COUNTDOWN REAL」",
+      "member_uids": [
+        "67",
+        "75"
+      ],
+      "time_start": "13:00",
+      "id": "12533"
+    },
+    {
+      "date": "2026-12-26",
+      "category_key": "media",
+      "category_name": "ラジオ",
       "title": "TBSラジオ「TALK ABOUT」",
       "member_uids": [],
       "time_start": "22:00",
@@ -11412,6 +11449,17 @@
       ],
       "time_start": "19:00",
       "id": "12219"
+    },
+    {
+      "date": "2026-12-27",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "テレビ東京系「有吉ぃぃeeeee！そうだ!今からお前んチでゲームしない？」",
+      "member_uids": [
+        "46"
+      ],
+      "time_start": "22:15",
+      "id": "12534"
     },
     {
       "date": "2026-12-27",
@@ -11499,6 +11547,15 @@
       ],
       "time_start": "05:20",
       "id": "9477"
+    },
+    {
+      "date": "2026-12-31",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "TBS系「CDTVライブ！ライブ！年越しカウントダウンFes.2026→2027」",
+      "member_uids": [],
+      "time_start": "23:45",
+      "id": "12535"
     },
     {
       "date": "2026-12-31",

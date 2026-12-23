@@ -1,5 +1,5 @@
 {
-  "count": 2182,
+  "count": 2191,
   "events": [
     {
       "date": "2026-01-01",
@@ -25146,6 +25146,17 @@
     },
     {
       "date": "2026-12-21",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "YouTube「週刊乃木坂ニュース」菅原咲月",
+      "member_uids": [
+        "55391"
+      ],
+      "time_start": "22:00",
+      "id": "107889"
+    },
+    {
+      "date": "2026-12-21",
       "category_key": "radio",
       "category_name": "ラジオ",
       "title": "文化放送「レコメン！」長嶋凛桜",
@@ -25192,6 +25203,16 @@
     },
     {
       "date": "2026-12-21",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "「マイナビニュース」川﨑桜",
+      "member_uids": [
+        "55400"
+      ],
+      "id": "107890"
+    },
+    {
+      "date": "2026-12-21",
       "category_key": "book",
       "category_name": "書籍",
       "title": "「日経マネ-2月号」五百城茉央",
@@ -25202,9 +25223,32 @@
     },
     {
       "date": "2026-12-22",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "フラクタル生配信 「佑捺の部屋」鈴木佑捺、冨里奈央",
+      "member_uids": [
+        "55393",
+        "63106"
+      ],
+      "time_start": "17:45",
+      "id": "107893"
+    },
+    {
+      "date": "2026-12-22",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "SHOWROOM「のぎおび」菅原咲月",
+      "member_uids": [
+        "55391"
+      ],
+      "time_start": "18:30",
+      "id": "107892"
+    },
+    {
+      "date": "2026-12-22",
       "category_key": "tv",
       "category_name": "テレビ",
-      "title": "日本テレビ系「踊る！さんま御殿!!」五百城茉央",
+      "title": "日本テレビ系「踊る！さんま御殿!! 年末爆笑4時間SP」五百城茉央",
       "member_uids": [
         "55396"
       ],
@@ -25293,14 +25337,38 @@
       "id": "107494"
     },
     {
+      "date": "2026-12-22",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "日刊スポーツ「坂道の火曜日」菅原咲月",
+      "member_uids": [
+        "55391"
+      ],
+      "id": "107894"
+    },
+    {
       "date": "2026-12-23",
       "category_key": "web",
       "category_name": "WEB",
-      "title": "SHOWROOM「猫舌SHOWROOM」",
-      "member_uids": [],
+      "title": "SHOWROOM「のぎおび」増田三莉音",
+      "member_uids": [
+        "63109"
+      ],
+      "time_start": "17:15",
+      "id": "107909"
+    },
+    {
+      "date": "2026-12-23",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "SHOWROOM「猫舌SHOWROOM」岩本蓮加、遠藤さくら、田村真佑",
+      "member_uids": [
+        "36750",
+        "48006",
+        "48015"
+      ],
       "time_start": "19:00",
-      "time_end": "21:00",
-      "id": "107117"
+      "id": "107910"
     },
     {
       "date": "2026-12-23",
@@ -25596,6 +25664,16 @@
     },
     {
       "date": "2026-12-25",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「千葉県フリーマガジン『チーマガ』」菅原咲月",
+      "member_uids": [
+        "55391"
+      ],
+      "id": "107896"
+    },
+    {
+      "date": "2026-12-25",
       "category_key": "musical",
       "category_name": "舞台/ミュージカル",
       "title": "ミュージカル『FOUR MINUTES -4分間のピアニスト-』林瑠奈",
@@ -25681,6 +25759,18 @@
     },
     {
       "date": "2026-12-27",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "LuckyFM茨城放送「レバレジーズ presents MUSIC COUNTDOWN 10&10」川﨑桜",
+      "member_uids": [
+        "55400"
+      ],
+      "time_start": "15:00",
+      "time_end": "17:00",
+      "id": "107895"
+    },
+    {
+      "date": "2026-12-27",
       "category_key": "tv",
       "category_name": "テレビ",
       "title": "フジテレビ「仮想サスペンス劇場」一ノ瀬美空",
@@ -25720,9 +25810,9 @@
       "category_name": "テレビ",
       "title": "テレビ東京系「乃木坂工事中」",
       "member_uids": [],
-      "time_start": "24:15",
-      "time_end": "24:45",
-      "id": "107783"
+      "time_start": "25:15",
+      "time_end": "25:45",
+      "id": "107914"
     },
     {
       "date": "2026-12-27",
@@ -25887,6 +25977,16 @@
       "time_start": "22:00",
       "time_end": "23:55",
       "id": "107812"
+    },
+    {
+      "date": "2026-12-31",
+      "category_key": "tv",
+      "category_name": "テレビ",
+      "title": "TBS系『CDTVライブ！ライブ！年越しカウントダウンFes.2026→2027』",
+      "member_uids": [],
+      "time_start": "23:00",
+      "time_end": "05:00",
+      "id": "107891"
     }
   ]
 }

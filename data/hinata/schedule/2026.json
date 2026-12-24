@@ -1,5 +1,5 @@
 {
-  "count": 1119,
+  "count": 1117,
   "events": [
     {
       "date": "2026-01-01",
@@ -12084,17 +12084,6 @@
       "id": "12342"
     },
     {
-      "date": "2026-12-24",
-      "category_key": "media",
-      "category_name": "ラジオ",
-      "title": "ニッポン放送「日向坂46・正源司陽子のオールナイトニッポンX(クロス)」",
-      "member_uids": [
-        "29"
-      ],
-      "time_start": "24:00",
-      "id": "12122"
-    },
-    {
       "date": "2026-12-25",
       "category_key": "media",
       "category_name": "ラジオ",
@@ -12249,17 +12238,6 @@
       "member_uids": [],
       "time_start": "23:45",
       "id": "12517"
-    },
-    {
-      "date": "2026-12-31",
-      "category_key": "media",
-      "category_name": "ラジオ",
-      "title": "ニッポン放送「日向坂46・正源司陽子のオールナイトニッポンX(クロス)」",
-      "member_uids": [
-        "29"
-      ],
-      "time_start": "24:00",
-      "id": "12122"
     },
     {
       "date": "2026-12-31",

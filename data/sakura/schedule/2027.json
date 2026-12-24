@@ -1,5 +1,5 @@
 {
-  "count": 65,
+  "count": 67,
   "events": [
     {
       "date": "2027-01-01",
@@ -281,6 +281,18 @@
       "date": "2027-01-15",
       "category_key": "media",
       "category_name": "雑誌",
+      "title": "「20±SWEET2027 JANUARY」",
+      "member_uids": [
+        "65",
+        "66",
+        "73"
+      ],
+      "id": "12538"
+    },
+    {
+      "date": "2027-01-15",
+      "category_key": "media",
+      "category_name": "雑誌",
       "title": "「FRIDAY」",
       "member_uids": [],
       "id": "8817"
@@ -385,6 +397,17 @@
       ],
       "time_start": "25:56",
       "id": "10371"
+    },
+    {
+      "date": "2027-01-22",
+      "category_key": "media",
+      "category_name": "雑誌",
+      "title": "「blt graph.」vol.118",
+      "member_uids": [
+        "46",
+        "71"
+      ],
+      "id": "12539"
     },
     {
       "date": "2027-01-22",

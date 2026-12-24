@@ -1,5 +1,5 @@
 {
-  "count": 1123,
+  "count": 1125,
   "events": [
     {
       "date": "2026-01-01",
@@ -11344,6 +11344,17 @@
     {
       "date": "2026-12-24",
       "category_key": "media",
+      "category_name": "生配信",
+      "title": "山﨑天Instagram「インスタライブ」",
+      "member_uids": [
+        "51"
+      ],
+      "time_start": "20:00",
+      "id": "12547"
+    },
+    {
+      "date": "2026-12-24",
+      "category_key": "media",
       "category_name": "テレビ",
       "title": "テレビ朝日「サクラミーツ」",
       "member_uids": [
@@ -11519,6 +11530,17 @@
         "71"
       ],
       "id": "12442"
+    },
+    {
+      "date": "2026-12-29",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "フジテレビ「世界で一番怖い答え」",
+      "member_uids": [
+        "62"
+      ],
+      "time_start": "24:10",
+      "id": "12537"
     },
     {
       "date": "2026-12-29",

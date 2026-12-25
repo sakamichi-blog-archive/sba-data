@@ -1,5 +1,5 @@
 {
-  "count": 2194,
+  "count": 2195,
   "events": [
     {
       "date": "2026-01-01",
@@ -25556,6 +25556,18 @@
       "time_start": "16:30",
       "time_end": "23:10",
       "id": "107885"
+    },
+    {
+      "date": "2026-12-25",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "AIR-G' FM北海道「IMAREAL（乃木坂46 金川紗耶のイマレコ！）」金川紗耶",
+      "member_uids": [
+        "48010"
+      ],
+      "time_start": "17:45",
+      "time_end": "22:00",
+      "id": "107518"
     },
     {
       "date": "2026-12-25",

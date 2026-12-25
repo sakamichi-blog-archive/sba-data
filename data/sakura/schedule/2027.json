@@ -1,6 +1,17 @@
 {
-  "count": 67,
+  "count": 68,
   "events": [
+    {
+      "date": "2027-01-01",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "KTS鹿児島テレビ「KTS新春特番 未来へすすメェ～鹿児島のお正月」",
+      "member_uids": [
+        "54"
+      ],
+      "time_start": "12:00",
+      "id": "12550"
+    },
     {
       "date": "2027-01-01",
       "category_key": "media",

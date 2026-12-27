@@ -1,6 +1,19 @@
 {
-  "count": 31,
+  "count": 32,
   "events": [
+    {
+      "date": "2027-01-03",
+      "category_key": "radio",
+      "category_name": "ラジオ",
+      "title": "文化放送「乃木坂46の「の」」鈴木佑捺、岩本蓮加",
+      "member_uids": [
+        "36750",
+        "63106"
+      ],
+      "time_start": "18:00",
+      "time_end": "18:30",
+      "id": "107920"
+    },
     {
       "date": "2027-01-04",
       "category_key": "book",

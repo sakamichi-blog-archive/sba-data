@@ -1,5 +1,5 @@
 {
-  "count": 1117,
+  "count": 1118,
   "events": [
     {
       "date": "2026-01-01",
@@ -12169,6 +12169,18 @@
       "time_start": "18:30",
       "time_end": "19:00",
       "id": "9892"
+    },
+    {
+      "date": "2026-12-27",
+      "category_key": "media",
+      "category_name": "配信",
+      "title": "SHOWROOM配信(片山紗希・下田衣珠季)",
+      "member_uids": [
+        "39",
+        "43"
+      ],
+      "time_start": "20:00",
+      "id": "12551"
     },
     {
       "date": "2026-12-27",

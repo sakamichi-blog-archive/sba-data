@@ -23,10 +23,10 @@
     "@astrojs/ts-content-mapper": "^0.2.1",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "sass": "^2.2.0",
+    "sass": "^2.3.0",
     "typescript": "^7.1.2",
     "vitest": "^5.1.2",
-    "wrangler": "^4.176.2"
+    "wrangler": "^4.177.0"
   },
   "engines": {
     "node": ">=22.12.0"

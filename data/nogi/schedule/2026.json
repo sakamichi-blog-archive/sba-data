@@ -1,5 +1,5 @@
 {
-  "count": 2197,
+  "count": 2195,
   "events": [
     {
       "date": "2026-01-01",
@@ -25920,28 +25920,6 @@
       "id": "107516"
     },
     {
-      "date": "2026-12-28",
-      "category_key": "tv",
-      "category_name": "テレビ",
-      "title": "日本テレビ「乃木坂スター誕生！SIX」6期生",
-      "member_uids": [
-        "63101",
-        "63102",
-        "63103",
-        "63104",
-        "63105",
-        "63106",
-        "63107",
-        "63108",
-        "63109",
-        "63110",
-        "63111"
-      ],
-      "time_start": "25:29",
-      "time_end": "25:59",
-      "id": "107519"
-    },
-    {
       "date": "2026-12-29",
       "category_key": "radio",
       "category_name": "ラジオ",
@@ -25977,16 +25955,6 @@
       "time_start": "24:00",
       "time_end": "24:30",
       "id": "105027"
-    },
-    {
-      "date": "2026-12-30",
-      "category_key": "web",
-      "category_name": "WEB",
-      "title": "SHOWROOM「猫舌SHOWROOM」",
-      "member_uids": [],
-      "time_start": "19:00",
-      "time_end": "21:00",
-      "id": "107117"
     },
     {
       "date": "2026-12-30",

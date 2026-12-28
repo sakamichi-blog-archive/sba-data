@@ -1,5 +1,5 @@
 {
-  "count": 63,
+  "count": 64,
   "events": [
     {
       "date": "2027-01-01",
@@ -66,6 +66,18 @@
       "title": "「FRIDAY」",
       "member_uids": [],
       "id": "5192"
+    },
+    {
+      "date": "2027-01-02",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "NHK総合 夜ドラ「ラジオスター」 総集編",
+      "member_uids": [
+        "38"
+      ],
+      "time_start": "07:20",
+      "time_end": "11:05",
+      "id": "12560"
     },
     {
       "date": "2027-01-02",

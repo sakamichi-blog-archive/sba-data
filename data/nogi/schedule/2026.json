@@ -1,5 +1,5 @@
 {
-  "count": 2195,
+  "count": 2197,
   "events": [
     {
       "date": "2026-01-01",
@@ -25921,6 +25921,18 @@
     },
     {
       "date": "2026-12-29",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "ニコニコ生放送「生のアイドルが好き」田村真佑、愛宕心響",
+      "member_uids": [
+        "48015",
+        "63101"
+      ],
+      "time_start": "18:00",
+      "id": "107925"
+    },
+    {
+      "date": "2026-12-29",
       "category_key": "radio",
       "category_name": "ラジオ",
       "title": "FM FUJI「フニャフニャ伝説」愛宕心響、鈴木佑捺",
@@ -25955,6 +25967,14 @@
       "time_start": "24:00",
       "time_end": "24:30",
       "id": "105027"
+    },
+    {
+      "date": "2026-12-29",
+      "category_key": "mobile",
+      "category_name": "モバイル・アプリ",
+      "title": "のぎ動画「齋藤飛鳥卒業コンサート」",
+      "member_uids": [],
+      "id": "107926"
     },
     {
       "date": "2026-12-30",

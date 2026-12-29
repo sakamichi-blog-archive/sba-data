@@ -1,5 +1,5 @@
 {
-  "count": 1119,
+  "count": 1120,
   "events": [
     {
       "date": "2026-01-01",
@@ -12252,6 +12252,17 @@
       ],
       "time_start": "24:00",
       "id": "10858"
+    },
+    {
+      "date": "2026-12-29",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "NHK Eテレ「理科チューバーズ」",
+      "member_uids": [
+        "34"
+      ],
+      "time_start": "15:55",
+      "id": "12562"
     },
     {
       "date": "2026-12-31",

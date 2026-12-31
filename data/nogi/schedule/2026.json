@@ -1,5 +1,5 @@
 {
-  "count": 2198,
+  "count": 2199,
   "events": [
     {
       "date": "2026-01-01",
@@ -26021,6 +26021,18 @@
         "55390"
       ],
       "id": "107930"
+    },
+    {
+      "date": "2026-12-31",
+      "category_key": "web",
+      "category_name": "WEB",
+      "title": "「RUNWAY+ by GirlsAward」金川紗耶、弓木奈於",
+      "member_uids": [
+        "48010",
+        "55387"
+      ],
+      "time_start": "13:00",
+      "id": "107931"
     },
     {
       "date": "2026-12-31",

@@ -1,5 +1,5 @@
 {
-  "count": 2199,
+  "count": 2202,
   "events": [
     {
       "date": "2026-01-01",
@@ -25444,6 +25444,26 @@
       "date": "2026-12-23",
       "category_key": "book",
       "category_name": "書籍",
+      "title": "「CanCam」川﨑桜",
+      "member_uids": [
+        "55400"
+      ],
+      "id": "107939"
+    },
+    {
+      "date": "2026-12-23",
+      "category_key": "book",
+      "category_name": "書籍",
+      "title": "「Ray」金川紗耶",
+      "member_uids": [
+        "48010"
+      ],
+      "id": "107936"
+    },
+    {
+      "date": "2026-12-23",
+      "category_key": "book",
+      "category_name": "書籍",
       "title": "「アップトゥボーイ」森平麗心、柴田柚菜",
       "member_uids": [
         "48013",
@@ -25842,11 +25862,15 @@
       "date": "2026-12-27",
       "category_key": "radio",
       "category_name": "ラジオ",
-      "title": "NHK AM「らじらー！サンデー」",
-      "member_uids": [],
+      "title": "NHK AM「らじらー！サンデー」五百城茉央、愛宕心響、一ノ瀬美空",
+      "member_uids": [
+        "55390",
+        "55396",
+        "63101"
+      ],
       "time_start": "20:05",
       "time_end": "22:55",
-      "id": "106124"
+      "id": "107942"
     },
     {
       "date": "2026-12-27",
@@ -26065,6 +26089,17 @@
       "time_start": "23:45",
       "time_end": "05:00",
       "id": "107891"
+    },
+    {
+      "date": "2026-12-31",
+      "category_key": "mobile",
+      "category_name": "モバイル・アプリ",
+      "title": "のぎ動画「乃木坂あそぶだけ #88 “こたつであそぼう！2026”」遠藤さくら、賀喜遥香",
+      "member_uids": [
+        "48006",
+        "48008"
+      ],
+      "id": "107933"
     }
   ]
 }

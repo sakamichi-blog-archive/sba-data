@@ -1,5 +1,5 @@
 {
-  "count": 120,
+  "count": 121,
   "events": [
     {
       "date": "2027-01-01",
@@ -101,6 +101,17 @@
       "time_start": "18:30",
       "time_end": "19:00",
       "id": "9892"
+    },
+    {
+      "date": "2027-01-03",
+      "category_key": "media",
+      "category_name": "テレビ",
+      "title": "NHK「明鏡止水」",
+      "member_uids": [
+        "29"
+      ],
+      "time_start": "21:50",
+      "id": "12565"
     },
     {
       "date": "2027-01-03",
